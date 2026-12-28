@@ -1,6 +1,6 @@
 # 课程教学网站
 
-数据库课程设计，使用 Java 21、Spring Boot 4.1.2、MyBatis Starter 4.1.0、Thymeleaf、Bootstrap 5.3.8 和 SQL Server 2016+。前五模块已验收，最近存档为 `46774ab`。教师名单与成绩已实现，64 项真实数据库/HTTP 测试及 45 组浏览器检查通过，用户已明确验收通过，准备存档；备份验证及最终整体验收随后进行。
+数据库课程设计，使用 Java 21、Spring Boot 4.1.2、MyBatis Starter 4.1.0、Thymeleaf、Bootstrap 5.3.8 和 SQL Server 2016+。六个业务模块已验收，业务模块基线为 `7b6e0fc`。最终开发侧验证完成：65 项真实数据库/HTTP、45 组原模块浏览器回归、8 组连贯演示及 4 组恢复库浏览器检查通过；真实备份恢复通过。用户已明确确认最终验收通过，最终阶段的故障处理修复、工具和验收材料随本次提交统一存档；最终提交号可用 `git log -1 --oneline` 查看。
 
 ## 在本机运行
 
@@ -91,15 +91,29 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Start-Local.ps1
 
 ## 验证与证据
 
-`scripts/Test-Local.ps1` 实际运行 `mvnw.cmd -B -ntp verify`，Failsafe 执行 `*IT` 测试，连接真实 SQL Server 并发起真实 HTTP 请求，不使用 H2、模拟登录或数据库替身。当前共 64 项，含 12 项教师名单及成绩、11 项共享内容与访问控制、12 项选退课及 29 项原模块回归。失败时返回非零退出状态，结果在 `target/failsafe-reports/`。证据见 [名单与成绩验收记录](docs/module-06-verification.md)、[共享内容验收记录](docs/module-05-verification.md)、[选退课验收记录](docs/module-04-verification.md)、[管理员维护验收记录](docs/module-03-verification.md)、[登录验收记录](docs/module-02-verification.md) 及[首模块记录](docs/module-01-verification.md)。排队截止测试需要读取 `sys.dm_exec_requests` 来确认真实锁等待，本机当前 Windows 身份已具备所需权限。
+`scripts/Test-Local.ps1` 实际运行 `mvnw.cmd -B -ntp verify`，Failsafe 执行 `*IT` 测试，连接真实 SQL Server 并发起真实 HTTP 请求，不使用 H2、模拟登录或数据库替身。当前共 65 项，含登录后数据库故障与恢复 1 项、教师名单及成绩 12 项、共享内容 11 项、选退课 12 项及此前 29 项。失败时返回非零退出状态，结果在 `target/failsafe-reports/`。最终结果见 [最终整体验收](docs/final-acceptance.md)、[演示说明](docs/demo-runbook.md)、[备份恢复](docs/backup-and-restore.md) 和 [指导书/报告核对](docs/report-alignment.md)。分模块证据见 [名单与成绩验收记录](docs/module-06-verification.md)、[共享内容验收记录](docs/module-05-verification.md)、[选退课验收记录](docs/module-04-verification.md)、[管理员维护验收记录](docs/module-03-verification.md)、[登录验收记录](docs/module-02-verification.md) 及[首模块记录](docs/module-01-verification.md)。排队截止测试需要读取 `sys.dm_exec_requests` 来确认真实锁等待，本机当前 Windows 身份已具备所需权限。
 
 浏览器检查使用本机 Chrome 和 Playwright。完整命令会在需要时安装 Playwright 到忽略的工具目录，启动三个独立 JAR 进程（正常演示、临时测试库、故障连接）。先检查空库，再仅向该临时库写入样例并停用其中一个测试账号，检查登录；完成后停止测试进程并清理自己创建的库，不修改演示库或停止日常演示进程：
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Test-Browser.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Test-Browser.ps1 -Final
 ```
 
-浏览器检查共 45 组，包含 8 组教师名单和成绩流程，以及此前 37 组共享内容、选退课和基础回归，含两个真实浏览器会话同时抢一席、退课再选及管理员人数同步。预期 HTTP 400 / 403 / 409 / 503 单独记录，其余控制台或脚本错误均导致失败。写入只在临时库，截图和结果写入 `docs/evidence/module-06/`，前模块证据保留。浏览器外网阻断用于检查本地资源，不代表物理断网。只检查运行中的正常目录可执行 `node scripts/browser-check.mjs`。
+`Test-Browser.ps1 -Final` 包含 45 组业务回归及 8 组从管理员建档到学生查分的连贯演示，含两个真实浏览器会话同时抢一席、退课再选及管理员人数同步。预期 HTTP 400 / 403 / 409 / 503 单独记录，其余控制台或脚本错误均导致失败。写入只在临时库，截图和结果写入 `docs/evidence/final/`，前模块证据保留。浏览器外网阻断用于检查本地资源，不代表物理断网。只检查运行中的正常目录可执行 `node scripts/browser-check.mjs`。
+
+## 最终验收与备份恢复
+
+```powershell
+# 首次联网准备完成后，使用缓存离线清理构建；顺序运行集成测试、全部浏览器和备份恢复。
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Test-Final.ps1
+
+# 仅备份恢复验证；源库只读检查及备份，实际恢复到随机新库并清理新库。
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Test-BackupRestore.ps1
+```
+
+最终脚本的 Maven 构建使用 `-o clean verify`，工具与依赖缓存需事先存在。备份使用 SQL Server 默认备份目录及唯一文件名，COPY_ONLY/CHECKSUM，不覆盖原库；恢复后检查数据库和三角色页面，备份保留、恢复测试库清理。收据为 `docs/evidence/final/backup-restore-result.json`，数据库备份不入 Git。`-SkipBuild` 仅用于复用刚刚通过且代码未变的构建；通常直接使用完整命令。
+
+已验证全新 JAR 进程及浏览器阻断外网后的本地资源；物理断网、其他电脑/更早 SQL Server 版本和大规模压力未测。个人设计报告未提供全文，已给出实现对照清单，不能把程序验证等同于整篇报告或指导教师验收。
 
 ## 常见问题
 

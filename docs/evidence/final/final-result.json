@@ -1,0 +1,18 @@
+﻿{
+    "recordedAt":  "2026-12-28T14:29:25.3070965+08:00",
+    "passed":  true,
+    "baseCommit":  "7b6e0fc",
+    "jarSha256":  "85a4d760ff7683e0fb07064ce3b62c673e53cf1ecc80c92313715cd0259d1a15",
+    "integrationTests":  65,
+    "regressionBrowserGroups":  45,
+    "integratedJourneyGroups":  8,
+    "restoredBrowserGroups":  4,
+    "backupPath":  "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\Backup\\course_website_demo_copy_only_bd20ce53a60449eb9fe59c5c7438ef41.bak",
+    "backupSha256":  "94fdccd9af7988f92ceea59e163740e38827953cab1154f24f42258676a42329",
+    "restoreDatabaseCleaned":  true,
+    "limitations":  [
+                        "Physical network adapter was not disconnected.",
+                        "Only this Windows computer, Chrome and SQL Server 17 instance were tested.",
+                        "Personal course-design report was not supplied for a full text consistency check."
+                    ]
+}

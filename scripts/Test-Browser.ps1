@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param()
+param([switch]$Final)
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 & "$PSScriptRoot/Setup-LocalTools.ps1"
@@ -14,7 +14,8 @@ $database = 'course_website_test_browser_' + [Guid]::NewGuid().ToString('N')
 $processes = [System.Collections.Generic.List[System.Diagnostics.Process]]::new()
 $created = $false
 $previous = @{}
-foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL','COURSE_AUTH_BASE_URL')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
+foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL','COURSE_AUTH_BASE_URL','COURSE_EVIDENCE_ROOT')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
+$env:COURSE_EVIDENCE_ROOT = 'docs/evidence/final/regression'
 
 function Start-TestServer([string]$Label, [string]$JdbcUrl) {
     $listener = [System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback, 0)
@@ -108,6 +109,12 @@ try {
     } finally { $gradesSeed.Dispose() }
     & node scripts/grades-browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Teacher roster and grades browser checks failed.' }
+    if ($Final) {
+        # A new JVM starts from the packaged JAR; the final journey creates its own data through UI.
+        $env:COURSE_AUTH_BASE_URL = Start-TestServer 'final' "jdbc:sqlserver://$server;databaseName=$database$options"
+        & node scripts/final-journey-check.mjs
+        if ($LASTEXITCODE -ne 0) { throw 'Final cross-module demonstration failed.' }
+    }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

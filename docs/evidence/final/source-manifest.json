@@ -1,0 +1,582 @@
+﻿{
+    "recordedAt":  "2026-12-28T14:33:38.4397608+08:00",
+    "baseCommit":  "7b6e0fc",
+    "scope":  "sources, tests, SQL, build/config and verification scripts; excludes local config, tools, build output, backups and screenshots",
+    "files":  [
+                  {
+                      "path":  ".mvn/wrapper/maven-wrapper.properties",
+                      "bytes":  168,
+                      "sha256":  "8f2a4438810348270d9d98f8d6d530541ddb7271e373db207e8ac381e0e35b62"
+                  },
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  3356,
+                      "sha256":  "fe919f280515c66ab685d2e6129804cf27ee621db12912f42cc75cbd042eae31"
+                  },
+                  {
+                      "path":  "config/application-example.yml",
+                      "bytes":  446,
+                      "sha256":  "cff583c1ddcceca728c3e332df63eb33f874e6dbe9fcd6c9e4ae7cbee0b1192c"
+                  },
+                  {
+                      "path":  "mvnw",
+                      "bytes":  11790,
+                      "sha256":  "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02"
+                  },
+                  {
+                      "path":  "mvnw.cmd",
+                      "bytes":  8481,
+                      "sha256":  "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c"
+                  },
+                  {
+                      "path":  "pom.xml",
+                      "bytes":  2519,
+                      "sha256":  "e72903815b640c224f2960302fc0e952a4331342abccb3969b2874001a397efc"
+                  },
+                  {
+                      "path":  "scripts/admin-browser-check.mjs",
+                      "bytes":  11481,
+                      "sha256":  "0d70e90ca85635f4b0028d7800c81af4559efde37663f0fa7355cee77883807e"
+                  },
+                  {
+                      "path":  "scripts/auth-browser-check.mjs",
+                      "bytes":  8257,
+                      "sha256":  "4146485df7d7e43914dff7a80e1f28841bdf5b4294dd5629ea20530005adac67"
+                  },
+                  {
+                      "path":  "scripts/browser-check.mjs",
+                      "bytes":  7141,
+                      "sha256":  "c379b43b2e2cb7200b2f89439bf71cfd683024e59f9458c0d2b2d556c1a8ab1d"
+                  },
+                  {
+                      "path":  "scripts/content-browser-check.mjs",
+                      "bytes":  13018,
+                      "sha256":  "0db660dc4f49e6d7c347da13fddd6df21164af2375f75ae466a5fbd4b7c93b09"
+                  },
+                  {
+                      "path":  "scripts/Database.ps1",
+                      "bytes":  525,
+                      "sha256":  "1246f81b90b933806b9a4cc2a377d75ee12838a86b0fae3abc427ae7bf86775a"
+                  },
+                  {
+                      "path":  "scripts/enrollment-browser-check.mjs",
+                      "bytes":  10265,
+                      "sha256":  "0704df449b593ed1d99d752650136f107bc9edb84e5f6971d91075cb60f3b639"
+                  },
+                  {
+                      "path":  "scripts/final-journey-check.mjs",
+                      "bytes":  15228,
+                      "sha256":  "b9f64f157919c481552a5e53ffee1bee0953d679a27261d2a3484702e488cf50"
+                  },
+                  {
+                      "path":  "scripts/grades-browser-check.mjs",
+                      "bytes":  12350,
+                      "sha256":  "dc7c1ae887e1ce702916632854c57b42d67d7f28fd7682bb6c98c2c05b5760f2"
+                  },
+                  {
+                      "path":  "scripts/java/DatabaseTool.java",
+                      "bytes":  3133,
+                      "sha256":  "da9354d6bf16f6d41c6ccbdf793a817027667a82ad05714e009f49c7de461f3a"
+                  },
+                  {
+                      "path":  "scripts/restored-browser-check.mjs",
+                      "bytes":  4064,
+                      "sha256":  "58d2459fdebfe414a9693b965df2a565a33fa689efa25cc99a83b30626b68675"
+                  },
+                  {
+                      "path":  "scripts/Setup-LocalTools.ps1",
+                      "bytes":  1278,
+                      "sha256":  "6eaa32bbd69b8fad503fd460c8a39a6ae811cba697c896b0d0eef36d6c3ed0ba"
+                  },
+                  {
+                      "path":  "scripts/Start-Local.ps1",
+                      "bytes":  1097,
+                      "sha256":  "87e91a1979c3fdf2ba14c23ab635bc84b7fe4cd1d07256691c925a59377b8d33"
+                  },
+                  {
+                      "path":  "scripts/Test-BackupRestore.ps1",
+                      "bytes":  10634,
+                      "sha256":  "bbdf63f14be4b02b887892e81b5662e55211db4549cb29b2270e459944cc1f32"
+                  },
+                  {
+                      "path":  "scripts/Test-Browser.ps1",
+                      "bytes":  8377,
+                      "sha256":  "6791043b0435678928b3acaa156ac24ec88efd044c995157d6960f07c84ae205"
+                  },
+                  {
+                      "path":  "scripts/Test-Final.ps1",
+                      "bytes":  4015,
+                      "sha256":  "42b014bbd9ae524f6f9f293a9c3d1ee9d938251b5e5a5c40bf1128f15b24ca52"
+                  },
+                  {
+                      "path":  "scripts/Test-Local.ps1",
+                      "bytes":  355,
+                      "sha256":  "91b8f52bf068ab0e7deef61b24d9fb41ee08f563d2508556135440e8affda028"
+                  },
+                  {
+                      "path":  "scripts/Write-FinalReceipt.ps1",
+                      "bytes":  4056,
+                      "sha256":  "53c56fe004a68d32f788253d5d6b0ed14a0b8876e3f373d41fb42ae52df13fc5"
+                  },
+                  {
+                      "path":  "sql/01-schema.sql",
+                      "bytes":  5092,
+                      "sha256":  "9e7a29fc78502eb117e0b07bc7c8e5d6bbb3eb0f96d8136125e202e414c13fab"
+                  },
+                  {
+                      "path":  "sql/02-demo-data.sql",
+                      "bytes":  2617,
+                      "sha256":  "b63cac59cae2e370f16c310daa1a3289821b93566684a00c04b1d8ae39064785"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/AdminForms.java",
+                      "bytes":  735,
+                      "sha256":  "70c1035b41131ae2009d2f5b2a78d0d5cd637430f4c2b4dbbc7e94e23c1af603"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/AdminMaintenanceController.java",
+                      "bytes":  14088,
+                      "sha256":  "8d10fe4ea5d436f7b2013ab62afe6c03fe6921bdeda89d20904c6a47edf29d61"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/AdminMaintenanceService.java",
+                      "bytes":  8156,
+                      "sha256":  "9a1a1239a8215ef251c203a4958078edcdccd62a94b9149374b33023e6ead91f"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/AdminMapper.java",
+                      "bytes":  6192,
+                      "sha256":  "51a921bc356fd42f87d9fb2df46e668a38775b5d9cd234885be0072c19a779f3"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/AdminRows.java",
+                      "bytes":  727,
+                      "sha256":  "2a996ac496393b634729c6ee61e10aa41dce9a8a96d341fdad969251e06d8f35"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/admin/MaintenanceException.java",
+                      "bytes":  334,
+                      "sha256":  "36ada54e5b5cc360486e673b9844388abe274e4c9c8422e0332d5caab4e63d21"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/catalog/CourseCatalogController.java",
+                      "bytes":  641,
+                      "sha256":  "ec9dedad1f09b74be449f12935ba29fdd0b6defbd3b2da40b03d20c60957b66c"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/catalog/CourseCatalogMapper.java",
+                      "bytes":  1265,
+                      "sha256":  "679aa28e8521d3784ff7a14cc118fae0c029f87b6efd91953e5d5e77b104187f"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/catalog/CourseCatalogService.java",
+                      "bytes":  390,
+                      "sha256":  "03eb37276c6e25095ff3e06a1d8ed46fae8bab0aeaea821c18518f2306e73293"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/catalog/CourseClassRow.java",
+                      "bytes":  428,
+                      "sha256":  "249f9a5a07ffb4695d3d0d6aade28645913b2c0121309217ccab3e28d7bb0d8b"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentController.java",
+                      "bytes":  5871,
+                      "sha256":  "10db60fa57b1cb6bac99244eb7f2bf0f84cf695a542902587e051769832a7116"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentException.java",
+                      "bytes":  328,
+                      "sha256":  "723f62d3a31de248fa2b692f3551b47f463151fa28ad212d3759843d90ba21ac"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentLinks.java",
+                      "bytes":  641,
+                      "sha256":  "c4cc6ad5cf20ec0cb32092d206b64c881c4c9086af8bf4c01b3cf678f260067c"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentMapper.java",
+                      "bytes":  3304,
+                      "sha256":  "8727ae56c1f63134ca871dd1b773d8cede67d9fcb1c1a386e8156c6941514fcc"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentRows.java",
+                      "bytes":  597,
+                      "sha256":  "a6f99cb09b890049eb96ed5e51b9d8ccded72b99acbce5e4b8c877556863abda"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/content/ContentService.java",
+                      "bytes":  4237,
+                      "sha256":  "2d45dfb8dae7fcd98be0a8c9c0727c9e8445ded97f440833961c3b27285fe60f"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/CourseWebsiteApplication.java",
+                      "bytes":  330,
+                      "sha256":  "c45e936de0cb53c6d2bb51dc2bd6a1f83b9bd208ec4e50d6e4bc3d9598092625"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/enrollment/EnrollmentException.java",
+                      "bytes":  337,
+                      "sha256":  "43b25a7ae8f07dbed1af68773822507b52fb2befc1db0c9ce6e25fce7a023e8b"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/enrollment/EnrollmentRows.java",
+                      "bytes":  879,
+                      "sha256":  "ca32dfa42bde1fe510e826c5d19c4c8934b3c7d44230bd287f043edaad946ef3"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/enrollment/StudentEnrollmentController.java",
+                      "bytes":  2809,
+                      "sha256":  "1be4fb1978cf5df55e4d5ab096280c69bcc9bd748d7aef818c67e248f7b87202"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/enrollment/StudentEnrollmentMapper.java",
+                      "bytes":  4127,
+                      "sha256":  "634fdac4b42f12e5f46be8ff7c10987a68dc622618381bf3aa469900185610a1"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/enrollment/StudentEnrollmentService.java",
+                      "bytes":  4282,
+                      "sha256":  "22ba6433e98a7539e907a345754637b5b59cd41a87e3305ba9e42cf22a6e5562"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/grading/GradeController.java",
+                      "bytes":  3884,
+                      "sha256":  "74df6da36a14560696bc00c260b0089b07a7da9e91ad5e6983f3db9ef78ab30e"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/grading/GradeException.java",
+                      "bytes":  324,
+                      "sha256":  "ea422dbf5912a3582c730056c6a897b65df85a4407f6b72b014b9f39b1c22450"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/grading/GradeMapper.java",
+                      "bytes":  3705,
+                      "sha256":  "b488f7ee58c6c07a7647718f9122fc5cb89d9f5d4e831c2d983e34ddfa228af6"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/grading/GradeRows.java",
+                      "bytes":  977,
+                      "sha256":  "a5c153d7084fc4f96e75be6ee8da2864de51b5f96515b3fde2e8b5b5d75cf0f7"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/grading/GradeService.java",
+                      "bytes":  4203,
+                      "sha256":  "44001a688477011381a4c96773677e470211505d6223263c4ac79ce3e6e7cb26"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/AccountDeletedEvent.java",
+                      "bytes":  88,
+                      "sha256":  "8a6992d336edb7f2f187e900505efaf90823f239c2e3b1950b0fa43eeee87d41"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/AccountLoginRow.java",
+                      "bytes":  329,
+                      "sha256":  "5e0ebc7d17325746612719a91082ed81bb5d4006a77a379f637415bce2459fe1"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/AccountMapper.java",
+                      "bytes":  862,
+                      "sha256":  "e4c575773593c9afba9274f13a3f12665e205142f109d33f1db5a887ec248200"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/AccountRole.java",
+                      "bytes":  663,
+                      "sha256":  "7f47c685803bbd57567d85a72b647e0f9cd5289aeb7453a602b0c1200331ebc4"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/DatabaseUserDetailsService.java",
+                      "bytes":  1137,
+                      "sha256":  "0cb3897438a5d9ccdcf15e74e4ca2b42a8f7558737e864ede073edf20962f201"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/DeletedAccountSessions.java",
+                      "bytes":  870,
+                      "sha256":  "ae6bd214f9d73f15f3e8ad10b5f53a269db7c172e2468bf9232f981f71d2c9d6"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/IdentityController.java",
+                      "bytes":  724,
+                      "sha256":  "f64a638a21b41e879df2049f47b1d6bae6270844d5c83aba585338d069575217"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/IdentityViewAdvice.java",
+                      "bytes":  425,
+                      "sha256":  "eca741255e637f18d5e2a92c86bd38ee5a0a54b413776dc5f2da48cb658d472a"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/SecurityConfiguration.java",
+                      "bytes":  3916,
+                      "sha256":  "47548dfd4d2c1e57f5b96d5dc5f67e7bd9aaec916173927c23f442ea14e7e83e"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/identity/SignedInUser.java",
+                      "bytes":  929,
+                      "sha256":  "1c390f9e1004a0d4d3d57a8bebdd3961ff6fa3a24bda9378f0b213d512f453b1"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/teaching/LockedTeachingClass.java",
+                      "bytes":  235,
+                      "sha256":  "f21bfaf579f8bbcd002845d240c30e73b2f29d2a9934c6982163e2921094e5b9"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/teaching/TeachingClassKey.java",
+                      "bytes":  120,
+                      "sha256":  "58869ba073c31eff038aa7c0975e9e04275e51cbcaec2b3c06208759d4d5a1ed"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/teaching/TeachingClassLockMapper.java",
+                      "bytes":  698,
+                      "sha256":  "5ccc3cfa7f37d621c7ef04a100636bc65264d002fa8ef344e18b5c7a523d4b4f"
+                  },
+                  {
+                      "path":  "src/main/java/cn/edu/course/web/DatabaseErrorHandler.java",
+                      "bytes":  895,
+                      "sha256":  "1c1b6d67c42aa8637fd28e1850f2529b76c6aa03d125f7d5d2d1f947ea686d2a"
+                  },
+                  {
+                      "path":  "src/main/resources/application.yml",
+                      "bytes":  762,
+                      "sha256":  "46c10f822ae927e0266866051d1e48c5d0110d62af534d64d21a492035113485"
+                  },
+                  {
+                      "path":  "src/main/resources/static/css/site.css",
+                      "bytes":  1264,
+                      "sha256":  "ca20393887825ca939cd8ffbf2e59a75a6289e23cee05d0376761467f8d4d0cc"
+                  },
+                  {
+                      "path":  "src/main/resources/static/vendor/bootstrap/bootstrap.min.css",
+                      "bytes":  232111,
+                      "sha256":  "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+                  },
+                  {
+                      "path":  "src/main/resources/static/vendor/bootstrap/LICENSE",
+                      "bytes":  1093,
+                      "sha256":  "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/class-form.html",
+                      "bytes":  2501,
+                      "sha256":  "c436fbc18724f15748a706ed59d4c860480684739a3174e15615ff350710e9d5"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/course-form.html",
+                      "bytes":  1562,
+                      "sha256":  "9a3a6cbbe2196db8892439c552ce148fd1b001e5543dc21aa564ec04aea1a53c"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/delete.html",
+                      "bytes":  753,
+                      "sha256":  "31e7177a4419590a1e8fe3e56ff3c21114d2684d712f6a01152ac7aba28cf4f8"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/error.html",
+                      "bytes":  512,
+                      "sha256":  "06effca7d3e840c4d9c12bfce50bd34b108be378c50cdbdf532f2aed2c95d04c"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/list.html",
+                      "bytes":  1277,
+                      "sha256":  "4eec6a6f844bd637ead76039a8adfabf6292d397000eb32df06e51d5b79d5ff9"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/person-form.html",
+                      "bytes":  1487,
+                      "sha256":  "2716871f96c26c9965bb6455c3c0d066267d147fdebc56e7122479f5b1196176"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/shared.html",
+                      "bytes":  1263,
+                      "sha256":  "3b5ddceeb1d6de1058720a995b011eb777912cdbc878314aba518660e6fb8df1"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/admin/term-form.html",
+                      "bytes":  1517,
+                      "sha256":  "60ba7264d57a792f91c72f1257e480f15fb16e4c4accca7a304ab9daeb958051"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/chapter.html",
+                      "bytes":  964,
+                      "sha256":  "0aff7bedddd7f953673810570d6139eff93cbd7efc43bebb16842bd690c41b26"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/courses.html",
+                      "bytes":  1007,
+                      "sha256":  "eac84ccf9300b177ba30455e9e140d4167518a642fa525d946f16c4f6d6d5be8"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/delete.html",
+                      "bytes":  842,
+                      "sha256":  "4083736f38eebb4cfd29bea718d9804ec9e4bcfaf3860eb6a77ddaa7f66f1171"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/form.html",
+                      "bytes":  2017,
+                      "sha256":  "85b2bebc4a4d5b32e98c3f23fe3d323af93909d7eb72e42e9e4f9d119ea470df"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/outline.html",
+                      "bytes":  1874,
+                      "sha256":  "51166bda84d0aeba063d9a4d1c68d29c25ddef7cca96243aae8b898ed4bc6fcc"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/result.html",
+                      "bytes":  408,
+                      "sha256":  "274d3eaf2ef3d8dcd5fb2c34dfc61215a9fd5efa086ec00cddd3de2f14e2a7f2"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/content/shared.html",
+                      "bytes":  900,
+                      "sha256":  "99a8801c54d1dd04c6faa512707761823e1eea5b15c4acf1e5871abb8dc9ace8"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/courses.html",
+                      "bytes":  2111,
+                      "sha256":  "5e792fb99fbf9d20b0926baf36d2bd1219fd9488e80df405f252fd5070135282"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/error/403.html",
+                      "bytes":  657,
+                      "sha256":  "ad2a23d720012a8cb01859622bcaf73aaaf2b3eb5d8635be4d613696c5cfeeab"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/error/database.html",
+                      "bytes":  612,
+                      "sha256":  "d1266f7f9b16bbc904ec6c033cc13e589b95f78e7eb00aa7663b25834e687051"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/fragments/navigation.html",
+                      "bytes":  810,
+                      "sha256":  "37408830f0845e1df34942e9c64459efaa0fb2fbc468a9fcf1fc64f1563ced59"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/classes.html",
+                      "bytes":  1642,
+                      "sha256":  "e02b31d348461fce0dd6445e8da2baf931228b25a6d7393400b760542a7390c6"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/confirm.html",
+                      "bytes":  1258,
+                      "sha256":  "896fa39ef1616a37447c72b5fa78a20d7e4fc9e452fc9db4fd52d7ab2691b084"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/form.html",
+                      "bytes":  1380,
+                      "sha256":  "13600b8b7dc128ded7b7f7c21d613ee26d005953d1ba26ee76a667f158b96f2d"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/mine.html",
+                      "bytes":  1276,
+                      "sha256":  "1f85f257e632bbc63449f06a14dd18a6ea0598d9e8fd1beae2ece79a28bcf6ab"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/result.html",
+                      "bytes":  390,
+                      "sha256":  "51118a6ddb7cfcc857cf6331c2bc3740c1e018c4e1e7c337e37ed72df5b2fb52"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/roster.html",
+                      "bytes":  2200,
+                      "sha256":  "7fb8f0c8557f93acb39e6d671de5a3039390fb7a2d332fc0184ae5a7f55d06a2"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/grades/shared.html",
+                      "bytes":  1011,
+                      "sha256":  "c45c5b7f848b31d6bf958b9a4f60aaa3cde8fc22474fc19edcfefe4129f26c52"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/identity/home.html",
+                      "bytes":  1523,
+                      "sha256":  "812d7cd39f892e3b177485d18ed295dfc9e8ab1577c12731e6917ad307d6a82d"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/login.html",
+                      "bytes":  2059,
+                      "sha256":  "96de303a093bdece4a6206ffac36393032b0601c802d3b95c8df9d43e5dfd74c"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/student/classes.html",
+                      "bytes":  3148,
+                      "sha256":  "2bccda258b08e46c7561e94771d1993b923932e453d6d864d663d5bfe34982ca"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/student/drop.html",
+                      "bytes":  1016,
+                      "sha256":  "dac9e818c6e90cb5de63480fde873ac9d15b9801055b6a7de58bc81cb3b21e25"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/student/result.html",
+                      "bytes":  401,
+                      "sha256":  "0958142032b71f29f0b58f570181f0d29dabc64965bf1d2264a910d1a10cee27"
+                  },
+                  {
+                      "path":  "src/main/resources/templates/student/shared.html",
+                      "bytes":  718,
+                      "sha256":  "647cf68f951caadaf70105f9a51d25f81b492ceb53d871c191125b914e309c87"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/AdminMaintenanceIT.java",
+                      "bytes":  18049,
+                      "sha256":  "a87d088a13d60b9587a921c249f70c8134b2100cb0b86b574f9ba357dd9ae194"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/AuthenticationIT.java",
+                      "bytes":  8716,
+                      "sha256":  "1824d64242d50d10b36bf3feb571b499e6797837675e2a71888ff2d36954be46"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/CatalogDatabaseIT.java",
+                      "bytes":  9259,
+                      "sha256":  "9fb6e9ba5f3a3c94e4f8946971ffdd20a87a06bc380367845a343d3efffb6184"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/DatabaseRuntimeFailureIT.java",
+                      "bytes":  3677,
+                      "sha256":  "636612b98e4775dd58b386c2b38ec56f6592bcdc22142697f6d63d8f917e68e2"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/DatabaseUnavailableIT.java",
+                      "bytes":  2489,
+                      "sha256":  "0c593dc93d0c38b383e4ea2c84d5ce9c644963b38f328d30482a484015cdbbde"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/SharedContentIT.java",
+                      "bytes":  17413,
+                      "sha256":  "1611ac2504c3cf0b8ba7376b853597055826943d5fc5499fc33d39fba866d67f"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/SqlServerTestDatabase.java",
+                      "bytes":  2665,
+                      "sha256":  "60c8b9273b07559d918e51f3a4af7116de7207e0841c74c1a1af4f936f00e0a9"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/StudentEnrollmentIT.java",
+                      "bytes":  17823,
+                      "sha256":  "c56524ebc51f44c6a8451b6a549adbd29a8997e35f7c25b1ace83fa65b4d67dd"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/TeacherGradesIT.java",
+                      "bytes":  18139,
+                      "sha256":  "4c22e759104527fd2f40e11af5d5f4edf1304e07e9d6ea9fd207322d891d81b7"
+                  },
+                  {
+                      "path":  "src/test/java/cn/edu/course/WebSession.java",
+                      "bytes":  2187,
+                      "sha256":  "d8c829fd503ce048f8653555a174b5bc536b3058597ed7984a65cbe7d54cd3fc"
+                  },
+                  {
+                      "path":  "src/test/resources/sql/content-browser-fixture.sql",
+                      "bytes":  1395,
+                      "sha256":  "f2ebb1009434d8bc46b263f2bb566ccac06e03ce572a82ebdce4b61887ecda45"
+                  },
+                  {
+                      "path":  "src/test/resources/sql/enrollment-browser-fixture.sql",
+                      "bytes":  1384,
+                      "sha256":  "e911baa93289fad081e35702a7f845843ed85d2a458db9957dd0b499c4105083"
+                  },
+                  {
+                      "path":  "src/test/resources/sql/grades-browser-fixture.sql",
+                      "bytes":  1841,
+                      "sha256":  "26aefc35b7cfe7efa6acf78eb9113f4e80c5840c02caa88fc79a4fad459198d3"
+                  }
+              ]
+}

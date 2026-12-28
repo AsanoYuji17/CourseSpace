@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-28T06:27:52.078Z",
+  "browser": "151.0.7922.174",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    "teacher navigation lists only assigned classes with live capacity counts; empty classes and owner-only teachers have clear empty states; mobile table scrolls",
+    "roster shows NULL, zero and 100 distinctly; another class instructor and the course owner without this teaching assignment are denied",
+    "before enrollment cutoff no grade action is offered; a direct final POST is also refused",
+    "a separate confirmation page names the actual student and score; preview alone does not write a grade",
+    "server rejects out-of-range scores, decimals, scientific notation, negatives, empty scores and missing CSRF without writing",
+    "two real teacher sessions confirm competing scores: exactly one writes; the student sees that score immediately; forged student query parameters cannot reveal it to another student",
+    "administrator reassignment invalidates an already-open old instructor confirmation; the new instructor can record the grade using the existing session",
+    "zero and full marks stay immutable after direct repeat requests; no edit or reset action is present"
+  ],
+  "concurrentStatuses": [
+    302,
+    409
+  ],
+  "savedGrade": 75,
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 403,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/DEMO_OPEN/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade/confirm"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_S1/grade"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/BG_CLOSED/BG_SWITCH/01/students/BG_S1/grade"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_ZERO/grade"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/BG_CLOSED/BG_GRADES/01/students/BG_FULL/grade"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "exclusive temporary SQL Server database; demo grades untouched"
+}

@@ -1,0 +1,149 @@
+﻿{
+    "recordedAt":  "2026-12-28T14:25:10.6384228+08:00",
+    "baseCommit":  "7b6e0fc",
+    "command":  "mvnw.cmd -o -B -ntp clean verify",
+    "tests":  65,
+    "failures":  0,
+    "errors":  0,
+    "skipped":  0,
+    "suites":  [
+                   {
+                       "suite":  "cn.edu.course.AdminMaintenanceIT",
+                       "tests":  10,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "referencedPeopleCoursesTermsAndClassesCannotBeDeleted",
+                                     "validatesClassCapacityKeysAndForeignReferencesAndUpdatesPublicCatalog",
+                                     "rejectsDuplicateAndInvalidPersonFormsWithoutLeakingPasswordOrCreatingAccounts",
+                                     "maintainsCourseAndChangesOwnerWithoutChangingExistingChaptersOrClassTeachers",
+                                     "validatesAndMaintainsTermWindowsWithSecondPrecision",
+                                     "rejectsNonAdminsAndMissingCsrfAcrossEveryMaintenanceArea",
+                                     "capacityUpdateReadsTheCountAfterAnotherWriterCommits",
+                                     "profileInsertFailureRollsBackTheNewAccount",
+                                     "createsUpdatesAndDeletesBothPersonKindsWithUsableHashedAccountsAndSessionRevocation",
+                                     "failedAccountDeleteRollsBackProfileAndKeepsAnExistingSessionValid"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.AuthenticationIT",
+                       "tests":  7,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "anonymousVisitorsKeepPublicCatalogButMustLogInForEachPrivateHome",
+                                     "allSixSeededAccountsUseDatabaseIdentityAndStayWithinTheirRole",
+                                     "logoutRequiresPostAndCsrfThenInvalidatesTheOldSession",
+                                     "submittedRoleAndRedirectParametersCannotChangeDatabaseIdentityOrDestination",
+                                     "invalidAndBoundaryCredentialsDoNotAuthenticateOrLeakExistence",
+                                     "loginRequiresTheCorrectSessionsCsrfToken",
+                                     "disabledAccountsAndMissingProfilesCannotLogIn"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.CatalogDatabaseIT",
+                       "tests":  9,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "rejectsDuplicateAccountAndWrongProfileRole",
+                                     "joinsClassesAndCountsActualEnrollments",
+                                     "refusesToRecreateAnExistingSchema",
+                                     "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+                                     "rejectsNonPositiveCapacityAndInvalidWindow",
+                                     "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+                                     "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+                                     "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+                                     "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.DatabaseRuntimeFailureIT",
+                       "tests":  1,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "authenticatedReadAndWriteFailuresStayHelpfulAndRecoveryPreservesData"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.DatabaseUnavailableIT",
+                       "tests":  3,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+                                     "rendersLoginAndHandlesActualAuthenticationDatabaseFailure",
+                                     "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.SharedContentIT",
+                       "tests":  11,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "unselectedStudentsAndTamperedCourseChapterPairsNeverReceiveBodies",
+                                     "anotherTermEnrollmentStillGrantsReadAccessAfterDroppingTheOpenTerm",
+                                     "oldOwnerWhoStillTeachesRetainsReadAccessOnly",
+                                     "ownerWhoDoesNotTeachAnyClassCanPublishEditAndDeleteSharedChapters",
+                                     "invalidInputAndDuplicatePositionsPreserveExistingContent",
+                                     "dropRevokesDirectBodyAndLinkAccessInTheSameLoggedInSession",
+                                     "plainTextIsEscapedAndLegacyDangerousLinksAreNeverRendered",
+                                     "aQueuedOldOwnerWriteRechecksCommittedOwnershipBeforeChangingContent",
+                                     "roleCsrfAndSafeGetRulesApplyToEveryContentWrite",
+                                     "instructorsCanReadButCannotForgeAnyContentMaintenanceOperation",
+                                     "changingOwnerRevokesAllOldSessionWritesAndTransfersExistingContent"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.StudentEnrollmentIT",
+                       "tests":  12,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "anEnrollRequestAlreadyWaitingForALockIsRejectedAfterTheDeadline",
+                                     "futureAndClosedTermsRejectBothEnrollAndDropWithoutChangingRecords",
+                                     "studentIdentityComesFromTheSessionAndOthersEnrollmentsAreNotVisibleOrDroppable",
+                                     "selectsDropsAndReselectsAcrossClassesWithLiveCountsAndNoGetSideEffects",
+                                     "sameStudentConcurrentlyChoosingTwoClassesGetsOnlyOneEnrollment",
+                                     "aDropRequestAlreadyWaitingForALockPreservesItsRecordAfterTheDeadline",
+                                     "twoActualHttpSessionsCompeteForTheLastSeatAndAReleasedSeatCanBeUsed",
+                                     "outlinesExposeTitlesOnlyAndAnEmptyPersonalScheduleIsClear",
+                                     "sameCourseCanBeSelectedInAnotherTermAndRecordedGradesSurviveReopenedWindows",
+                                     "rejectsOtherRolesMissingCsrfMalformedKeysAndDeletedClasses",
+                                     "theSharedSqlWindowPolicyIncludesStartAndExcludesEndAtDatabasePrecision",
+                                     "realEnrollmentAndAdministratorCapacityChangeCannotLeaveAnOverfullClass"
+                                 ]
+                   },
+                   {
+                       "suite":  "cn.edu.course.TeacherGradesIT",
+                       "tests":  12,
+                       "failures":  0,
+                       "errors":  0,
+                       "skipped":  0,
+                       "cases":  [
+                                     "studentGradeQueriesCannotSelectOtherStudentsAndEmptySchedulesAreClear",
+                                     "rejectsInvalidRawScoresBeforeSqlServerCanTruncateThem",
+                                     "rolesCsrfAndMalformedIdentifiersAreRejectedWithoutChangingGrades",
+                                     "confirmationDoesNotWriteAndFinalSubmissionPreservesZeroHundredAndNull",
+                                     "aDroppedEnrollmentCannotBeGradedFromAnOldConfirmation",
+                                     "gradeWindowIncludesExactCutoffAtDatabasePrecision",
+                                     "futureAndOpenTermsRejectFormsConfirmationAndDirectFinalWrites",
+                                     "queuedWritesRecheckInstructorAndReopenedTermAfterDatabaseLockWaits",
+                                     "teachersSeeOnlyAssignedClassesWithCountsAndTheirOwnStudents",
+                                     "sameSessionLosesRosterAndGradeRightsWhenInstructorChanges",
+                                     "onlyCurrentInstructorCanGradeTheActualClassEnrollment",
+                                     "repeatedAndConcurrentFinalSubmissionsCannotOverwriteAnyGrade"
+                                 ]
+                   }
+               ],
+    "jarSha256":  "85a4d760ff7683e0fb07064ce3b62c673e53cf1ecc80c92313715cd0259d1a15"
+}

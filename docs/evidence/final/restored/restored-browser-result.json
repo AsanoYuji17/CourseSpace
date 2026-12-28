@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-28T06:29:21.987Z",
+  "browser": "151.0.7922.174",
+  "passed": 4,
+  "failed": 0,
+  "checks": [
+    "admin: restored real database login, authorized read, packaged CSS and POST logout",
+    "T001: restored real database login, authorized read, packaged CSS and POST logout",
+    "S002: restored real database login, authorized read, packaged CSS and POST logout",
+    "S003: restored real database login, authorized read, packaged CSS and POST logout"
+  ],
+  "unexpectedConsoleErrors": [],
+  "externalRequests": [],
+  "mode": "fresh packaged JAR after actual restore; all browser external requests blocked; no Maven build or database seeding; read-only business operations"
+}

@@ -1,0 +1,61 @@
+﻿{
+    "recordedAt":  "2026-12-28T14:29:03.7187008+08:00",
+    "sourceDatabase":  "course_website_demo",
+    "restoreDatabase":  "course_website_restore_test_bd20ce53a60449eb9fe59c5c7438ef41",
+    "passed":  true,
+    "backupPath":  "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\Backup\\course_website_demo_copy_only_bd20ce53a60449eb9fe59c5c7438ef41.bak",
+    "backupSha256":  "94fdccd9af7988f92ceea59e163740e38827953cab1154f24f42258676a42329",
+    "backupBytes":  4509696,
+    "copyOnly":  true,
+    "hasBackupChecksums":  true,
+    "backupServerVersion":  "17.0.1000",
+    "restoredFiles":  [
+                          "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\DATA\\course_website_restore_test_bd20ce53a60449eb9fe59c5c7438ef41_1.mdf",
+                          "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\DATA\\course_website_restore_test_bd20ce53a60449eb9fe59c5c7438ef41_2.ldf"
+                      ],
+    "sourceUnchanged":  true,
+    "allEightTablesAndSchemaMatch":  true,
+    "tableSnapshots":  {
+                           "accounts":  {
+                                            "count":  6,
+                                            "sha256":  "c8d592e2ea7802477144ceea2a07aecba7a7421b5e359064b2062dd4d9cdd921"
+                                        },
+                           "teachers":  {
+                                            "count":  2,
+                                            "sha256":  "051d0e1eb701a4cca54403e53f49808a59b006dcab766ad33d00de0d55732a0f"
+                                        },
+                           "students":  {
+                                            "count":  3,
+                                            "sha256":  "2e3e0c7087a0788219a7d7cf19d3b4cf8bb26b1d8932a530102bea0212ae0446"
+                                        },
+                           "courses":  {
+                                           "count":  2,
+                                           "sha256":  "fcd702d20438cc407ac832cfca775c9a1451f3eeff5d0d8d9f1ddc24d5530837"
+                                       },
+                           "terms":  {
+                                         "count":  2,
+                                         "sha256":  "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+                                     },
+                           "teaching_classes":  {
+                                                    "count":  4,
+                                                    "sha256":  "d0fa2e11c337232ef093a12c817361de819b1f96714fed44afd6beba7a126021"
+                                                },
+                           "chapters":  {
+                                            "count":  3,
+                                            "sha256":  "1d15f0795ade18828306c3f1436e3c1b8bf71c903fccf9b9d36ae5e51b240ba6"
+                                        },
+                           "enrollments":  {
+                                               "count":  5,
+                                               "sha256":  "25fd7f2d908029264b3c34c97878e58a209d4d218a6b93b4fc4517dc6b506067"
+                                           },
+                           "columnsSha256":  "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+                           "constraintsSha256":  "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+                       },
+    "sourceCheckdb":  "passed",
+    "restoreVerifyOnly":  "passed",
+    "actualRestore":  "passed",
+    "restoredCheckdb":  "passed",
+    "restoredCheckconstraints":  "passed",
+    "restoredApplication":  "passed",
+    "restoredDatabaseCleaned":  true
+}

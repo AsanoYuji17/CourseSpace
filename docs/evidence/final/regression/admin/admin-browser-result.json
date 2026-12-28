@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-28T06:26:23.026Z",
+  "browser": "151.0.7922.174",
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    "administrator home links to all five maintenance areas",
+    "teacher and student creation atomically creates usable accounts; names editable and identifiers read-only; mobile form fits",
+    "duplicate global account rejected; password is not redisplayed",
+    "course creation and semester-wide second-precision time settings; invalid window rejected",
+    "teaching class creation, teacher and capacity updates, correct counts and public catalog refresh",
+    "changing course owner preserves class teacher; referenced course deletion is refused",
+    "capacity cannot fall below the three existing enrollments",
+    "unreferenced records delete in dependency order; deleted person accounts lose their existing sessions",
+    "student sees no maintenance navigation and direct administrator URL is forbidden"
+  ],
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 409,
+      "path": "/admin/teachers"
+    },
+    {
+      "status": 400,
+      "path": "/admin/terms/BTERM"
+    },
+    {
+      "status": 409,
+      "path": "/admin/courses/BC01/delete"
+    },
+    {
+      "status": 400,
+      "path": "/admin/classes/DEMO_CLOSED/DB101/01"
+    },
+    {
+      "status": 403,
+      "path": "/admin/classes"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "exclusive temporary SQL Server database; demo data unchanged"
+}

@@ -1,0 +1,29 @@
+﻿{
+    "recordedAt":  "2026-12-28T14:33:36.8231599+08:00",
+    "database":  "course_website_demo",
+    "baseCommit":  "7b6e0fc",
+    "table_count":  8,
+    "foreign_key_count":  9,
+    "check_constraint_count":  15,
+    "account_count":  6,
+    "class_count":  4,
+    "chapter_count":  3,
+    "enrollment_count":  5,
+    "unrecorded_grade_count":  3,
+    "zero_grade_count":  1,
+    "full_grade_count":  1,
+    "remaining_test_databases":  0,
+    "listener":  [
+                     {
+                         "LocalAddress":  "127.0.0.1",
+                         "LocalPort":  8080,
+                         "OwningProcess":  29740
+                     }
+                 ],
+    "jdbcProbe":  [
+                      "JDBC read-only probe: SQL Server 17.0.1000.7, encrypted=TRUE"
+                  ],
+    "jarSha256":  "85a4d760ff7683e0fb07064ce3b62c673e53cf1ecc80c92313715cd0259d1a15",
+    "runningJarSha256":  "85a4d760ff7683e0fb07064ce3b62c673e53cf1ecc80c92313715cd0259d1a15",
+    "guideSha256":  "66404245c9b86fe98d2fdc6fbd8118d360b7937145c86687a50ae25bf538c993"
+}
