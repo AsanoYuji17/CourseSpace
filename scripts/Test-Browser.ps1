@@ -90,6 +90,15 @@ try {
     } finally { $enrollmentSeed.Dispose() }
     & node scripts/enrollment-browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Student enrollment browser checks failed.' }
+    $contentSeed = [System.Data.SqlClient.SqlConnection]::new("Server=$adoServer;Database=$database;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
+    try {
+        $contentSeed.Open()
+        $command = $contentSeed.CreateCommand()
+        $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/src/test/resources/sql/content-browser-fixture.sql")
+        $command.ExecuteNonQuery() | Out-Null
+    } finally { $contentSeed.Dispose() }
+    & node scripts/content-browser-check.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Shared teaching content browser checks failed.' }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

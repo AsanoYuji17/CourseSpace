@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{content/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5 content-page">
+  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-3" th:text="${id == null ? '发布章节' : '修改章节'}"></h1>
+  <p class="text-secondary" th:text="${course.title}"></p><p th:if="${error != null}" class="text-danger" role="alert" th:text="${error}"></p>
+  <form class="maintenance-form" method="post" th:object="${form}" th:action="${id == null} ? @{/teacher/courses/{code}/chapters(code=${course.courseCode})} : @{/teacher/courses/{code}/chapters/{id}(code=${course.courseCode},id=${id})}">
+    <div class="mb-3"><label class="form-label" for="position">章节序号</label><input class="form-control" id="position" type="number" min="1" max="2147483647" step="1" required th:field="*{position}"><div class="form-text">正整数，同一课程内不能重复；按序号排列。</div></div>
+    <div class="mb-3"><label class="form-label" for="title">章节标题</label><input class="form-control" id="title" maxlength="200" required th:field="*{title}"></div>
+    <div class="mb-3"><label class="form-label" for="body">章节正文</label><textarea class="form-control" id="body" rows="12" th:field="*{body}"></textarea><div class="form-text">纯文本，保留换行，不解析 HTML。</div></div>
+    <div class="mb-4"><label class="form-label" for="externalUrl">外部资料链接（可选）</label><input class="form-control" id="externalUrl" type="url" maxlength="2000" th:field="*{externalUrl}"><div class="form-text">仅支持 http 或 https 地址。</div></div>
+    <button class="btn btn-primary" type="submit" th:text="${id == null ? '发布章节' : '保存章节'}"></button>
+    <a class="ms-3" th:href="@{/teacher/courses/{code}/outline(code=${course.courseCode})}">取消</a>
+  </form>
+</main></body></html>

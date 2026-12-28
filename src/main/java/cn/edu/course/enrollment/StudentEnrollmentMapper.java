@@ -51,8 +51,4 @@ public interface StudentEnrollmentMapper {
             + "WHERE e.student_no=#{student} AND e.term_code=#{term} AND e.course_code=#{course} AND e.class_no=#{number} AND e.final_grade IS NULL AND " + OPEN_WINDOW)
     int dropWhenOpen(@Param("student") String student, @Param("term") String term, @Param("course") String course, @Param("number") String number);
 
-    @Select("SELECT course_code,title,introduction FROM dbo.courses WHERE course_code=#{course}")
-    EnrollmentRows.CourseOutline course(String course);
-    @Select("SELECT position,title FROM dbo.chapters WHERE course_code=#{course} ORDER BY position")
-    List<EnrollmentRows.ChapterTitle> outline(String course);
 }

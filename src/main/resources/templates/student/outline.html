@@ -1,7 +1,0 @@
-<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{student/shared :: head}"></head>
-<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{student/shared :: navigation}"></nav><h1 class="h3 mb-3" th:text="${course.title}"></h1>
-  <p class="text-secondary" th:text="${course.introduction}"></p><h2 class="h6 fw-semibold mt-4 mb-3">课程大纲</h2>
-  <p th:if="${#lists.isEmpty(chapters)}" class="text-secondary">暂未发布章节。</p>
-  <ol class="ps-4"><li th:each="chapter : ${chapters}" class="mb-2" th:value="${chapter.position}" th:text="${chapter.title}"></li></ol>
-</main></body></html>

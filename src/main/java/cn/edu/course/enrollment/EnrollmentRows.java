@@ -13,6 +13,4 @@ public final class EnrollmentRows {
         public boolean canDrop() { return windowOpen && selectedHere && !hasGrade; }
     }
     public record Existing(String classNo, boolean hasGrade) { }
-    public record CourseOutline(String courseCode, String title, String introduction) { }
-    public record ChapterTitle(int position, String title) { }
 }

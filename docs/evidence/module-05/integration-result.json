@@ -1,0 +1,125 @@
+{
+  "recordedAt": "2026-12-28T13:00:16+08:00",
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Local.ps1",
+  "baseCommit": "babb3f7",
+  "tests": 52,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "suite": "cn.edu.course.AdminMaintenanceIT",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "14.646",
+      "cases": [
+        "referencedPeopleCoursesTermsAndClassesCannotBeDeleted",
+        "validatesClassCapacityKeysAndForeignReferencesAndUpdatesPublicCatalog",
+        "rejectsDuplicateAndInvalidPersonFormsWithoutLeakingPasswordOrCreatingAccounts",
+        "maintainsCourseAndChangesOwnerWithoutChangingExistingChaptersOrClassTeachers",
+        "validatesAndMaintainsTermWindowsWithSecondPrecision",
+        "rejectsNonAdminsAndMissingCsrfAcrossEveryMaintenanceArea",
+        "capacityUpdateReadsTheCountAfterAnotherWriterCommits",
+        "profileInsertFailureRollsBackTheNewAccount",
+        "createsUpdatesAndDeletesBothPersonKindsWithUsableHashedAccountsAndSessionRevocation",
+        "failedAccountDeleteRollsBackProfileAndKeepsAnExistingSessionValid"
+      ]
+    },
+    {
+      "suite": "cn.edu.course.AuthenticationIT",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "5.795",
+      "cases": [
+        "anonymousVisitorsKeepPublicCatalogButMustLogInForEachPrivateHome",
+        "allSixSeededAccountsUseDatabaseIdentityAndStayWithinTheirRole",
+        "logoutRequiresPostAndCsrfThenInvalidatesTheOldSession",
+        "submittedRoleAndRedirectParametersCannotChangeDatabaseIdentityOrDestination",
+        "invalidAndBoundaryCredentialsDoNotAuthenticateOrLeakExistence",
+        "loginRequiresTheCorrectSessionsCsrfToken",
+        "disabledAccountsAndMissingProfilesCannotLogIn"
+      ]
+    },
+    {
+      "suite": "cn.edu.course.CatalogDatabaseIT",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "4.194",
+      "cases": [
+        "rejectsDuplicateAccountAndWrongProfileRole",
+        "joinsClassesAndCountsActualEnrollments",
+        "refusesToRecreateAnExistingSchema",
+        "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+        "rejectsNonPositiveCapacityAndInvalidWindow",
+        "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+        "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+        "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+        "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+      ]
+    },
+    {
+      "suite": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "1.577",
+      "cases": [
+        "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+        "rendersLoginAndHandlesActualAuthenticationDatabaseFailure",
+        "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+      ]
+    },
+    {
+      "suite": "cn.edu.course.SharedContentIT",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "7.653",
+      "cases": [
+        "unselectedStudentsAndTamperedCourseChapterPairsNeverReceiveBodies",
+        "anotherTermEnrollmentStillGrantsReadAccessAfterDroppingTheOpenTerm",
+        "oldOwnerWhoStillTeachesRetainsReadAccessOnly",
+        "ownerWhoDoesNotTeachAnyClassCanPublishEditAndDeleteSharedChapters",
+        "invalidInputAndDuplicatePositionsPreserveExistingContent",
+        "dropRevokesDirectBodyAndLinkAccessInTheSameLoggedInSession",
+        "plainTextIsEscapedAndLegacyDangerousLinksAreNeverRendered",
+        "aQueuedOldOwnerWriteRechecksCommittedOwnershipBeforeChangingContent",
+        "roleCsrfAndSafeGetRulesApplyToEveryContentWrite",
+        "instructorsCanReadButCannotForgeAnyContentMaintenanceOperation",
+        "changingOwnerRevokesAllOldSessionWritesAndTransfersExistingContent"
+      ]
+    },
+    {
+      "suite": "cn.edu.course.StudentEnrollmentIT",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "14.467",
+      "cases": [
+        "anEnrollRequestAlreadyWaitingForALockIsRejectedAfterTheDeadline",
+        "futureAndClosedTermsRejectBothEnrollAndDropWithoutChangingRecords",
+        "studentIdentityComesFromTheSessionAndOthersEnrollmentsAreNotVisibleOrDroppable",
+        "selectsDropsAndReselectsAcrossClassesWithLiveCountsAndNoGetSideEffects",
+        "sameStudentConcurrentlyChoosingTwoClassesGetsOnlyOneEnrollment",
+        "aDropRequestAlreadyWaitingForALockPreservesItsRecordAfterTheDeadline",
+        "twoActualHttpSessionsCompeteForTheLastSeatAndAReleasedSeatCanBeUsed",
+        "outlinesExposeTitlesOnlyAndAnEmptyPersonalScheduleIsClear",
+        "sameCourseCanBeSelectedInAnotherTermAndRecordedGradesSurviveReopenedWindows",
+        "rejectsOtherRolesMissingCsrfMalformedKeysAndDeletedClasses",
+        "theSharedSqlWindowPolicyIncludesStartAndExcludesEndAtDatabasePrecision",
+        "realEnrollmentAndAdministratorCapacityChangeCannotLeaveAnOverfullClass"
+      ]
+    }
+  ],
+  "jarSha256": "6e45f0c08bca71a93feed15673650a58ffbe84598c7ffe060ebe4809d576bd2b",
+  "note": "Final verify including the permission-error navigation correction: 52 real SQL Server/HTTP tests passed. The same packaged JAR is used for browser checks and local demo."
+}

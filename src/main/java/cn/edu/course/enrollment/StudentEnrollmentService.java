@@ -22,8 +22,6 @@ public class StudentEnrollmentService {
         key(term, course, number);
         return required(mapper.ownClass(student(), term, course, number));
     }
-    public EnrollmentRows.CourseOutline course(String course) { identifier(course, 20); return required(mapper.course(course)); }
-    public List<EnrollmentRows.ChapterTitle> outline(String course) { return mapper.outline(course); }
 
     @Transactional
     public void enroll(String term, String course, String number) {

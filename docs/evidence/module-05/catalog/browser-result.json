@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-28T04:59:14.787Z",
+  "browser": "151.0.7922.174",
+  "passed": 6,
+  "failed": 0,
+  "checks": [
+    "desktop: redirect, Chinese catalog, 4 classes, counts, no private data, local CSS",
+    "navigation link: reloads course catalog",
+    "mobile: no page overflow; teaching-class table scrolls to remaining-seat columns",
+    "fresh browser, external requests blocked: catalog and packaged styles work",
+    "real empty database: empty-state message, no table",
+    "real database outage: helpful 503 page and working retry link (expected HTTP error)"
+  ],
+  "consoleErrors": [],
+  "expectedHttpErrors": [
+    503
+  ],
+  "externalRequests": [],
+  "limitation": "Browser-side external network blocking; physical network disconnection is not performed."
+}

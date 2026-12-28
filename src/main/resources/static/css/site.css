@@ -14,3 +14,6 @@ body { color: #212529; }
 .student-table { min-width: 920px; }
 .student-table th { white-space: nowrap; }
 .student-table td { padding-top: 1rem; padding-bottom: 1rem; }
+.reading-content { max-width: 800px; }
+.content-text, .content-page { overflow-wrap: anywhere; }
+.chapter-body { white-space: pre-wrap; line-height: 1.8; }

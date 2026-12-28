@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-28T05:00:28.788Z",
+  "browser": "151.0.7922.174",
+  "passed": 6,
+  "failed": 0,
+  "checks": [
+    "student navigation, empty personal schedule and chapter-title-only pre-enrollment outline",
+    "real enrollment updates personal schedule; a stale second-class form is rejected; mobile table stays within its scroll region",
+    "drop confirmation releases the seat, another teacher can be selected, and another student cannot see the first students enrollment",
+    "before-start and after-cutoff classes have no action button and direct requests are still refused",
+    "two real browser sessions compete for one seat: exactly one succeeds; the loser can enroll after the winner drops",
+    "administrator teaching-class counts immediately reflect the successful student transaction"
+  ],
+  "raceStatuses": [
+    409,
+    302
+  ],
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 409,
+      "path": "/student/classes/B_OPEN/B_FLOW/02/enroll"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/DEMO_CLOSED/B_CLOSED/01/enroll"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/B_FUTURE/B_FUTURE/01/enroll"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/B_OPEN/B_RACE/01/enroll"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "exclusive temporary SQL Server database; all enrollment writes stay outside the demo database"
+}

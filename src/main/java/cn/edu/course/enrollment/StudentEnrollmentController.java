@@ -22,11 +22,6 @@ public class StudentEnrollmentController {
     public String classes(Model model) { model.addAttribute("rows", service.available()); model.addAttribute("mine", false); return "student/classes"; }
     @GetMapping("/enrollments")
     public String mine(Model model) { model.addAttribute("rows", service.mine()); model.addAttribute("mine", true); return "student/classes"; }
-    @GetMapping("/courses/{course}/outline")
-    public String outline(@PathVariable String course, Model model) {
-        model.addAttribute("course", service.course(course)); model.addAttribute("chapters", service.outline(course));
-        return "student/outline";
-    }
     @PostMapping("/classes/{term}/{course}/{number}/enroll")
     public String enroll(@PathVariable String term, @PathVariable String course, @PathVariable String number, RedirectAttributes flash) {
         service.enroll(term, course, number); flash.addFlashAttribute("message", "选课成功。"); return "redirect:/student/enrollments";
