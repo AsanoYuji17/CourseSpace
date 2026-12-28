@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{admin/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{admin/shared :: navigation}"></nav><div class="maintenance-form">
+  <div th:replace="~{admin/shared :: form-title}"></div>
+  <form method="post" th:action="${action}">
+    <div class="mb-3"><label for="termCode" class="form-label">学期</label>
+      <input th:if="${editing}" id="termCode" name="termCode" class="form-control" th:value="${form.termCode}" readonly>
+      <select th:unless="${editing}" id="termCode" name="termCode" class="form-select" required><option value="">请选择学期</option><option th:each="term : ${terms}" th:value="${term.code}" th:text="${term.name + '（' + term.code + '）'}" th:selected="${term.code == form.termCode}"></option></select>
+    </div>
+    <div class="mb-3"><label for="courseCode" class="form-label">课程</label>
+      <input th:if="${editing}" id="courseCode" name="courseCode" class="form-control" th:value="${form.courseCode}" readonly>
+      <select th:unless="${editing}" id="courseCode" name="courseCode" class="form-select" required><option value="">请选择课程</option><option th:each="course : ${courses}" th:value="${course.code}" th:text="${course.name + '（' + course.code + '）'}" th:selected="${course.code == form.courseCode}"></option></select>
+    </div>
+    <div class="mb-3"><label for="classNo" class="form-label">班号</label><input id="classNo" name="classNo" class="form-control" th:value="${form.classNo}" maxlength="10" pattern="[A-Za-z0-9_\-]+" th:readonly="${editing}" required><p class="form-text">班号在同一学期、同一课程内唯一。</p></div>
+    <div class="mb-3"><label for="teacherNo" class="form-label">授课教师</label><select id="teacherNo" name="teacherNo" class="form-select" required><option value="">请选择教师</option><option th:each="teacher : ${teachers}" th:value="${teacher.code}" th:text="${teacher.name + '（' + teacher.code + '）'}" th:selected="${teacher.code == form.teacherNo}"></option></select></div>
+    <div class="mb-3"><label for="capacity" class="form-label">容量</label><input id="capacity" name="capacity" class="form-control" type="number" min="1" max="2147483647" step="1" th:value="${form.capacity}" required></div>
+    <div th:replace="~{admin/shared :: buttons}"></div>
+  </form></div>
+</main></body></html>

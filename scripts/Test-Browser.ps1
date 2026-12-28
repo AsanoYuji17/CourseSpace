@@ -79,6 +79,8 @@ try {
     $env:COURSE_AUTH_BASE_URL = $env:COURSE_EMPTY_BASE_URL
     & node scripts/auth-browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Authentication browser checks failed.' }
+    & node scripts/admin-browser-check.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Administrator browser checks failed.' }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

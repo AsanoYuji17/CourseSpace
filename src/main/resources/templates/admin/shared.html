@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:fragment="head">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${pageTitle + ' · 课程教学网站'}">管理员维护</title><link rel="icon" href="data:,">
+  <link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}"><link rel="stylesheet" th:href="@{/css/site.css}">
+</head><body>
+<nav th:fragment="navigation" class="d-flex flex-wrap gap-3 mb-4" aria-label="管理员维护">
+  <a th:href="@{/admin}">管理员主页</a><a th:href="@{/admin/teachers}">教师管理</a><a th:href="@{/admin/students}">学生管理</a>
+  <a th:href="@{/admin/courses}">课程管理</a><a th:href="@{/admin/terms}">学期管理</a><a th:href="@{/admin/classes}">教学班管理</a>
+</nav>
+<div th:fragment="form-title" class="mb-4">
+  <h1 class="h3 mb-3" th:text="${(editing ? '修改 · ' : '新增 · ') + pageTitle}">维护</h1>
+  <p th:if="${error != null}" class="text-danger" role="alert" th:text="${error}"></p>
+</div>
+<div th:fragment="buttons" class="d-flex gap-3 align-items-center mt-4">
+  <button type="submit" class="btn btn-primary">保存</button><a th:href="${basePath}">取消</a>
+</div>
+</body></html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{admin/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{admin/shared :: navigation}"></nav>
+  <div class="d-flex justify-content-between align-items-center mb-4 gap-3">
+    <h1 class="h3 mb-0" th:text="${pageTitle}">管理</h1><a class="btn btn-primary" th:href="${basePath + '/new'}">新增</a>
+  </div>
+  <p th:if="${message != null}" th:text="${message}" class="text-success" role="status"></p>
+  <p th:if="${#lists.isEmpty(rows)}" class="text-secondary" role="status">暂无记录。</p>
+  <div th:unless="${#lists.isEmpty(rows)}" class="table-responsive" tabindex="0" aria-label="管理列表">
+    <table class="table align-middle admin-table"><thead class="table-light"><tr>
+      <th th:each="heading : ${headers}" th:text="${heading}" scope="col"></th><th scope="col">操作</th>
+    </tr></thead><tbody><tr th:each="row : ${rows}">
+      <td th:each="cell : ${row.cells}" th:text="${cell}"></td>
+      <td class="text-nowrap"><a th:href="${row.editUrl}">修改</a><a class="ms-3" th:href="${row.deleteUrl}">删除</a></td>
+    </tr></tbody></table>
+  </div>
+</main></body></html>

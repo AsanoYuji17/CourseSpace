@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{admin/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{admin/shared :: navigation}"></nav><div class="maintenance-form">
+  <div th:replace="~{admin/shared :: form-title}"></div>
+  <form method="post" th:action="${action}">
+    <div class="mb-3"><label for="code" class="form-label">课程代码</label><input id="code" name="code" class="form-control" th:value="${form.code}" maxlength="20" pattern="[A-Za-z0-9_\-]+" th:readonly="${editing}" required></div>
+    <div class="mb-3"><label for="name" class="form-label">课程名称</label><input id="name" name="name" class="form-control" th:value="${form.name}" maxlength="100" required></div>
+    <div class="mb-3"><label for="introduction" class="form-label">课程简介</label><textarea id="introduction" name="introduction" class="form-control" rows="4" maxlength="2000" th:text="${form.introduction}"></textarea></div>
+    <div class="mb-3"><label for="teacherNo" class="form-label">课程负责人</label><select id="teacherNo" name="teacherNo" class="form-select" required>
+      <option value="">请选择教师</option><option th:each="teacher : ${teachers}" th:value="${teacher.code}" th:text="${teacher.name + '（' + teacher.code + '）'}" th:selected="${teacher.code == form.teacherNo}"></option>
+    </select></div>
+    <div th:replace="~{admin/shared :: buttons}"></div>
+  </form></div>
+</main></body></html>

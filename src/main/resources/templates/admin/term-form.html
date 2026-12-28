@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{admin/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{admin/shared :: navigation}"></nav><div class="maintenance-form">
+  <div th:replace="~{admin/shared :: form-title}"></div>
+  <form method="post" th:action="${action}">
+    <div class="mb-3"><label for="code" class="form-label">学期代码</label><input id="code" name="code" class="form-control" th:value="${form.code}" maxlength="20" pattern="[A-Za-z0-9_\-]+" th:readonly="${editing}" required></div>
+    <div class="mb-3"><label for="name" class="form-label">学期名称</label><input id="name" name="name" class="form-control" th:value="${form.name}" maxlength="100" required></div>
+    <div class="mb-3"><label for="startsAt" class="form-label">选退课开始时间</label><input id="startsAt" name="startsAt" class="form-control" type="datetime-local" step="1" th:value="${form.startsAt}" required></div>
+    <div class="mb-3"><label for="endsAt" class="form-label">选退课截止时间</label><input id="endsAt" name="endsAt" class="form-control" type="datetime-local" step="1" th:value="${form.endsAt}" required></div>
+    <p class="form-text">使用本机时间（北京时间）。开始时刻开放，到截止时刻关闭，适用于该学期所有教学班。</p>
+    <div th:replace="~{admin/shared :: buttons}"></div>
+  </form></div>
+</main></body></html>

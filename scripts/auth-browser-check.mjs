@@ -7,7 +7,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require('../.tools/browser/node_modules/playwright');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const output = path.join(root, 'docs/evidence/module-02');
+const output = path.join(root, 'docs/evidence/module-03/identity');
 await mkdir(output, { recursive: true });
 const base = process.env.COURSE_AUTH_BASE_URL;
 assert.ok(base, 'Run scripts/Test-Browser.ps1 to use the disposable authentication test database.');

@@ -12,6 +12,7 @@
 <header th:replace="~{fragments/navigation :: header}"></header>
 <main class="container py-5">
   <h1 class="h3 mb-4" th:text="${currentUser.role.label + '主页'}">个人主页</h1>
+  <div th:if="${currentUser.role.name() == 'ADMIN'}"><nav th:replace="~{admin/shared :: navigation}"></nav></div>
   <dl class="row identity-details mb-4">
     <dt class="col-4 col-sm-2">姓名</dt><dd class="col-8 col-sm-10" th:text="${currentUser.displayName}">姓名</dd>
     <dt class="col-4 col-sm-2" th:text="${currentUser.role.identifierLabel}">账号</dt>

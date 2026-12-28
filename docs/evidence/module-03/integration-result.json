@@ -1,0 +1,79 @@
+{
+  "recordedAt": "2026-12-28T03:34:47.090506+00:00",
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Local.ps1",
+  "total": 29,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "cn.edu.course.AdminMaintenanceIT",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "referencedPeopleCoursesTermsAndClassesCannotBeDeleted",
+        "validatesClassCapacityKeysAndForeignReferencesAndUpdatesPublicCatalog",
+        "rejectsDuplicateAndInvalidPersonFormsWithoutLeakingPasswordOrCreatingAccounts",
+        "maintainsCourseAndChangesOwnerWithoutChangingExistingChaptersOrClassTeachers",
+        "validatesAndMaintainsTermWindowsWithSecondPrecision",
+        "rejectsNonAdminsAndMissingCsrfAcrossEveryMaintenanceArea",
+        "capacityUpdateReadsTheCountAfterAnotherWriterCommits",
+        "profileInsertFailureRollsBackTheNewAccount",
+        "createsUpdatesAndDeletesBothPersonKindsWithUsableHashedAccountsAndSessionRevocation",
+        "failedAccountDeleteRollsBackProfileAndKeepsAnExistingSessionValid"
+      ]
+    },
+    {
+      "name": "cn.edu.course.AuthenticationIT",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "anonymousVisitorsKeepPublicCatalogButMustLogInForEachPrivateHome",
+        "allSixSeededAccountsUseDatabaseIdentityAndStayWithinTheirRole",
+        "logoutRequiresPostAndCsrfThenInvalidatesTheOldSession",
+        "submittedRoleAndRedirectParametersCannotChangeDatabaseIdentityOrDestination",
+        "invalidAndBoundaryCredentialsDoNotAuthenticateOrLeakExistence",
+        "loginRequiresTheCorrectSessionsCsrfToken",
+        "disabledAccountsAndMissingProfilesCannotLogIn"
+      ]
+    },
+    {
+      "name": "cn.edu.course.CatalogDatabaseIT",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "rejectsDuplicateAccountAndWrongProfileRole",
+        "joinsClassesAndCountsActualEnrollments",
+        "refusesToRecreateAnExistingSchema",
+        "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+        "rejectsNonPositiveCapacityAndInvalidWindow",
+        "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+        "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+        "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+        "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+      ]
+    },
+    {
+      "name": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+        "rendersLoginAndHandlesActualAuthenticationDatabaseFailure",
+        "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+      ]
+    }
+  ],
+  "baseCommit": "3ea7bd7",
+  "jarSha256": "2090a284645e409aa2d39402d347471f9ad0e80b1d24c7cbe424fd5099c04b6a",
+  "note": "Final packaging refreshed the HTML pattern fix; Java source matches the successful integration run. Browser checks exercised the final package.",
+  "status": "uncommitted, awaiting administrator module acceptance"
+}

@@ -7,3 +7,7 @@ body { color: #212529; }
 .catalog-table td:not(.course-cell) { white-space: nowrap; }
 .login-form { max-width: 420px; }
 .identity-details { max-width: 720px; }
+.maintenance-form { max-width: 640px; }
+.admin-table th { white-space: nowrap; }
+.admin-table td { max-width: 420px; min-width: 80px; overflow-wrap: anywhere; }
+.identity-details dd { overflow-wrap: anywhere; }
