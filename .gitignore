@@ -1,0 +1,12 @@
+/target/
+/.tools/
+/logs/
+/config/application-local.*
+*.bak
+*.log
+*.pid
+~$*
+.idea/
+*.iml
+__pycache__/
+node_modules/

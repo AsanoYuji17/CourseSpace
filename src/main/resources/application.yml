@@ -1,0 +1,19 @@
+server:
+  address: 127.0.0.1
+  port: ${COURSE_PORT:8080}
+spring:
+  application:
+    name: course-website
+  datasource:
+    url: jdbc:sqlserver://${COURSE_DB_SERVER:127.0.0.1:1433};databaseName=${COURSE_DB_NAME:course_website_demo};integratedSecurity=true;authenticationScheme=NativeAuthentication;encrypt=true;trustServerCertificate=true;loginTimeout=5
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    hikari:
+      maximum-pool-size: 5
+      connection-timeout: 5000
+      initialization-fail-timeout: -1
+  sql:
+    init:
+      mode: never
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true

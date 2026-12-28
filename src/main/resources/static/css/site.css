@@ -1,0 +1,7 @@
+body { color: #212529; }
+.site-title { font-size: 1.125rem; font-weight: 600; }
+.catalog-table { min-width: 760px; }
+.catalog-table th { white-space: nowrap; }
+.catalog-table td { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+.course-cell { width: 34%; min-width: 260px; overflow-wrap: anywhere; }
+.catalog-table td:not(.course-cell) { white-space: nowrap; }

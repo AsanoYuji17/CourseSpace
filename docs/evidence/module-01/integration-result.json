@@ -1,0 +1,41 @@
+{
+  "recordedAt": "2026-12-28T02:54:22.861391+00:00",
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Local.ps1",
+  "database": "real SQL Server 17.0.1000.7, Windows integrated authentication, encrypted connection",
+  "total": 11,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "cn.edu.course.CatalogDatabaseIT",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "rejectsDuplicateAccountAndWrongProfileRole",
+        "joinsClassesAndCountsActualEnrollments",
+        "refusesToRecreateAnExistingSchema",
+        "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+        "rejectsNonPositiveCapacityAndInvalidWindow",
+        "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+        "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+        "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+        "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+      ]
+    },
+    {
+      "name": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+        "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+      ]
+    }
+  ],
+  "jarSha256": "f5feca2a7939e9de137f5bf873442f6bf7e4b15ea1a7639da4c534dab8091796"
+}

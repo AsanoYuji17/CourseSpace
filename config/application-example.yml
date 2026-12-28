@@ -1,0 +1,8 @@
+# Optional: copy to config/application-local.yml, set SPRING_PROFILES_ACTIVE=local.
+# Local configuration is ignored by Git. Prefer COURSE_DB_SERVER / COURSE_DB_NAME for the usual case.
+server:
+  address: 127.0.0.1
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:sqlserver://127.0.0.1:1433;databaseName=course_website_demo;integratedSecurity=true;authenticationScheme=NativeAuthentication;encrypt=true;trustServerCertificate=true;loginTimeout=5
