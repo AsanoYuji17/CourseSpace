@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>无法访问 · 课程教学网站</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}">
+</head>
+<body><main class="container py-5">
+  <h1 class="h3 mb-3">无法访问此页面</h1>
+  <p>当前身份没有访问权限，或表单已失效。请返回主页，必要时重新登录后再试。</p>
+  <a th:href="@{/home}">返回主页</a>
+  <a class="ms-3" th:href="@{/login}">登录</a>
+</main></body>
+</html>

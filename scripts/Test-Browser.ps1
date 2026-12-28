@@ -14,7 +14,7 @@ $database = 'course_website_test_browser_' + [Guid]::NewGuid().ToString('N')
 $processes = [System.Collections.Generic.List[System.Diagnostics.Process]]::new()
 $created = $false
 $previous = @{}
-foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
+foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL','COURSE_AUTH_BASE_URL')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
 
 function Start-TestServer([string]$Label, [string]$JdbcUrl) {
     $listener = [System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback, 0)
@@ -66,6 +66,19 @@ try {
     $env:COURSE_ERROR_BASE_URL = Start-TestServer 'error' "jdbc:sqlserver://127.0.0.1:1;databaseName=unavailable$options"
     & node scripts/browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Browser checks failed.' }
+    # The empty-state browser has finished. Seed only this disposable database for authentication tests.
+    $seed = [System.Data.SqlClient.SqlConnection]::new("Server=$adoServer;Database=$database;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
+    try {
+        $seed.Open()
+        $command = $seed.CreateCommand()
+        $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/sql/02-demo-data.sql")
+        $command.ExecuteNonQuery() | Out-Null
+        $command.CommandText = "UPDATE dbo.accounts SET is_enabled=0 WHERE username=N'S003'"
+        $command.ExecuteNonQuery() | Out-Null
+    } finally { $seed.Dispose() }
+    $env:COURSE_AUTH_BASE_URL = $env:COURSE_EMPTY_BASE_URL
+    & node scripts/auth-browser-check.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Authentication browser checks failed.' }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

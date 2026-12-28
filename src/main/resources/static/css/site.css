@@ -5,3 +5,5 @@ body { color: #212529; }
 .catalog-table td { padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .course-cell { width: 34%; min-width: 260px; overflow-wrap: anywhere; }
 .catalog-table td:not(.course-cell) { white-space: nowrap; }
+.login-form { max-width: 420px; }
+.identity-details { max-width: 720px; }

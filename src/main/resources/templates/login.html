@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录 · 课程教学网站</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}">
+  <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<header class="border-bottom"><nav class="container py-3" aria-label="主导航">
+  <a class="site-title text-decoration-none text-dark" th:href="@{/courses}">课程教学网站</a>
+</nav></header>
+<main class="container py-5">
+  <div class="login-form mx-auto">
+    <h1 class="h3 mb-3">登录</h1>
+    <p class="text-secondary mb-4" id="account-help">使用管理员分配的账号。教师使用工号，学生使用学号。</p>
+    <p th:if="${param.error != null}" class="text-danger" role="alert">账号或密码错误，或账号不可用。</p>
+    <p th:if="${param.unavailable != null}" class="text-danger" role="alert">暂时无法登录，请稍后重试。</p>
+    <p th:if="${param.logout != null}" class="text-secondary" role="status">已退出登录。</p>
+    <form th:action="@{/login}" method="post">
+      <div class="mb-3">
+        <label for="username" class="form-label">账号</label>
+        <input id="username" name="username" class="form-control" type="text" maxlength="40"
+               autocomplete="username" aria-describedby="account-help" required autofocus>
+      </div>
+      <div class="mb-4">
+        <label for="password" class="form-label">密码</label>
+        <input id="password" name="password" class="form-control" type="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">登录</button>
+    </form>
+    <a class="d-inline-block mt-4" th:href="@{/courses}">查看课程与教学班</a>
+  </div>
+</main>
+</body>
+</html>

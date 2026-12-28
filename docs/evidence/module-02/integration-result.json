@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-12-28T03:09:54.089548+00:00",
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Local.ps1",
+  "database": "real SQL Server 17.0.1000.7, isolated test databases",
+  "total": 19,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "cn.edu.course.AuthenticationIT",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "anonymousVisitorsKeepPublicCatalogButMustLogInForEachPrivateHome",
+        "allSixSeededAccountsUseDatabaseIdentityAndStayWithinTheirRole",
+        "logoutRequiresPostAndCsrfThenInvalidatesTheOldSession",
+        "submittedRoleAndRedirectParametersCannotChangeDatabaseIdentityOrDestination",
+        "invalidAndBoundaryCredentialsDoNotAuthenticateOrLeakExistence",
+        "loginRequiresTheCorrectSessionsCsrfToken",
+        "disabledAccountsAndMissingProfilesCannotLogIn"
+      ]
+    },
+    {
+      "name": "cn.edu.course.CatalogDatabaseIT",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "rejectsDuplicateAccountAndWrongProfileRole",
+        "joinsClassesAndCountsActualEnrollments",
+        "refusesToRecreateAnExistingSchema",
+        "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+        "rejectsNonPositiveCapacityAndInvalidWindow",
+        "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+        "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+        "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+        "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+      ]
+    },
+    {
+      "name": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+        "rendersLoginAndHandlesActualAuthenticationDatabaseFailure",
+        "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+      ]
+    }
+  ],
+  "jarSha256": "cde6b58992de8b9a9846eeb79a5f0b13130f5f1c4844d77e4c1a058a940c187d",
+  "baseCommit": "b12613b",
+  "implementationStatus": "uncommitted, awaiting module acceptance"
+}

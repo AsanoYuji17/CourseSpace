@@ -32,6 +32,17 @@ class DatabaseUnavailableIT {
         assertThat(get("/vendor/bootstrap/bootstrap.min.css").statusCode()).isEqualTo(200);
     }
 
+    @Test
+    void rendersLoginAndHandlesActualAuthenticationDatabaseFailure() throws Exception {
+        var browser = new WebSession("http://127.0.0.1:" + port);
+        var page = browser.get("/login");
+        assertThat(page.statusCode()).isEqualTo(200);
+        var response = browser.post("/login", java.util.Map.of("username", "admin", "password", "Demo@2026", "_csrf", WebSession.csrf(page)));
+        assertThat(response.statusCode()).isEqualTo(302);
+        assertThat(response.headers().firstValue("location").orElseThrow()).endsWith("/login?unavailable");
+        assertThat(browser.get("/login?unavailable").body()).contains("暂时无法登录，请稍后重试。").doesNotContain("SQLException", "jdbc:sqlserver");
+    }
+
     private HttpResponse<String> get(String path) throws Exception {
         return HttpClient.newHttpClient().send(HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + path))
                 .GET().build(), HttpResponse.BodyHandlers.ofString());

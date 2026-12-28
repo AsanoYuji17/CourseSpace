@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<body>
+<header class="border-bottom" th:fragment="header">
+  <nav class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3" aria-label="主导航">
+    <a class="site-title text-decoration-none text-dark" th:href="@{/courses}">课程教学网站</a>
+    <a th:if="${currentUser == null}" th:href="@{/login}">登录</a>
+    <div th:if="${currentUser != null}" class="d-flex align-items-center gap-3">
+      <a th:href="@{/home}" th:text="${currentUser.role.label + '主页'}">个人主页</a>
+      <form th:action="@{/logout}" method="post" class="m-0">
+        <button class="btn btn-outline-secondary btn-sm" type="submit">退出登录</button>
+      </form>
+    </div>
+  </nav>
+</header>
+</body>
+</html>

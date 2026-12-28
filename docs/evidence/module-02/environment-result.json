@@ -1,0 +1,17 @@
+{
+  "RecordedAt": "2026-12-28T11:09:54+08:00",
+  "Database": "course_website_demo",
+  "table_count": 8,
+  "account_count": 6,
+  "enabled_accounts": 6,
+  "class_count": 4,
+  "enrollment_count": 5,
+  "remaining_test_databases": 0,
+  "listener": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 8080,
+      "OwningProcess": 37172
+    }
+  ]
+}

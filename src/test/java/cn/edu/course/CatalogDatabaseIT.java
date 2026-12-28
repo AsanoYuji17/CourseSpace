@@ -8,9 +8,7 @@ import java.net.http.HttpResponse;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.Connection;
-import java.sql.DriverManager;
 import java.sql.SQLException;
-import java.util.UUID;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -25,53 +23,25 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 /** Real SQL Server and HTTP; each run owns a separate database, never the demo database. */
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 class CatalogDatabaseIT {
-    private static final String DATABASE = "course_website_test_" + UUID.randomUUID().toString().replace("-", "");
-    private static final String SERVER = System.getenv().getOrDefault("COURSE_DB_SERVER", "127.0.0.1:1433");
-    private static final String OPTIONS = ";integratedSecurity=true;authenticationScheme=NativeAuthentication"
-            + ";encrypt=true;trustServerCertificate=true;loginTimeout=5";
-    private static boolean databaseCreated;
+    private static final SqlServerTestDatabase fixture = new SqlServerTestDatabase();
+    private static final String DATABASE = fixture.name();
 
     @LocalServerPort int port;
     @Autowired CourseCatalogService service;
 
     private static Connection connect(String catalog) throws SQLException {
-        return DriverManager.getConnection("jdbc:sqlserver://" + SERVER + ";databaseName=" + catalog + OPTIONS);
+        return fixture.connect(catalog);
     }
 
     @DynamicPropertySource
     static void database(DynamicPropertyRegistry registry) throws Exception {
-        try (Connection connection = connect("master")) {
-            try (var statement = connection.createStatement()) {
-                statement.execute("CREATE DATABASE [" + DATABASE + "]");
-                databaseCreated = true;
-            }
-            connection.setCatalog(DATABASE);
-            connection.setAutoCommit(false);
-            try {
-                for (String file : new String[]{"sql/01-schema.sql", "sql/02-demo-data.sql"}) {
-                    try (var statement = connection.createStatement()) {
-                        statement.execute(Files.readString(Path.of(file)));
-                    }
-                }
-                connection.commit();
-            } catch (Exception failure) {
-                connection.rollback();
-                cleanup();
-                throw failure;
-            }
-        }
-        registry.add("spring.datasource.url", () -> "jdbc:sqlserver://" + SERVER + ";databaseName=" + DATABASE + OPTIONS);
+        fixture.initialize();
+        registry.add("spring.datasource.url", fixture::url);
     }
 
     @AfterAll
     static void cleanup() throws SQLException {
-        if (!databaseCreated) return;
-        if (!DATABASE.matches("course_website_test_[a-f0-9]{32}")) throw new IllegalStateException("Unsafe cleanup target");
-        try (Connection connection = connect("master"); var statement = connection.createStatement()) {
-            statement.execute("ALTER DATABASE [" + DATABASE + "] SET SINGLE_USER WITH ROLLBACK IMMEDIATE");
-            statement.execute("DROP DATABASE [" + DATABASE + "]");
-            databaseCreated = false;
-        }
+        fixture.close();
     }
 
     @Test
@@ -105,11 +75,11 @@ class CatalogDatabaseIT {
         assertThat(css.statusCode()).isEqualTo(200);
         assertThat(css.body().substring(0, 200)).contains("Bootstrap", "v5.3.8");
         assertThat(get("/css/site.css").statusCode()).isEqualTo(200);
-        assertThat(get("/chapters/1").statusCode()).isEqualTo(404);
-        assertThat(get("/students").statusCode()).isEqualTo(404);
+        assertThat(get("/chapters/1").statusCode()).isEqualTo(302);
+        assertThat(get("/students").statusCode()).isEqualTo(302);
         var post = HttpClient.newHttpClient().send(HttpRequest.newBuilder(URI.create(base() + "/courses"))
                 .POST(HttpRequest.BodyPublishers.noBody()).build(), HttpResponse.BodyHandlers.ofString());
-        assertThat(post.statusCode()).isEqualTo(405);
+        assertThat(post.statusCode()).isEqualTo(403);
     }
 
     @Test
