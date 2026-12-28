@@ -70,10 +70,6 @@ public interface AdminMapper {
     AdminRows.TeachingClass teachingClass(@Param("term") String term, @Param("course") String course, @Param("number") String number);
     @Insert("INSERT dbo.teaching_classes(term_code,course_code,class_no,teacher_no,capacity) VALUES(#{termCode},#{courseCode},#{classNo},#{teacherNo},#{capacity})")
     int insertClass(@Param("termCode") String term, @Param("courseCode") String course, @Param("classNo") String number, @Param("teacherNo") String teacher, @Param("capacity") int capacity);
-    @Select("SELECT capacity FROM dbo.teaching_classes WITH (UPDLOCK,HOLDLOCK) WHERE term_code=#{term} AND course_code=#{course} AND class_no=#{number}")
-    Integer lockClass(@Param("term") String term, @Param("course") String course, @Param("number") String number);
-    @Select("SELECT COUNT(*) FROM dbo.enrollments WHERE term_code=#{term} AND course_code=#{course} AND class_no=#{number}")
-    int enrolledCount(@Param("term") String term, @Param("course") String course, @Param("number") String number);
     @Update("UPDATE dbo.teaching_classes SET teacher_no=#{teacherNo},capacity=#{capacity} WHERE term_code=#{termCode} AND course_code=#{courseCode} AND class_no=#{classNo}")
     int updateClass(@Param("termCode") String term, @Param("courseCode") String course, @Param("classNo") String number, @Param("teacherNo") String teacher, @Param("capacity") int capacity);
     @Delete("DELETE dbo.teaching_classes WHERE term_code=#{term} AND course_code=#{course} AND class_no=#{number}")

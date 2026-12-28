@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-28T03:52:39.755Z",
+  "browser": "151.0.7922.174",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    "anonymous private URL redirects to real login; empty form is blocked; mobile form fits",
+    "wrong password: generic error and cleared password",
+    "disabled account in disposable database cannot log in",
+    "管理员: database login, session rotation and cookie flags, correct home, catalog navigation, POST logout and private-page denial afterwards",
+    "教师: database login, session rotation and cookie flags, correct home, catalog navigation, POST logout and private-page denial afterwards",
+    "student direct request to administrator page: real HTTP 403, return link restores student home",
+    "学生: database login, session rotation and cookie flags, correct home, catalog navigation, POST logout and private-page denial afterwards",
+    "real authentication database outage: login remains available and shows a generic service error"
+  ],
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 403,
+      "path": "/admin"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "temporary seeded SQL Server database; demo database unchanged"
+}

@@ -11,3 +11,6 @@ body { color: #212529; }
 .admin-table th { white-space: nowrap; }
 .admin-table td { max-width: 420px; min-width: 80px; overflow-wrap: anywhere; }
 .identity-details dd { overflow-wrap: anywhere; }
+.student-table { min-width: 920px; }
+.student-table th { white-space: nowrap; }
+.student-table td { padding-top: 1rem; padding-bottom: 1rem; }

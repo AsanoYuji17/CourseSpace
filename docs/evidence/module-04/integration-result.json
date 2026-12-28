@@ -1,0 +1,100 @@
+{
+  "recordedAt": "2026-12-28T03:56:30.846131+00:00",
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Local.ps1",
+  "total": 41,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "cn.edu.course.AdminMaintenanceIT",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "referencedPeopleCoursesTermsAndClassesCannotBeDeleted",
+        "validatesClassCapacityKeysAndForeignReferencesAndUpdatesPublicCatalog",
+        "rejectsDuplicateAndInvalidPersonFormsWithoutLeakingPasswordOrCreatingAccounts",
+        "maintainsCourseAndChangesOwnerWithoutChangingExistingChaptersOrClassTeachers",
+        "validatesAndMaintainsTermWindowsWithSecondPrecision",
+        "rejectsNonAdminsAndMissingCsrfAcrossEveryMaintenanceArea",
+        "capacityUpdateReadsTheCountAfterAnotherWriterCommits",
+        "profileInsertFailureRollsBackTheNewAccount",
+        "createsUpdatesAndDeletesBothPersonKindsWithUsableHashedAccountsAndSessionRevocation",
+        "failedAccountDeleteRollsBackProfileAndKeepsAnExistingSessionValid"
+      ]
+    },
+    {
+      "name": "cn.edu.course.AuthenticationIT",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "anonymousVisitorsKeepPublicCatalogButMustLogInForEachPrivateHome",
+        "allSixSeededAccountsUseDatabaseIdentityAndStayWithinTheirRole",
+        "logoutRequiresPostAndCsrfThenInvalidatesTheOldSession",
+        "submittedRoleAndRedirectParametersCannotChangeDatabaseIdentityOrDestination",
+        "invalidAndBoundaryCredentialsDoNotAuthenticateOrLeakExistence",
+        "loginRequiresTheCorrectSessionsCsrfToken",
+        "disabledAccountsAndMissingProfilesCannotLogIn"
+      ]
+    },
+    {
+      "name": "cn.edu.course.CatalogDatabaseIT",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "rejectsDuplicateAccountAndWrongProfileRole",
+        "joinsClassesAndCountsActualEnrollments",
+        "refusesToRecreateAnExistingSchema",
+        "servesChineseCatalogAndLocalStylesWithoutPrivateDetails",
+        "rejectsNonPositiveCapacityAndInvalidWindow",
+        "rejectsInvalidForeignKeyAndDeletionOfReferencedData",
+        "reflectsAnEmptyCatalogAndEscapesStoredHtml",
+        "rejectsSameCourseAcrossClassesButAllowsAnotherTerm",
+        "distinguishesUnrecordedZeroAndFullGradeAndRejectsRangeViolations"
+      ]
+    },
+    {
+      "name": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "stillServesLocalStylesAndRootRedirectWhenDatabaseIsUnavailable",
+        "rendersLoginAndHandlesActualAuthenticationDatabaseFailure",
+        "returnsHelpful503WithoutDatabaseOrExceptionDetails"
+      ]
+    },
+    {
+      "name": "cn.edu.course.StudentEnrollmentIT",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        "anEnrollRequestAlreadyWaitingForALockIsRejectedAfterTheDeadline",
+        "futureAndClosedTermsRejectBothEnrollAndDropWithoutChangingRecords",
+        "studentIdentityComesFromTheSessionAndOthersEnrollmentsAreNotVisibleOrDroppable",
+        "selectsDropsAndReselectsAcrossClassesWithLiveCountsAndNoGetSideEffects",
+        "sameStudentConcurrentlyChoosingTwoClassesGetsOnlyOneEnrollment",
+        "aDropRequestAlreadyWaitingForALockPreservesItsRecordAfterTheDeadline",
+        "twoActualHttpSessionsCompeteForTheLastSeatAndAReleasedSeatCanBeUsed",
+        "outlinesExposeTitlesOnlyAndAnEmptyPersonalScheduleIsClear",
+        "sameCourseCanBeSelectedInAnotherTermAndRecordedGradesSurviveReopenedWindows",
+        "rejectsOtherRolesMissingCsrfMalformedKeysAndDeletedClasses",
+        "theSharedSqlWindowPolicyIncludesStartAndExcludesEndAtDatabasePrecision",
+        "realEnrollmentAndAdministratorCapacityChangeCannotLeaveAnOverfullClass"
+      ]
+    }
+  ],
+  "baseCommit": "3369fa8",
+  "jarSha256": "148b63ee27fa0f7720029af780b525e69bbf50e97be6f808ece234be3e7ad148",
+  "note": "Only outline heading typography was repackaged after the integration run; final package passed the browser suite. Java behavior is unchanged.",
+  "status": "uncommitted, awaiting student enrollment module acceptance"
+}

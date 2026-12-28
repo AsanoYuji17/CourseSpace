@@ -5,6 +5,8 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeParseException;
 import java.util.List;
 import cn.edu.course.identity.AccountDeletedEvent;
+import cn.edu.course.teaching.TeachingClassKey;
+import cn.edu.course.teaching.TeachingClassLockMapper;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.access.prepost.PreAuthorize;
@@ -18,7 +20,8 @@ public class AdminMaintenanceService {
     private final AdminMapper mapper;
     private final PasswordEncoder passwords;
     private final ApplicationEventPublisher events;
-    public AdminMaintenanceService(AdminMapper mapper, PasswordEncoder passwords, ApplicationEventPublisher events) { this.mapper = mapper; this.passwords = passwords; this.events = events; }
+    private final TeachingClassLockMapper classLocks;
+    public AdminMaintenanceService(AdminMapper mapper, PasswordEncoder passwords, ApplicationEventPublisher events, TeachingClassLockMapper classLocks) { this.mapper = mapper; this.passwords = passwords; this.events = events; this.classLocks = classLocks; }
 
     public List<AdminRows.Person> people(String section) { return isTeacher(section) ? mapper.teachers() : mapper.students(); }
     public AdminRows.Person person(String section, String code) { return required(isTeacher(section) ? mapper.teacher(code) : mapper.student(code)); }
@@ -92,8 +95,9 @@ public class AdminMaintenanceService {
         if (term == null) mapper.insertClass(newTerm, newCourse, newNumber, teacher, capacity);
         else {
             immutable(term, newTerm); immutable(course, newCourse); immutable(number, newNumber);
-            required(mapper.lockClass(term, course, number));
-            int enrolled = mapper.enrolledCount(term, course, number);
+            var key = new TeachingClassKey(term, course, number);
+            required(classLocks.lock(key));
+            int enrolled = classLocks.enrolledCount(key);
             if (capacity < enrolled) throw invalid("容量不能小于当前已选人数（" + enrolled + " 人）。");
             changed(mapper.updateClass(term, course, number, teacher, capacity));
         }
@@ -101,7 +105,7 @@ public class AdminMaintenanceService {
 
     @Transactional
     public void deleteClass(String term, String course, String number) {
-        required(mapper.lockClass(term, course, number));
+        required(classLocks.lock(new TeachingClassKey(term, course, number)));
         changed(mapper.deleteClass(term, course, number));
     }
 

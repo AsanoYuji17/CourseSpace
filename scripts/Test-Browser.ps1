@@ -81,6 +81,15 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Authentication browser checks failed.' }
     & node scripts/admin-browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Administrator browser checks failed.' }
+    $enrollmentSeed = [System.Data.SqlClient.SqlConnection]::new("Server=$adoServer;Database=$database;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
+    try {
+        $enrollmentSeed.Open()
+        $command = $enrollmentSeed.CreateCommand()
+        $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/src/test/resources/sql/enrollment-browser-fixture.sql")
+        $command.ExecuteNonQuery() | Out-Null
+    } finally { $enrollmentSeed.Dispose() }
+    & node scripts/enrollment-browser-check.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Student enrollment browser checks failed.' }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

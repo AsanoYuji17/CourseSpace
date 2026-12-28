@@ -7,7 +7,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require('../.tools/browser/node_modules/playwright');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const output = path.join(root, 'docs/evidence/module-03/catalog');
+const output = path.join(root, 'docs/evidence/module-04/catalog');
 await mkdir(output, { recursive: true });
 const base = process.env.COURSE_BASE_URL || 'http://127.0.0.1:8080';
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
