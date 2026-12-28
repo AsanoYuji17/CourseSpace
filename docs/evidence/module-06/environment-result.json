@@ -1,0 +1,22 @@
+{
+  "RecordedAt": "2026-12-28T14:13:26+08:00",
+  "Database": "course_website_demo",
+  "table_count": 8,
+  "account_count": 6,
+  "enabled_accounts": 6,
+  "class_count": 4,
+  "enrollment_count": 5,
+  "chapter_count": 3,
+  "unrecorded_grade_count": 3,
+  "zero_grade_count": 1,
+  "full_grade_count": 1,
+  "remaining_test_databases": 0,
+  "listener": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 8080,
+      "OwningProcess": 30808
+    }
+  ],
+  "jarSha256": "9EF0B03BBDCC7CF1BDCA4B9FF4FCC7A051892822F9AFFF505C707A90EAC045A3"
+}

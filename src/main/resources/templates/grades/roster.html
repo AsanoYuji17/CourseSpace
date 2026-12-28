@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-3">学生名单与最终成绩</h1>
+  <p><span class="fw-semibold" th:text="${row.courseName}"></span> · <span th:text="${row.termName}"></span> · <span th:text="${row.classNo}"></span> 班</p>
+  <p class="text-secondary">容量 <span th:text="${row.capacity}"></span>，已选 <span th:text="${row.enrolledCount}"></span>，剩余 <span th:text="${row.remainingSeats()}"></span>。选退课截止：<span th:text="${#temporals.format(row.endsAt,'yyyy-MM-dd HH:mm:ss')}"></span>。</p>
+  <p th:if="${!row.canGrade}" class="text-secondary">选退课尚未截止，当前只能查看名单和已有成绩。</p>
+  <p th:if="${message != null}" class="text-success" role="status" th:text="${message}"></p>
+  <p th:if="${#lists.isEmpty(members)}" class="text-secondary">该班暂无选课学生。</p>
+  <div th:unless="${#lists.isEmpty(members)}" class="table-responsive" tabindex="0" aria-label="本班学生名单"><table class="table align-middle roster-table">
+    <thead class="table-light"><tr><th scope="col">学号</th><th scope="col">姓名</th><th scope="col">最终成绩</th><th scope="col">操作</th></tr></thead>
+    <tbody><tr th:each="member : ${members}"><td th:text="${member.studentNo}"></td><td th:text="${member.studentName}"></td>
+      <td th:text="${member.finalGrade == null ? '未录入' : member.finalGrade}"></td><td>
+        <a th:if="${row.canGrade and member.finalGrade == null}" th:href="@{/teacher/classes/{term}/{course}/{number}/students/{student}/grade(term=${row.termCode},course=${row.courseCode},number=${row.classNo},student=${member.studentNo})}">录入最终成绩</a>
+        <span th:if="${member.finalGrade != null}" class="text-secondary">已录入，不可修改</span>
+        <span th:if="${!row.canGrade and member.finalGrade == null}" class="text-secondary">暂未开放录分</span>
+      </td></tr></tbody></table></div>
+</main></body></html>

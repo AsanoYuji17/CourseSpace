@@ -2,6 +2,6 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>教学内容 · 课程教学网站</title>
   <link rel="icon" href="data:,"><link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}"><link rel="stylesheet" th:href="@{/css/site.css}">
 </head><body><nav th:fragment="teacherNavigation" class="d-flex flex-wrap gap-3 mb-4" aria-label="教师课程">
-  <a th:href="@{/teacher}">教师主页</a><a th:href="@{/teacher/courses}">教学内容</a>
+  <a th:href="@{/teacher}">教师主页</a><a th:href="@{/teacher/courses}">教学内容</a><a th:href="@{/teacher/classes}">我的教学班</a>
 </nav><div th:fragment="navigation"><div th:if="${teacher}"><nav th:replace="~{content/shared :: teacherNavigation}"></nav></div><div th:unless="${teacher}"><nav th:replace="~{student/shared :: navigation}"></nav></div></div>
 </body></html>

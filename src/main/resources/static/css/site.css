@@ -17,3 +17,7 @@ body { color: #212529; }
 .reading-content { max-width: 800px; }
 .content-text, .content-page { overflow-wrap: anywhere; }
 .chapter-body { white-space: pre-wrap; line-height: 1.8; }
+.teacher-class-table { min-width: 760px; }
+.roster-table, .my-grades-table { min-width: 600px; }
+.teacher-class-table th, .roster-table th, .my-grades-table th { white-space: nowrap; }
+.teacher-class-table td, .roster-table td, .my-grades-table td { overflow-wrap: anywhere; max-width: 400px; }

@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-4">我的教学班</h1>
+  <p th:if="${#lists.isEmpty(rows)}" class="text-secondary">暂无本人授课的教学班。</p>
+  <div th:unless="${#lists.isEmpty(rows)}" class="table-responsive" tabindex="0" aria-label="教师教学班列表"><table class="table align-middle teacher-class-table">
+    <thead class="table-light"><tr><th scope="col">课程</th><th scope="col">学期</th><th scope="col">班号</th><th scope="col">容量 / 已选 / 剩余</th><th scope="col">录分状态</th><th scope="col">操作</th></tr></thead>
+    <tbody><tr th:each="row : ${rows}"><td><span th:text="${row.courseName}"></span><div class="small text-secondary" th:text="${row.courseCode}"></div></td>
+      <td><span th:text="${row.termName}"></span><div class="small text-secondary" th:text="${row.termCode}"></div></td><td th:text="${row.classNo}"></td>
+      <td class="text-nowrap"><span th:text="${row.capacity}"></span> / <span th:text="${row.enrolledCount}"></span> / <span th:text="${row.remainingSeats()}"></span></td>
+      <td th:text="${row.canGrade ? '选退课已截止，可录分' : '选退课尚未截止'}"></td>
+      <td><a th:href="@{/teacher/classes/{term}/{course}/{number}(term=${row.termCode},course=${row.courseCode},number=${row.classNo})}">查看名单与成绩</a></td>
+    </tr></tbody></table></div>
+</main></body></html>

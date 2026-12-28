@@ -99,6 +99,15 @@ try {
     } finally { $contentSeed.Dispose() }
     & node scripts/content-browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Shared teaching content browser checks failed.' }
+    $gradesSeed = [System.Data.SqlClient.SqlConnection]::new("Server=$adoServer;Database=$database;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
+    try {
+        $gradesSeed.Open()
+        $command = $gradesSeed.CreateCommand()
+        $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/src/test/resources/sql/grades-browser-fixture.sql")
+        $command.ExecuteNonQuery() | Out-Null
+    } finally { $gradesSeed.Dispose() }
+    & node scripts/grades-browser-check.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Teacher roster and grades browser checks failed.' }
 } finally {
     foreach ($process in $processes) {
         if (-not $process.HasExited) { Stop-Process -Id $process.Id -Force; $process.WaitForExit() }

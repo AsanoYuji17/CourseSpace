@@ -7,7 +7,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require('../.tools/browser/node_modules/playwright');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const output = path.join(root, 'docs/evidence/module-05');
+const output = path.join(root, 'docs/evidence/module-06/content');
 await mkdir(output, { recursive: true });
 const base = process.env.COURSE_AUTH_BASE_URL;
 assert.ok(base, 'Run Test-Browser.ps1: content writes require its exclusive temporary database.');

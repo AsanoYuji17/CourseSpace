@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:fragment="head">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>名单与成绩 · 课程教学网站</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}"><link rel="stylesheet" th:href="@{/css/site.css}">
+</head><body><div th:fragment="entryDetails"><dl class="row identity-details">
+  <dt class="col-4 col-sm-2">课程</dt><dd class="col-8 col-sm-10" th:text="${entry.teachingClass.courseName}"></dd>
+  <dt class="col-4 col-sm-2">学期 / 班号</dt><dd class="col-8 col-sm-10" th:text="${entry.teachingClass.termName + ' / ' + entry.teachingClass.classNo}"></dd>
+  <dt class="col-4 col-sm-2">学号</dt><dd class="col-8 col-sm-10" th:text="${entry.member.studentNo}"></dd>
+  <dt class="col-4 col-sm-2">学生姓名</dt><dd class="col-8 col-sm-10" th:text="${entry.member.studentName}"></dd>
+</dl></div></body></html>

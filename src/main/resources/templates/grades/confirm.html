@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
+  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-4">核对最终成绩</h1><div th:replace="~{grades/shared :: entryDetails}"></div>
+  <p class="fw-semibold">最终成绩：<span id="confirmed-grade" th:text="${grade}"></span></p><p class="text-secondary">确认后学生即可查看，成绩不能修改或覆盖。</p>
+  <form method="post" th:action="@{/teacher/classes/{term}/{course}/{number}/students/{student}/grade(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo},student=${entry.member.studentNo})}">
+    <input type="hidden" name="grade" th:value="${grade}"><button class="btn btn-primary" type="submit">确认录入</button>
+    <a class="ms-3" th:href="@{/teacher/classes/{term}/{course}/{number}/students/{student}/grade(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo},student=${entry.member.studentNo})}">返回录入</a>
+  </form>
+</main></body></html>
