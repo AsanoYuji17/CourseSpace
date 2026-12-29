@@ -1,0 +1,578 @@
+﻿{
+    "recordedAt":  "2026-12-29T09:57:15.2715814+08:00",
+    "mode":  "Verify",
+    "sourceDatabase":  "course_website_demo",
+    "passed":  true,
+    "sourceCommitted":  false,
+    "sourceInserted":  0,
+    "sourceUpdated":  0,
+    "checks":  [
+                   {
+                       "name":  "preflight: protected original rows, schema, term state, local encryption and credentials",
+                       "passed":  true,
+                       "details":  {
+                                       "verifiedAccounts":  69
+                                   }
+                   },
+                   {
+                       "name":  "complete target: read-only verification, zero inserts and updates",
+                       "passed":  true,
+                       "details":  [
+                                       {
+                                           "check_name":  "accounts_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "chapters_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "class_counts",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "closed_null_slots",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "closed_total_75",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "constraints_enabled_trusted",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "courses_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "demonstration_start",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "enrollments_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "filler_grade_buckets",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "five_chapters_per_course",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "grade_zero_full_86",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "graded_73_ungraded_162",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "new_enrollment_times",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "no_duplicate_course_or_bad_grade",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "no_orphan_or_mismatched_account",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "open_ungraded_160",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "ordinary_student_loads",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "students_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "target_counts",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "teachers_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "teaching_classes_exact_plan",
+                                           "passed":  true
+                                       },
+                                       {
+                                           "check_name":  "term_windows",
+                                           "passed":  true
+                                       }
+                                   ]
+                   }
+               ],
+    "temporaryDatabases":  [
+
+                           ],
+    "cleanedDatabases":  [
+
+                         ],
+    "historicalTimestampExceptions":  3,
+    "before":  {
+                   "environment":  [
+                                       {
+                                           "instance":  "PC-20260821FVTQ\\SQLEXPRESS",
+                                           "database_name":  "course_website_demo",
+                                           "database_time":  "2026-12-29T09:57:15.7198525",
+                                           "server_version":  "17.0.1000.7",
+                                           "encrypted":  "TRUE"
+                                       }
+                                   ],
+                   "snapshot":  {
+                                    "accounts":  {
+                                                     "count":  69,
+                                                     "sha256":  "144c423c55b80da8cca37922d5440e79f7cb12c026d5f63127849889a845b8b5"
+                                                 },
+                                    "teachers":  {
+                                                     "count":  8,
+                                                     "sha256":  "a1b16c836d71db3a9440c58195115a9a208574adbfc274990a039c134414677e"
+                                                 },
+                                    "students":  {
+                                                     "count":  60,
+                                                     "sha256":  "7155a2fe3b319147298908ba8d42a059bc219666f6ba0625cf0336ccaec22ede"
+                                                 },
+                                    "courses":  {
+                                                    "count":  6,
+                                                    "sha256":  "ee0c797dfef0565d979668e6d881a8890742cb90dac9f1602284de9188b07aae"
+                                                },
+                                    "terms":  {
+                                                  "count":  2,
+                                                  "sha256":  "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+                                              },
+                                    "teaching_classes":  {
+                                                             "count":  12,
+                                                             "sha256":  "50ca64c101608d2fcba35398d7710d889f6bad38b03425727a1bfe85ea9e37de"
+                                                         },
+                                    "chapters":  {
+                                                     "count":  30,
+                                                     "sha256":  "7ac292d346bbf039b33d46709ac37a669ebb058049402ae60952189c7b977abb"
+                                                 },
+                                    "enrollments":  {
+                                                        "count":  235,
+                                                        "sha256":  "6c3ccceab87597cb55fa186c92e1b1bc29ae8fd5aa9acf483d20fa18437d2cb2"
+                                                    },
+                                    "columnsSha256":  "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+                                    "constraintsSha256":  "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+                                },
+                   "classes":  [
+                                   {
+                                       "term_code":  "DEMO_CLOSED",
+                                       "course_code":  "DB101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T001",
+                                       "capacity":  40,
+                                       "enrolled":  30,
+                                       "remaining":  10
+                                   },
+                                   {
+                                       "term_code":  "DEMO_CLOSED",
+                                       "course_code":  "JAVA101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T002",
+                                       "capacity":  40,
+                                       "enrolled":  25,
+                                       "remaining":  15
+                                   },
+                                   {
+                                       "term_code":  "DEMO_CLOSED",
+                                       "course_code":  "NET101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T003",
+                                       "capacity":  40,
+                                       "enrolled":  20,
+                                       "remaining":  20
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "DB101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T001",
+                                       "capacity":  30,
+                                       "enrolled":  29,
+                                       "remaining":  1
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "DB101",
+                                       "class_no":  "02",
+                                       "teacher_no":  "T002",
+                                       "capacity":  30,
+                                       "enrolled":  18,
+                                       "remaining":  12
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "DS101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T008",
+                                       "capacity":  30,
+                                       "enrolled":  21,
+                                       "remaining":  9
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "JAVA101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T002",
+                                       "capacity":  30,
+                                       "enrolled":  30,
+                                       "remaining":  0
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "JAVA101",
+                                       "class_no":  "02",
+                                       "teacher_no":  "T002",
+                                       "capacity":  30,
+                                       "enrolled":  12,
+                                       "remaining":  18
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "NET101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T003",
+                                       "capacity":  40,
+                                       "enrolled":  26,
+                                       "remaining":  14
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "NET101",
+                                       "class_no":  "02",
+                                       "teacher_no":  "T007",
+                                       "capacity":  30,
+                                       "enrolled":  0,
+                                       "remaining":  30
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "OS101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T004",
+                                       "capacity":  30,
+                                       "enrolled":  16,
+                                       "remaining":  14
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "SE101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T006",
+                                       "capacity":  30,
+                                       "enrolled":  8,
+                                       "remaining":  22
+                                   }
+                               ],
+                   "grades":  [
+                                  {
+                                      "term_code":  "DEMO_CLOSED",
+                                      "total":  75,
+                                      "ungraded":  2,
+                                      "graded":  73,
+                                      "zero":  1,
+                                      "full_mark":  1
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "total":  160,
+                                      "ungraded":  160,
+                                      "graded":  0,
+                                      "zero":  0,
+                                      "full_mark":  0
+                                  }
+                              ]
+               },
+    "classification":  "already-expanded",
+    "targetCounts":  {
+                         "accounts":  69,
+                         "teachers":  8,
+                         "students":  60,
+                         "courses":  6,
+                         "terms":  2,
+                         "teaching_classes":  12,
+                         "chapters":  30,
+                         "enrollments":  235
+                     },
+    "targetChecks":  [
+                         {
+                             "check_name":  "accounts_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "chapters_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "class_counts",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "closed_null_slots",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "closed_total_75",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "constraints_enabled_trusted",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "courses_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "demonstration_start",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "enrollments_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "filler_grade_buckets",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "five_chapters_per_course",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "grade_zero_full_86",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "graded_73_ungraded_162",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "new_enrollment_times",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "no_duplicate_course_or_bad_grade",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "no_orphan_or_mismatched_account",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "open_ungraded_160",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "ordinary_student_loads",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "students_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "target_counts",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "teachers_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "teaching_classes_exact_plan",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "term_windows",
+                             "passed":  true
+                         }
+                     ],
+    "after":  {
+                  "environment":  [
+                                      {
+                                          "instance":  "PC-20260821FVTQ\\SQLEXPRESS",
+                                          "database_name":  "course_website_demo",
+                                          "database_time":  "2026-12-29T09:57:21.0117675",
+                                          "server_version":  "17.0.1000.7",
+                                          "encrypted":  "TRUE"
+                                      }
+                                  ],
+                  "snapshot":  {
+                                   "accounts":  {
+                                                    "count":  69,
+                                                    "sha256":  "144c423c55b80da8cca37922d5440e79f7cb12c026d5f63127849889a845b8b5"
+                                                },
+                                   "teachers":  {
+                                                    "count":  8,
+                                                    "sha256":  "a1b16c836d71db3a9440c58195115a9a208574adbfc274990a039c134414677e"
+                                                },
+                                   "students":  {
+                                                    "count":  60,
+                                                    "sha256":  "7155a2fe3b319147298908ba8d42a059bc219666f6ba0625cf0336ccaec22ede"
+                                                },
+                                   "courses":  {
+                                                   "count":  6,
+                                                   "sha256":  "ee0c797dfef0565d979668e6d881a8890742cb90dac9f1602284de9188b07aae"
+                                               },
+                                   "terms":  {
+                                                 "count":  2,
+                                                 "sha256":  "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+                                             },
+                                   "teaching_classes":  {
+                                                            "count":  12,
+                                                            "sha256":  "50ca64c101608d2fcba35398d7710d889f6bad38b03425727a1bfe85ea9e37de"
+                                                        },
+                                   "chapters":  {
+                                                    "count":  30,
+                                                    "sha256":  "7ac292d346bbf039b33d46709ac37a669ebb058049402ae60952189c7b977abb"
+                                                },
+                                   "enrollments":  {
+                                                       "count":  235,
+                                                       "sha256":  "6c3ccceab87597cb55fa186c92e1b1bc29ae8fd5aa9acf483d20fa18437d2cb2"
+                                                   },
+                                   "columnsSha256":  "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+                                   "constraintsSha256":  "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+                               },
+                  "classes":  [
+                                  {
+                                      "term_code":  "DEMO_CLOSED",
+                                      "course_code":  "DB101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T001",
+                                      "capacity":  40,
+                                      "enrolled":  30,
+                                      "remaining":  10
+                                  },
+                                  {
+                                      "term_code":  "DEMO_CLOSED",
+                                      "course_code":  "JAVA101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T002",
+                                      "capacity":  40,
+                                      "enrolled":  25,
+                                      "remaining":  15
+                                  },
+                                  {
+                                      "term_code":  "DEMO_CLOSED",
+                                      "course_code":  "NET101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T003",
+                                      "capacity":  40,
+                                      "enrolled":  20,
+                                      "remaining":  20
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "DB101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T001",
+                                      "capacity":  30,
+                                      "enrolled":  29,
+                                      "remaining":  1
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "DB101",
+                                      "class_no":  "02",
+                                      "teacher_no":  "T002",
+                                      "capacity":  30,
+                                      "enrolled":  18,
+                                      "remaining":  12
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "DS101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T008",
+                                      "capacity":  30,
+                                      "enrolled":  21,
+                                      "remaining":  9
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "JAVA101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T002",
+                                      "capacity":  30,
+                                      "enrolled":  30,
+                                      "remaining":  0
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "JAVA101",
+                                      "class_no":  "02",
+                                      "teacher_no":  "T002",
+                                      "capacity":  30,
+                                      "enrolled":  12,
+                                      "remaining":  18
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "NET101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T003",
+                                      "capacity":  40,
+                                      "enrolled":  26,
+                                      "remaining":  14
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "NET101",
+                                      "class_no":  "02",
+                                      "teacher_no":  "T007",
+                                      "capacity":  30,
+                                      "enrolled":  0,
+                                      "remaining":  30
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "OS101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T004",
+                                      "capacity":  30,
+                                      "enrolled":  16,
+                                      "remaining":  14
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "course_code":  "SE101",
+                                      "class_no":  "01",
+                                      "teacher_no":  "T006",
+                                      "capacity":  30,
+                                      "enrolled":  8,
+                                      "remaining":  22
+                                  }
+                              ],
+                  "grades":  [
+                                 {
+                                     "term_code":  "DEMO_CLOSED",
+                                     "total":  75,
+                                     "ungraded":  2,
+                                     "graded":  73,
+                                     "zero":  1,
+                                     "full_mark":  1
+                                 },
+                                 {
+                                     "term_code":  "DEMO_OPEN",
+                                     "total":  160,
+                                     "ungraded":  160,
+                                     "graded":  0,
+                                     "zero":  0,
+                                     "full_mark":  0
+                                 }
+                             ]
+              }
+}

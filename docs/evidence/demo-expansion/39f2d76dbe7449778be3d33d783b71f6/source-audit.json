@@ -1,0 +1,2382 @@
+{
+  "recordedAt": "2026-12-29T09:54:39.2966818+08:00",
+  "summary": {
+    "environment": [
+      {
+        "instance": "PC-20260821FVTQ\\SQLEXPRESS",
+        "database_name": "course_website_demo",
+        "database_time": "2026-12-29T09:54:39.3006860",
+        "server_version": "17.0.1000.7",
+        "encrypted": "TRUE"
+      }
+    ],
+    "snapshot": {
+      "accounts": {
+        "count": 69,
+        "sha256": "144c423c55b80da8cca37922d5440e79f7cb12c026d5f63127849889a845b8b5"
+      },
+      "teachers": {
+        "count": 8,
+        "sha256": "a1b16c836d71db3a9440c58195115a9a208574adbfc274990a039c134414677e"
+      },
+      "students": {
+        "count": 60,
+        "sha256": "7155a2fe3b319147298908ba8d42a059bc219666f6ba0625cf0336ccaec22ede"
+      },
+      "courses": {
+        "count": 6,
+        "sha256": "ee0c797dfef0565d979668e6d881a8890742cb90dac9f1602284de9188b07aae"
+      },
+      "terms": {
+        "count": 2,
+        "sha256": "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+      },
+      "teaching_classes": {
+        "count": 12,
+        "sha256": "50ca64c101608d2fcba35398d7710d889f6bad38b03425727a1bfe85ea9e37de"
+      },
+      "chapters": {
+        "count": 30,
+        "sha256": "7ac292d346bbf039b33d46709ac37a669ebb058049402ae60952189c7b977abb"
+      },
+      "enrollments": {
+        "count": 235,
+        "sha256": "6c3ccceab87597cb55fa186c92e1b1bc29ae8fd5aa9acf483d20fa18437d2cb2"
+      },
+      "columnsSha256": "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+      "constraintsSha256": "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+    },
+    "classes": [
+      {
+        "term_code": "DEMO_CLOSED",
+        "course_code": "DB101",
+        "class_no": "01",
+        "teacher_no": "T001",
+        "capacity": 40,
+        "enrolled": 30,
+        "remaining": 10
+      },
+      {
+        "term_code": "DEMO_CLOSED",
+        "course_code": "JAVA101",
+        "class_no": "01",
+        "teacher_no": "T002",
+        "capacity": 40,
+        "enrolled": 25,
+        "remaining": 15
+      },
+      {
+        "term_code": "DEMO_CLOSED",
+        "course_code": "NET101",
+        "class_no": "01",
+        "teacher_no": "T003",
+        "capacity": 40,
+        "enrolled": 20,
+        "remaining": 20
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "DB101",
+        "class_no": "01",
+        "teacher_no": "T001",
+        "capacity": 30,
+        "enrolled": 29,
+        "remaining": 1
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "DB101",
+        "class_no": "02",
+        "teacher_no": "T002",
+        "capacity": 30,
+        "enrolled": 18,
+        "remaining": 12
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "DS101",
+        "class_no": "01",
+        "teacher_no": "T008",
+        "capacity": 30,
+        "enrolled": 21,
+        "remaining": 9
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "JAVA101",
+        "class_no": "01",
+        "teacher_no": "T002",
+        "capacity": 30,
+        "enrolled": 30,
+        "remaining": 0
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "JAVA101",
+        "class_no": "02",
+        "teacher_no": "T002",
+        "capacity": 30,
+        "enrolled": 12,
+        "remaining": 18
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "NET101",
+        "class_no": "01",
+        "teacher_no": "T003",
+        "capacity": 40,
+        "enrolled": 26,
+        "remaining": 14
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "NET101",
+        "class_no": "02",
+        "teacher_no": "T007",
+        "capacity": 30,
+        "enrolled": 0,
+        "remaining": 30
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "OS101",
+        "class_no": "01",
+        "teacher_no": "T004",
+        "capacity": 30,
+        "enrolled": 16,
+        "remaining": 14
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "course_code": "SE101",
+        "class_no": "01",
+        "teacher_no": "T006",
+        "capacity": 30,
+        "enrolled": 8,
+        "remaining": 22
+      }
+    ],
+    "grades": [
+      {
+        "term_code": "DEMO_CLOSED",
+        "total": 75,
+        "ungraded": 2,
+        "graded": 73,
+        "zero": 1,
+        "full_mark": 1
+      },
+      {
+        "term_code": "DEMO_OPEN",
+        "total": 160,
+        "ungraded": 160,
+        "graded": 0,
+        "zero": 0,
+        "full_mark": 0
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check_name": "accounts_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "chapters_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "class_counts",
+      "passed": true
+    },
+    {
+      "check_name": "closed_null_slots",
+      "passed": true
+    },
+    {
+      "check_name": "closed_total_75",
+      "passed": true
+    },
+    {
+      "check_name": "constraints_enabled_trusted",
+      "passed": true
+    },
+    {
+      "check_name": "courses_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "demonstration_start",
+      "passed": true
+    },
+    {
+      "check_name": "enrollments_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "filler_grade_buckets",
+      "passed": true
+    },
+    {
+      "check_name": "five_chapters_per_course",
+      "passed": true
+    },
+    {
+      "check_name": "grade_zero_full_86",
+      "passed": true
+    },
+    {
+      "check_name": "graded_73_ungraded_162",
+      "passed": true
+    },
+    {
+      "check_name": "new_enrollment_times",
+      "passed": true
+    },
+    {
+      "check_name": "no_duplicate_course_or_bad_grade",
+      "passed": true
+    },
+    {
+      "check_name": "no_orphan_or_mismatched_account",
+      "passed": true
+    },
+    {
+      "check_name": "open_ungraded_160",
+      "passed": true
+    },
+    {
+      "check_name": "ordinary_student_loads",
+      "passed": true
+    },
+    {
+      "check_name": "students_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "target_counts",
+      "passed": true
+    },
+    {
+      "check_name": "teachers_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "teaching_classes_exact_plan",
+      "passed": true
+    },
+    {
+      "check_name": "term_windows",
+      "passed": true
+    }
+  ],
+  "terms": [
+    {
+      "term_code": "DEMO_CLOSED",
+      "title": "演示学期（选课结束）",
+      "starts_at": "2026-07-01T10:51:02",
+      "ends_at": "2026-09-29T10:51:02"
+    },
+    {
+      "term_code": "DEMO_OPEN",
+      "title": "演示学期（选课开放）",
+      "starts_at": "2026-12-21T10:51:02",
+      "ends_at": "2027-01-27T10:51:02"
+    }
+  ],
+  "courses": [
+    {
+      "course_code": "DB101",
+      "title": "数据库原理",
+      "responsible_teacher_no": "T001"
+    },
+    {
+      "course_code": "DS101",
+      "title": "数据结构",
+      "responsible_teacher_no": "T005"
+    },
+    {
+      "course_code": "JAVA101",
+      "title": "Java 程序设计",
+      "responsible_teacher_no": "T002"
+    },
+    {
+      "course_code": "NET101",
+      "title": "计算机网络",
+      "responsible_teacher_no": "T003"
+    },
+    {
+      "course_code": "OS101",
+      "title": "操作系统",
+      "responsible_teacher_no": "T004"
+    },
+    {
+      "course_code": "SE101",
+      "title": "软件工程",
+      "responsible_teacher_no": "T006"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": 1,
+      "course_code": "DB101",
+      "position": 1,
+      "title": "关系模型与完整性"
+    },
+    {
+      "chapter_id": 2,
+      "course_code": "DB101",
+      "position": 2,
+      "title": "SQL 查询基础"
+    },
+    {
+      "chapter_id": 4,
+      "course_code": "DB101",
+      "position": 3,
+      "title": "函数依赖与关系规范化"
+    },
+    {
+      "chapter_id": 5,
+      "course_code": "DB101",
+      "position": 4,
+      "title": "事务隔离与并发控制"
+    },
+    {
+      "chapter_id": 6,
+      "course_code": "DB101",
+      "position": 5,
+      "title": "备份、恢复与完整性检查"
+    },
+    {
+      "chapter_id": 7,
+      "course_code": "DS101",
+      "position": 1,
+      "title": "线性表与链表"
+    },
+    {
+      "chapter_id": 8,
+      "course_code": "DS101",
+      "position": 2,
+      "title": "栈与队列"
+    },
+    {
+      "chapter_id": 9,
+      "course_code": "DS101",
+      "position": 3,
+      "title": "树与二叉搜索"
+    },
+    {
+      "chapter_id": 10,
+      "course_code": "DS101",
+      "position": 4,
+      "title": "图的表示与遍历"
+    },
+    {
+      "chapter_id": 11,
+      "course_code": "DS101",
+      "position": 5,
+      "title": "排序算法与复杂度"
+    },
+    {
+      "chapter_id": 3,
+      "course_code": "JAVA101",
+      "position": 1,
+      "title": "类与对象"
+    },
+    {
+      "chapter_id": 12,
+      "course_code": "JAVA101",
+      "position": 2,
+      "title": "继承、接口与多态"
+    },
+    {
+      "chapter_id": 13,
+      "course_code": "JAVA101",
+      "position": 3,
+      "title": "集合与泛型"
+    },
+    {
+      "chapter_id": 14,
+      "course_code": "JAVA101",
+      "position": 4,
+      "title": "异常处理与资源管理"
+    },
+    {
+      "chapter_id": 15,
+      "course_code": "JAVA101",
+      "position": 5,
+      "title": "文件读写与字符编码"
+    },
+    {
+      "chapter_id": 16,
+      "course_code": "NET101",
+      "position": 1,
+      "title": "网络分层与协议体系"
+    },
+    {
+      "chapter_id": 17,
+      "course_code": "NET101",
+      "position": 2,
+      "title": "数据链路与交换"
+    },
+    {
+      "chapter_id": 18,
+      "course_code": "NET101",
+      "position": 3,
+      "title": "IP 地址与路由选择"
+    },
+    {
+      "chapter_id": 19,
+      "course_code": "NET101",
+      "position": 4,
+      "title": "TCP 可靠传输"
+    },
+    {
+      "chapter_id": 20,
+      "course_code": "NET101",
+      "position": 5,
+      "title": "应用层协议与域名解析"
+    },
+    {
+      "chapter_id": 21,
+      "course_code": "OS101",
+      "position": 1,
+      "title": "进程与线程"
+    },
+    {
+      "chapter_id": 22,
+      "course_code": "OS101",
+      "position": 2,
+      "title": "处理机调度"
+    },
+    {
+      "chapter_id": 23,
+      "course_code": "OS101",
+      "position": 3,
+      "title": "同步互斥与死锁"
+    },
+    {
+      "chapter_id": 24,
+      "course_code": "OS101",
+      "position": 4,
+      "title": "内存管理与虚拟地址"
+    },
+    {
+      "chapter_id": 25,
+      "course_code": "OS101",
+      "position": 5,
+      "title": "文件系统与目录"
+    },
+    {
+      "chapter_id": 26,
+      "course_code": "SE101",
+      "position": 1,
+      "title": "需求分析与用例"
+    },
+    {
+      "chapter_id": 27,
+      "course_code": "SE101",
+      "position": 2,
+      "title": "领域建模与数据关系"
+    },
+    {
+      "chapter_id": 28,
+      "course_code": "SE101",
+      "position": 3,
+      "title": "分层架构与职责"
+    },
+    {
+      "chapter_id": 29,
+      "course_code": "SE101",
+      "position": 4,
+      "title": "测试设计与边界条件"
+    },
+    {
+      "chapter_id": 30,
+      "course_code": "SE101",
+      "position": 5,
+      "title": "维护、版本与可恢复性"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_no": "S001",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-28T10:51:02",
+      "final_grade": null
+    },
+    {
+      "student_no": "S001",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-28T10:51:02",
+      "final_grade": null
+    },
+    {
+      "student_no": "S002",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-28T10:51:02",
+      "final_grade": 0
+    },
+    {
+      "student_no": "S002",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-28T10:51:02",
+      "final_grade": null
+    },
+    {
+      "student_no": "S003",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-28T10:51:02",
+      "final_grade": 100
+    },
+    {
+      "student_no": "S005",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:03",
+      "final_grade": null
+    },
+    {
+      "student_no": "S008",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:03",
+      "final_grade": null
+    },
+    {
+      "student_no": "S009",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:04",
+      "final_grade": 86
+    },
+    {
+      "student_no": "S010",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:51:04",
+      "final_grade": null
+    },
+    {
+      "student_no": "S010",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:05",
+      "final_grade": null
+    },
+    {
+      "student_no": "S010",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:51:06",
+      "final_grade": null
+    },
+    {
+      "student_no": "S010",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:07",
+      "final_grade": null
+    },
+    {
+      "student_no": "S010",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:08",
+      "final_grade": null
+    },
+    {
+      "student_no": "S011",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:05",
+      "final_grade": 49
+    },
+    {
+      "student_no": "S011",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:09",
+      "final_grade": null
+    },
+    {
+      "student_no": "S011",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:10",
+      "final_grade": null
+    },
+    {
+      "student_no": "S011",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:11",
+      "final_grade": null
+    },
+    {
+      "student_no": "S011",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:12",
+      "final_grade": null
+    },
+    {
+      "student_no": "S012",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:06",
+      "final_grade": 45
+    },
+    {
+      "student_no": "S012",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:13",
+      "final_grade": null
+    },
+    {
+      "student_no": "S012",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:14",
+      "final_grade": null
+    },
+    {
+      "student_no": "S012",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:15",
+      "final_grade": null
+    },
+    {
+      "student_no": "S012",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:16",
+      "final_grade": null
+    },
+    {
+      "student_no": "S013",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:07",
+      "final_grade": 48
+    },
+    {
+      "student_no": "S013",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:08",
+      "final_grade": 46
+    },
+    {
+      "student_no": "S013",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:17",
+      "final_grade": null
+    },
+    {
+      "student_no": "S013",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:18",
+      "final_grade": null
+    },
+    {
+      "student_no": "S013",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:19",
+      "final_grade": null
+    },
+    {
+      "student_no": "S014",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:09",
+      "final_grade": 62
+    },
+    {
+      "student_no": "S014",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:10",
+      "final_grade": 67
+    },
+    {
+      "student_no": "S014",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:20",
+      "final_grade": null
+    },
+    {
+      "student_no": "S014",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:21",
+      "final_grade": null
+    },
+    {
+      "student_no": "S014",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:22",
+      "final_grade": null
+    },
+    {
+      "student_no": "S015",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:11",
+      "final_grade": 66
+    },
+    {
+      "student_no": "S015",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:12",
+      "final_grade": 63
+    },
+    {
+      "student_no": "S015",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:23",
+      "final_grade": null
+    },
+    {
+      "student_no": "S015",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:24",
+      "final_grade": null
+    },
+    {
+      "student_no": "S015",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:25",
+      "final_grade": null
+    },
+    {
+      "student_no": "S016",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:13",
+      "final_grade": 60
+    },
+    {
+      "student_no": "S016",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:14",
+      "final_grade": 67
+    },
+    {
+      "student_no": "S016",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:26",
+      "final_grade": null
+    },
+    {
+      "student_no": "S016",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:27",
+      "final_grade": null
+    },
+    {
+      "student_no": "S016",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:28",
+      "final_grade": null
+    },
+    {
+      "student_no": "S017",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:15",
+      "final_grade": 68
+    },
+    {
+      "student_no": "S017",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:16",
+      "final_grade": 65
+    },
+    {
+      "student_no": "S017",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:29",
+      "final_grade": null
+    },
+    {
+      "student_no": "S017",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:30",
+      "final_grade": null
+    },
+    {
+      "student_no": "S017",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:31",
+      "final_grade": null
+    },
+    {
+      "student_no": "S018",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:17",
+      "final_grade": 62
+    },
+    {
+      "student_no": "S018",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:18",
+      "final_grade": 65
+    },
+    {
+      "student_no": "S018",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:32",
+      "final_grade": null
+    },
+    {
+      "student_no": "S018",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:33",
+      "final_grade": null
+    },
+    {
+      "student_no": "S018",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:34",
+      "final_grade": null
+    },
+    {
+      "student_no": "S019",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:19",
+      "final_grade": 62
+    },
+    {
+      "student_no": "S019",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:20",
+      "final_grade": 79
+    },
+    {
+      "student_no": "S019",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:35",
+      "final_grade": null
+    },
+    {
+      "student_no": "S019",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:36",
+      "final_grade": null
+    },
+    {
+      "student_no": "S019",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:37",
+      "final_grade": null
+    },
+    {
+      "student_no": "S020",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:21",
+      "final_grade": 76
+    },
+    {
+      "student_no": "S020",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:22",
+      "final_grade": 75
+    },
+    {
+      "student_no": "S020",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:38",
+      "final_grade": null
+    },
+    {
+      "student_no": "S020",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:39",
+      "final_grade": null
+    },
+    {
+      "student_no": "S020",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:40",
+      "final_grade": null
+    },
+    {
+      "student_no": "S021",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:23",
+      "final_grade": 74
+    },
+    {
+      "student_no": "S021",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:24",
+      "final_grade": 79
+    },
+    {
+      "student_no": "S021",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:41",
+      "final_grade": null
+    },
+    {
+      "student_no": "S021",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:42",
+      "final_grade": null
+    },
+    {
+      "student_no": "S021",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:43",
+      "final_grade": null
+    },
+    {
+      "student_no": "S022",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:25",
+      "final_grade": 72
+    },
+    {
+      "student_no": "S022",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:26",
+      "final_grade": 71
+    },
+    {
+      "student_no": "S022",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:44",
+      "final_grade": null
+    },
+    {
+      "student_no": "S022",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:45",
+      "final_grade": null
+    },
+    {
+      "student_no": "S022",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:46",
+      "final_grade": null
+    },
+    {
+      "student_no": "S023",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:27",
+      "final_grade": 70
+    },
+    {
+      "student_no": "S023",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:28",
+      "final_grade": 79
+    },
+    {
+      "student_no": "S023",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:47",
+      "final_grade": null
+    },
+    {
+      "student_no": "S023",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:48",
+      "final_grade": null
+    },
+    {
+      "student_no": "S023",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:49",
+      "final_grade": null
+    },
+    {
+      "student_no": "S024",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:29",
+      "final_grade": 74
+    },
+    {
+      "student_no": "S024",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:30",
+      "final_grade": 77
+    },
+    {
+      "student_no": "S024",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:50",
+      "final_grade": null
+    },
+    {
+      "student_no": "S024",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:51",
+      "final_grade": null
+    },
+    {
+      "student_no": "S024",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:52",
+      "final_grade": null
+    },
+    {
+      "student_no": "S025",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:31",
+      "final_grade": 76
+    },
+    {
+      "student_no": "S025",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:32",
+      "final_grade": 73
+    },
+    {
+      "student_no": "S025",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:53",
+      "final_grade": null
+    },
+    {
+      "student_no": "S025",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:54",
+      "final_grade": null
+    },
+    {
+      "student_no": "S025",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:55",
+      "final_grade": null
+    },
+    {
+      "student_no": "S026",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:33",
+      "final_grade": 76
+    },
+    {
+      "student_no": "S026",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:34",
+      "final_grade": 71
+    },
+    {
+      "student_no": "S026",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:56",
+      "final_grade": null
+    },
+    {
+      "student_no": "S026",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:57",
+      "final_grade": null
+    },
+    {
+      "student_no": "S026",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:58",
+      "final_grade": null
+    },
+    {
+      "student_no": "S027",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:35",
+      "final_grade": 72
+    },
+    {
+      "student_no": "S027",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:36",
+      "final_grade": 73
+    },
+    {
+      "student_no": "S027",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:51:59",
+      "final_grade": null
+    },
+    {
+      "student_no": "S027",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:00",
+      "final_grade": null
+    },
+    {
+      "student_no": "S027",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:01",
+      "final_grade": null
+    },
+    {
+      "student_no": "S028",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:37",
+      "final_grade": 76
+    },
+    {
+      "student_no": "S028",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:38",
+      "final_grade": 79
+    },
+    {
+      "student_no": "S028",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:02",
+      "final_grade": null
+    },
+    {
+      "student_no": "S028",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:03",
+      "final_grade": null
+    },
+    {
+      "student_no": "S028",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:04",
+      "final_grade": null
+    },
+    {
+      "student_no": "S029",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:39",
+      "final_grade": 76
+    },
+    {
+      "student_no": "S029",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:40",
+      "final_grade": 77
+    },
+    {
+      "student_no": "S029",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:05",
+      "final_grade": null
+    },
+    {
+      "student_no": "S029",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:06",
+      "final_grade": null
+    },
+    {
+      "student_no": "S029",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:07",
+      "final_grade": null
+    },
+    {
+      "student_no": "S030",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:41",
+      "final_grade": 72
+    },
+    {
+      "student_no": "S030",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:42",
+      "final_grade": 83
+    },
+    {
+      "student_no": "S030",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:08",
+      "final_grade": null
+    },
+    {
+      "student_no": "S030",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:09",
+      "final_grade": null
+    },
+    {
+      "student_no": "S030",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:10",
+      "final_grade": null
+    },
+    {
+      "student_no": "S031",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:43",
+      "final_grade": 82
+    },
+    {
+      "student_no": "S031",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:44",
+      "final_grade": 83
+    },
+    {
+      "student_no": "S031",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:11",
+      "final_grade": null
+    },
+    {
+      "student_no": "S031",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:12",
+      "final_grade": null
+    },
+    {
+      "student_no": "S031",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:13",
+      "final_grade": null
+    },
+    {
+      "student_no": "S032",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:45",
+      "final_grade": 86
+    },
+    {
+      "student_no": "S032",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:46",
+      "final_grade": 85
+    },
+    {
+      "student_no": "S032",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:14",
+      "final_grade": null
+    },
+    {
+      "student_no": "S032",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:15",
+      "final_grade": null
+    },
+    {
+      "student_no": "S032",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:16",
+      "final_grade": null
+    },
+    {
+      "student_no": "S033",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:47",
+      "final_grade": 86
+    },
+    {
+      "student_no": "S033",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:17",
+      "final_grade": null
+    },
+    {
+      "student_no": "S033",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:18",
+      "final_grade": null
+    },
+    {
+      "student_no": "S033",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:19",
+      "final_grade": null
+    },
+    {
+      "student_no": "S034",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:48",
+      "final_grade": 81
+    },
+    {
+      "student_no": "S034",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:20",
+      "final_grade": null
+    },
+    {
+      "student_no": "S034",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:21",
+      "final_grade": null
+    },
+    {
+      "student_no": "S034",
+      "term_code": "DEMO_OPEN",
+      "course_code": "OS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:22",
+      "final_grade": null
+    },
+    {
+      "student_no": "S035",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:49",
+      "final_grade": 80
+    },
+    {
+      "student_no": "S035",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:23",
+      "final_grade": null
+    },
+    {
+      "student_no": "S035",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:24",
+      "final_grade": null
+    },
+    {
+      "student_no": "S035",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:25",
+      "final_grade": null
+    },
+    {
+      "student_no": "S036",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:50",
+      "final_grade": 89
+    },
+    {
+      "student_no": "S036",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:26",
+      "final_grade": null
+    },
+    {
+      "student_no": "S036",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:27",
+      "final_grade": null
+    },
+    {
+      "student_no": "S036",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:28",
+      "final_grade": null
+    },
+    {
+      "student_no": "S037",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:51",
+      "final_grade": 80
+    },
+    {
+      "student_no": "S037",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:29",
+      "final_grade": null
+    },
+    {
+      "student_no": "S037",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:30",
+      "final_grade": null
+    },
+    {
+      "student_no": "S037",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:31",
+      "final_grade": null
+    },
+    {
+      "student_no": "S038",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:52",
+      "final_grade": 85
+    },
+    {
+      "student_no": "S038",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:32",
+      "final_grade": null
+    },
+    {
+      "student_no": "S038",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:33",
+      "final_grade": null
+    },
+    {
+      "student_no": "S038",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:34",
+      "final_grade": null
+    },
+    {
+      "student_no": "S039",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "DB101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:53",
+      "final_grade": 82
+    },
+    {
+      "student_no": "S039",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:35",
+      "final_grade": null
+    },
+    {
+      "student_no": "S039",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:36",
+      "final_grade": null
+    },
+    {
+      "student_no": "S039",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:37",
+      "final_grade": null
+    },
+    {
+      "student_no": "S040",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:54",
+      "final_grade": 83
+    },
+    {
+      "student_no": "S040",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:38",
+      "final_grade": null
+    },
+    {
+      "student_no": "S040",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:39",
+      "final_grade": null
+    },
+    {
+      "student_no": "S040",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:40",
+      "final_grade": null
+    },
+    {
+      "student_no": "S041",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:55",
+      "final_grade": 80
+    },
+    {
+      "student_no": "S041",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:41",
+      "final_grade": null
+    },
+    {
+      "student_no": "S041",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:42",
+      "final_grade": null
+    },
+    {
+      "student_no": "S041",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:43",
+      "final_grade": null
+    },
+    {
+      "student_no": "S042",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:56",
+      "final_grade": 87
+    },
+    {
+      "student_no": "S042",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:44",
+      "final_grade": null
+    },
+    {
+      "student_no": "S042",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:45",
+      "final_grade": null
+    },
+    {
+      "student_no": "S042",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:46",
+      "final_grade": null
+    },
+    {
+      "student_no": "S043",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:57",
+      "final_grade": 80
+    },
+    {
+      "student_no": "S043",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:47",
+      "final_grade": null
+    },
+    {
+      "student_no": "S043",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:48",
+      "final_grade": null
+    },
+    {
+      "student_no": "S043",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:49",
+      "final_grade": null
+    },
+    {
+      "student_no": "S044",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:58",
+      "final_grade": 85
+    },
+    {
+      "student_no": "S044",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:50",
+      "final_grade": null
+    },
+    {
+      "student_no": "S044",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:51",
+      "final_grade": null
+    },
+    {
+      "student_no": "S044",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:52",
+      "final_grade": null
+    },
+    {
+      "student_no": "S045",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:51:59",
+      "final_grade": 82
+    },
+    {
+      "student_no": "S045",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:53",
+      "final_grade": null
+    },
+    {
+      "student_no": "S045",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:54",
+      "final_grade": null
+    },
+    {
+      "student_no": "S045",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:55",
+      "final_grade": null
+    },
+    {
+      "student_no": "S046",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:00",
+      "final_grade": 89
+    },
+    {
+      "student_no": "S046",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:56",
+      "final_grade": null
+    },
+    {
+      "student_no": "S046",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:57",
+      "final_grade": null
+    },
+    {
+      "student_no": "S046",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:52:58",
+      "final_grade": null
+    },
+    {
+      "student_no": "S047",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:01",
+      "final_grade": 84
+    },
+    {
+      "student_no": "S047",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:52:59",
+      "final_grade": null
+    },
+    {
+      "student_no": "S047",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:00",
+      "final_grade": null
+    },
+    {
+      "student_no": "S047",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:01",
+      "final_grade": null
+    },
+    {
+      "student_no": "S048",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:02",
+      "final_grade": 89
+    },
+    {
+      "student_no": "S048",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:02",
+      "final_grade": null
+    },
+    {
+      "student_no": "S048",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:03",
+      "final_grade": null
+    },
+    {
+      "student_no": "S048",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:04",
+      "final_grade": null
+    },
+    {
+      "student_no": "S049",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:03",
+      "final_grade": 88
+    },
+    {
+      "student_no": "S049",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:05",
+      "final_grade": null
+    },
+    {
+      "student_no": "S049",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:06",
+      "final_grade": null
+    },
+    {
+      "student_no": "S049",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:07",
+      "final_grade": null
+    },
+    {
+      "student_no": "S050",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:04",
+      "final_grade": 81
+    },
+    {
+      "student_no": "S050",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:08",
+      "final_grade": null
+    },
+    {
+      "student_no": "S050",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:09",
+      "final_grade": null
+    },
+    {
+      "student_no": "S050",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:10",
+      "final_grade": null
+    },
+    {
+      "student_no": "S051",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:05",
+      "final_grade": 86
+    },
+    {
+      "student_no": "S051",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:11",
+      "final_grade": null
+    },
+    {
+      "student_no": "S051",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:12",
+      "final_grade": null
+    },
+    {
+      "student_no": "S051",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:13",
+      "final_grade": null
+    },
+    {
+      "student_no": "S052",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:06",
+      "final_grade": 95
+    },
+    {
+      "student_no": "S052",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:14",
+      "final_grade": null
+    },
+    {
+      "student_no": "S052",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:15",
+      "final_grade": null
+    },
+    {
+      "student_no": "S052",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:16",
+      "final_grade": null
+    },
+    {
+      "student_no": "S053",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:07",
+      "final_grade": 94
+    },
+    {
+      "student_no": "S053",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DB101",
+      "class_no": "02",
+      "enrolled_at": "2026-12-21T10:53:17",
+      "final_grade": null
+    },
+    {
+      "student_no": "S053",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:18",
+      "final_grade": null
+    },
+    {
+      "student_no": "S053",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:19",
+      "final_grade": null
+    },
+    {
+      "student_no": "S054",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:08",
+      "final_grade": 98
+    },
+    {
+      "student_no": "S054",
+      "term_code": "DEMO_OPEN",
+      "course_code": "DS101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:20",
+      "final_grade": null
+    },
+    {
+      "student_no": "S054",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:21",
+      "final_grade": null
+    },
+    {
+      "student_no": "S054",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:22",
+      "final_grade": null
+    },
+    {
+      "student_no": "S055",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:09",
+      "final_grade": 93
+    },
+    {
+      "student_no": "S055",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:23",
+      "final_grade": null
+    },
+    {
+      "student_no": "S055",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:24",
+      "final_grade": null
+    },
+    {
+      "student_no": "S055",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:25",
+      "final_grade": null
+    },
+    {
+      "student_no": "S056",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:10",
+      "final_grade": 97
+    },
+    {
+      "student_no": "S056",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:26",
+      "final_grade": null
+    },
+    {
+      "student_no": "S056",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:27",
+      "final_grade": null
+    },
+    {
+      "student_no": "S056",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:28",
+      "final_grade": null
+    },
+    {
+      "student_no": "S057",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:11",
+      "final_grade": 98
+    },
+    {
+      "student_no": "S057",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:29",
+      "final_grade": null
+    },
+    {
+      "student_no": "S057",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:30",
+      "final_grade": null
+    },
+    {
+      "student_no": "S057",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:31",
+      "final_grade": null
+    },
+    {
+      "student_no": "S058",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:12",
+      "final_grade": 96
+    },
+    {
+      "student_no": "S058",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:32",
+      "final_grade": null
+    },
+    {
+      "student_no": "S058",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:33",
+      "final_grade": null
+    },
+    {
+      "student_no": "S058",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:34",
+      "final_grade": null
+    },
+    {
+      "student_no": "S059",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:13",
+      "final_grade": 91
+    },
+    {
+      "student_no": "S059",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:35",
+      "final_grade": null
+    },
+    {
+      "student_no": "S059",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:36",
+      "final_grade": null
+    },
+    {
+      "student_no": "S059",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:37",
+      "final_grade": null
+    },
+    {
+      "student_no": "S060",
+      "term_code": "DEMO_CLOSED",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-07-01T10:52:14",
+      "final_grade": 93
+    },
+    {
+      "student_no": "S060",
+      "term_code": "DEMO_OPEN",
+      "course_code": "JAVA101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:38",
+      "final_grade": null
+    },
+    {
+      "student_no": "S060",
+      "term_code": "DEMO_OPEN",
+      "course_code": "NET101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:39",
+      "final_grade": null
+    },
+    {
+      "student_no": "S060",
+      "term_code": "DEMO_OPEN",
+      "course_code": "SE101",
+      "class_no": "01",
+      "enrolled_at": "2026-12-21T10:53:40",
+      "final_grade": null
+    }
+  ]
+}

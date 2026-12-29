@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-12-29T09:53:49.8488195+08:00",
+  "passed": true,
+  "checks": [
+    "missing explicit Apply target rejected",
+    "non-demo database parameter rejected",
+    "remote server rejected before connection",
+    "original four-class baseline: 395 inserts, 2 capacity updates, all 23 assertions, repeat unchanged",
+    "expanded source unchanged throughout guard and compatibility tests"
+  ],
+  "fourClassCopy": "course_website_expand_test_c89e22ad86344ab49ab43eeee3a60118",
+  "applicationJarSha256": "7ac2cdd975263429229a394c4559d49024f7fb40786c02e06a4a0e637eb4ed8f",
+  "cleanedDatabases": [
+    "course_website_expand_test_c89e22ad86344ab49ab43eeee3a60118"
+  ]
+}

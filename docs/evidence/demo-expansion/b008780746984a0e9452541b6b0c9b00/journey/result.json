@@ -1,0 +1,61 @@
+{
+  "database": "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31",
+  "scenario": "journey",
+  "passed": true,
+  "checks": [
+    "public catalog: 12 exact class/teacher/capacity counts, Chinese, privacy, local CSS and mobile",
+    "all 69 original/new fictional accounts: real login, correct role landing, POST logout",
+    "administrator maintenance lists show expanded teachers/students/courses/terms/classes",
+    "empty NET101-02 roster displays zero students",
+    "personal grades: original NULL/0/100, new NULL/86 and five-course student",
+    "S004: titles-only -> selects last seat -> reads body; other student rejected; drop restores 29 and revokes direct body",
+    "S005 cross-class duplicate denied and both class counts unchanged",
+    "T005 edits owned DS101 without teaching but cannot view/grade T008 roster; T008 views 21 students and saved shared body but cannot edit",
+    "S008: preview leaves NULL, confirm writes 88, repeat rejected; student parameter cannot expose S009 grade",
+    "closed-term enrollment remains rejected with spare capacity"
+  ],
+  "errors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 403,
+      "path": "/student/courses/DB101/chapters/1"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/DEMO_OPEN/DB101/01/enroll"
+    },
+    {
+      "status": 403,
+      "path": "/student/courses/DB101/chapters/1"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/DEMO_OPEN/DB101/02/enroll"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/DEMO_OPEN/DS101/01"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/DEMO_OPEN/DS101/01/students/S010/grade"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/DS101/chapters/7/edit"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/DS101/chapters/7"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/DEMO_CLOSED/JAVA101/01/students/S008/grade"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/DEMO_CLOSED/NET101/01/enroll"
+    }
+  ],
+  "externalRequests": []
+}

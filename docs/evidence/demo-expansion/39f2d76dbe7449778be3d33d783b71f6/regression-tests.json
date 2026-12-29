@@ -1,0 +1,74 @@
+{
+  "command": ".\\mvnw.cmd -o -B -ntp verify",
+  "tests": 65,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "cn.edu.course.AdminMaintenanceIT",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "14.656"
+    },
+    {
+      "name": "cn.edu.course.AuthenticationIT",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "5.686"
+    },
+    {
+      "name": "cn.edu.course.CatalogDatabaseIT",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.115"
+    },
+    {
+      "name": "cn.edu.course.DatabaseRuntimeFailureIT",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "9.855"
+    },
+    {
+      "name": "cn.edu.course.DatabaseUnavailableIT",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.474"
+    },
+    {
+      "name": "cn.edu.course.SharedContentIT",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "7.438"
+    },
+    {
+      "name": "cn.edu.course.StudentEnrollmentIT",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "13.879"
+    },
+    {
+      "name": "cn.edu.course.TeacherGradesIT",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "6.976"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,571 @@
+﻿{
+    "recordedAt":  "2026-12-29T09:47:42.4882822+08:00",
+    "mode":  "Rehearse",
+    "sourceDatabase":  "course_website_demo",
+    "passed":  true,
+    "sourceCommitted":  false,
+    "sourceInserted":  0,
+    "sourceUpdated":  0,
+    "checks":  [
+                   {
+                       "name":  "preflight: protected original rows, schema, term state, local encryption and credentials",
+                       "passed":  true,
+                       "details":  {
+                                       "verifiedAccounts":  6
+                                   }
+                   },
+                   {
+                       "name":  "before backup: COPY_ONLY, checksum, VERIFYONLY, actual restore, CHECKDB, constraints and full data match",
+                       "passed":  true,
+                       "details":  {
+                                       "database":  "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31"
+                                   }
+                   },
+                   {
+                       "name":  "copy expansion: all target assertions and repeat-run full snapshot unchanged",
+                       "passed":  true,
+                       "details":  {
+                                       "database":  "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31",
+                                       "first":  {
+                                                     "state":  "expanded",
+                                                     "committed":  true,
+                                                     "inserted":  396,
+                                                     "updated":  2,
+                                                     "checks":  [
+                                                                    {
+                                                                        "check_name":  "accounts_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "chapters_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "class_counts",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "closed_null_slots",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "closed_total_75",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "constraints_enabled_trusted",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "courses_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "demonstration_start",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "enrollments_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "filler_grade_buckets",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "five_chapters_per_course",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "grade_zero_full_86",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "graded_73_ungraded_162",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "new_enrollment_times",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "no_duplicate_course_or_bad_grade",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "no_orphan_or_mismatched_account",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "open_ungraded_160",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "ordinary_student_loads",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "students_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "target_counts",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "teachers_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "teaching_classes_exact_plan",
+                                                                        "passed":  true
+                                                                    },
+                                                                    {
+                                                                        "check_name":  "term_windows",
+                                                                        "passed":  true
+                                                                    }
+                                                                ]
+                                                 },
+                                       "repeat":  {
+                                                      "state":  "already-expanded",
+                                                      "committed":  false,
+                                                      "inserted":  0,
+                                                      "updated":  0,
+                                                      "checks":  [
+                                                                     {
+                                                                         "check_name":  "accounts_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "chapters_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "class_counts",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "closed_null_slots",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "closed_total_75",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "constraints_enabled_trusted",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "courses_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "demonstration_start",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "enrollments_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "filler_grade_buckets",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "five_chapters_per_course",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "grade_zero_full_86",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "graded_73_ungraded_162",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "new_enrollment_times",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "no_duplicate_course_or_bad_grade",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "no_orphan_or_mismatched_account",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "open_ungraded_160",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "ordinary_student_loads",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "students_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "target_counts",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "teachers_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "teaching_classes_exact_plan",
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "check_name":  "term_windows",
+                                                                         "passed":  true
+                                                                     }
+                                                                 ]
+                                                  }
+                                   }
+                   },
+                   {
+                       "name":  "occupied identifier: rejected without overwriting or partial additions",
+                       "passed":  true,
+                       "details":  {
+                                       "database":  "course_website_expand_test_a62a5a843ddf4fd5ad8b65ad76ad5b13"
+                                   }
+                   },
+                   {
+                       "name":  "connection interruption: all DML and capacity updates rolled back",
+                       "passed":  true,
+                       "details":  {
+                                       "database":  "course_website_expand_test_a9c8c51c7db14ce8a03b9d2703b075c1"
+                                   }
+                   },
+                   {
+                       "name":  "browser journey on restored copy",
+                       "passed":  true,
+                       "details":  [
+                                       "Expanded demonstration journey: 10 groups passed; unexpected errors 0.",
+                                       {
+                                           "database":  "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31",
+                                           "scenario":  "journey",
+                                           "passed":  true,
+                                           "checks":  [
+                                                          "public catalog: 12 exact class/teacher/capacity counts, Chinese, privacy, local CSS and mobile",
+                                                          "all 69 original/new fictional accounts: real login, correct role landing, POST logout",
+                                                          "administrator maintenance lists show expanded teachers/students/courses/terms/classes",
+                                                          "empty NET101-02 roster displays zero students",
+                                                          "personal grades: original NULL/0/100, new NULL/86 and five-course student",
+                                                          "S004: titles-only -\u003e selects last seat -\u003e reads body; other student rejected; drop restores 29 and revokes direct body",
+                                                          "S005 cross-class duplicate denied and both class counts unchanged",
+                                                          "T005 edits owned DS101 without teaching but cannot view/grade T008 roster; T008 views 21 students and saved shared body but cannot edit",
+                                                          "S008: preview leaves NULL, confirm writes 88, repeat rejected; student parameter cannot expose S009 grade",
+                                                          "closed-term enrollment remains rejected with spare capacity"
+                                                      ],
+                                           "errors":  [
+
+                                                      ],
+                                           "expectedHttpErrors":  [
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/student/courses/DB101/chapters/1"
+                                                                      },
+                                                                      {
+                                                                          "status":  409,
+                                                                          "path":  "/student/classes/DEMO_OPEN/DB101/01/enroll"
+                                                                      },
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/student/courses/DB101/chapters/1"
+                                                                      },
+                                                                      {
+                                                                          "status":  409,
+                                                                          "path":  "/student/classes/DEMO_OPEN/DB101/02/enroll"
+                                                                      },
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/teacher/classes/DEMO_OPEN/DS101/01"
+                                                                      },
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/teacher/classes/DEMO_OPEN/DS101/01/students/S010/grade"
+                                                                      },
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/teacher/courses/DS101/chapters/7/edit"
+                                                                      },
+                                                                      {
+                                                                          "status":  403,
+                                                                          "path":  "/teacher/courses/DS101/chapters/7"
+                                                                      },
+                                                                      {
+                                                                          "status":  409,
+                                                                          "path":  "/teacher/classes/DEMO_CLOSED/JAVA101/01/students/S008/grade"
+                                                                      },
+                                                                      {
+                                                                          "status":  409,
+                                                                          "path":  "/student/classes/DEMO_CLOSED/NET101/01/enroll"
+                                                                      }
+                                                                  ],
+                                           "externalRequests":  [
+
+                                                                ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "name":  "fresh-copy independent-session last-seat race: one success, final 30/30",
+                       "passed":  true,
+                       "details":  [
+                                       "Expanded demonstration race: 1 groups passed; unexpected errors 0.",
+                                       {
+                                           "database":  "course_website_expand_test_2bbab3def7eb4ec1990ba16870340d23",
+                                           "scenario":  "race",
+                                           "passed":  true,
+                                           "checks":  [
+                                                          "two independent login contexts compete from 29/30: exactly one 302, one 409, final 30/30"
+                                                      ],
+                                           "errors":  [
+
+                                                      ],
+                                           "expectedHttpErrors":  [
+
+                                                                  ],
+                                           "externalRequests":  [
+
+                                                                ],
+                                           "raceStatuses":  [
+                                                                302,
+                                                                409
+                                                            ]
+                                       }
+                                   ]
+                   },
+                   {
+                       "name":  "source full snapshot unchanged throughout rehearsals",
+                       "passed":  true,
+                       "details":  null
+                   }
+               ],
+    "temporaryDatabases":  [
+                               "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31",
+                               "course_website_expand_test_a62a5a843ddf4fd5ad8b65ad76ad5b13",
+                               "course_website_expand_test_a9c8c51c7db14ce8a03b9d2703b075c1",
+                               "course_website_expand_test_2bbab3def7eb4ec1990ba16870340d23"
+                           ],
+    "cleanedDatabases":  [
+                             "course_website_expand_test_ebdd0b1b570747e3b9b6a6c598fa1c31",
+                             "course_website_expand_test_a62a5a843ddf4fd5ad8b65ad76ad5b13",
+                             "course_website_expand_test_a9c8c51c7db14ce8a03b9d2703b075c1",
+                             "course_website_expand_test_2bbab3def7eb4ec1990ba16870340d23"
+                         ],
+    "historicalTimestampExceptions":  3,
+    "before":  {
+                   "environment":  [
+                                       {
+                                           "instance":  "PC-20260821FVTQ\\SQLEXPRESS",
+                                           "database_name":  "course_website_demo",
+                                           "database_time":  "2026-12-29T09:47:42.9195124",
+                                           "server_version":  "17.0.1000.7",
+                                           "encrypted":  "TRUE"
+                                       }
+                                   ],
+                   "snapshot":  {
+                                    "accounts":  {
+                                                     "count":  6,
+                                                     "sha256":  "c8d592e2ea7802477144ceea2a07aecba7a7421b5e359064b2062dd4d9cdd921"
+                                                 },
+                                    "teachers":  {
+                                                     "count":  2,
+                                                     "sha256":  "051d0e1eb701a4cca54403e53f49808a59b006dcab766ad33d00de0d55732a0f"
+                                                 },
+                                    "students":  {
+                                                     "count":  3,
+                                                     "sha256":  "2e3e0c7087a0788219a7d7cf19d3b4cf8bb26b1d8932a530102bea0212ae0446"
+                                                 },
+                                    "courses":  {
+                                                    "count":  2,
+                                                    "sha256":  "fcd702d20438cc407ac832cfca775c9a1451f3eeff5d0d8d9f1ddc24d5530837"
+                                                },
+                                    "terms":  {
+                                                  "count":  2,
+                                                  "sha256":  "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+                                              },
+                                    "teaching_classes":  {
+                                                             "count":  3,
+                                                             "sha256":  "640f606a3d713f270a8a28d050b1b772bf98967a76bc3edc71e90e74f60abec2"
+                                                         },
+                                    "chapters":  {
+                                                     "count":  3,
+                                                     "sha256":  "1d15f0795ade18828306c3f1436e3c1b8bf71c903fccf9b9d36ae5e51b240ba6"
+                                                 },
+                                    "enrollments":  {
+                                                        "count":  5,
+                                                        "sha256":  "25fd7f2d908029264b3c34c97878e58a209d4d218a6b93b4fc4517dc6b506067"
+                                                    },
+                                    "columnsSha256":  "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+                                    "constraintsSha256":  "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+                                },
+                   "classes":  [
+                                   {
+                                       "term_code":  "DEMO_CLOSED",
+                                       "course_code":  "DB101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T001",
+                                       "capacity":  40,
+                                       "enrolled":  3,
+                                       "remaining":  37
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "DB101",
+                                       "class_no":  "01",
+                                       "teacher_no":  "T001",
+                                       "capacity":  2,
+                                       "enrolled":  1,
+                                       "remaining":  1
+                                   },
+                                   {
+                                       "term_code":  "DEMO_OPEN",
+                                       "course_code":  "DB101",
+                                       "class_no":  "02",
+                                       "teacher_no":  "T002",
+                                       "capacity":  3,
+                                       "enrolled":  1,
+                                       "remaining":  2
+                                   }
+                               ],
+                   "grades":  [
+                                  {
+                                      "term_code":  "DEMO_CLOSED",
+                                      "total":  3,
+                                      "ungraded":  1,
+                                      "graded":  2,
+                                      "zero":  1,
+                                      "full_mark":  1
+                                  },
+                                  {
+                                      "term_code":  "DEMO_OPEN",
+                                      "total":  2,
+                                      "ungraded":  2,
+                                      "graded":  0,
+                                      "zero":  0,
+                                      "full_mark":  0
+                                  }
+                              ]
+               },
+    "classification":  "approved-baseline",
+    "targetCounts":  {
+                         "accounts":  69,
+                         "teachers":  8,
+                         "students":  60,
+                         "courses":  6,
+                         "terms":  2,
+                         "teaching_classes":  12,
+                         "chapters":  30,
+                         "enrollments":  235
+                     },
+    "targetChecks":  [
+                         {
+                             "check_name":  "accounts_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "chapters_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "class_counts",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "closed_null_slots",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "closed_total_75",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "constraints_enabled_trusted",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "courses_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "demonstration_start",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "enrollments_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "filler_grade_buckets",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "five_chapters_per_course",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "grade_zero_full_86",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "graded_73_ungraded_162",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "new_enrollment_times",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "no_duplicate_course_or_bad_grade",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "no_orphan_or_mismatched_account",
+                             "passed":  true
+                         },
+                         {
+                             "check_name":  "open_ungraded_160",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "ordinary_student_loads",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "students_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "target_counts",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "teachers_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "teaching_classes_exact_plan",
+                             "passed":  false
+                         },
+                         {
+                             "check_name":  "term_windows",
+                             "passed":  true
+                         }
+                     ],
+    "backupBefore":  {
+                         "path":  "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\Backup\\course_website_demo_expansion_before_e632b04b4b614076b21467662e8cea2d.bak",
+                         "bytes":  4640768,
+                         "sha256":  "637d42a3999fe47bc772d2da3a69f8335b79cd73e8a495550f59710fc7973a1a",
+                         "copyOnly":  true,
+                         "checksum":  true,
+                         "verifyOnly":  "passed"
+                     }
+}

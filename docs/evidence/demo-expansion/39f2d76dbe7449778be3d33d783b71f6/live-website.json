@@ -1,0 +1,6 @@
+{
+  "url": "http://127.0.0.1:8080/courses",
+  "status": 200,
+  "classes": 12,
+  "bootstrapStatus": 200
+}

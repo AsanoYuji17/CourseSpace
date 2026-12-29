@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-12-29T10:09:45.873146+08:00",
+  "userAccepted": true,
+  "archiveAuthorized": true,
+  "baseCommit": "ea324216d5bff53cc17ae947116c583cf30fbf5e",
+  "sourceDatabaseWasCommitted": true,
+  "regressionTests": 65,
+  "sqlAssertions": 23,
+  "browserGroups": 19,
+  "independentDataGroups": 4,
+  "guardCompatibilityGroups": 5,
+  "retainedBackupDigestsRechecked": true,
+  "testedCodeChecks": [
+    {
+      "path": "sql/03-expand-demo-data.sql",
+      "verification": "matches tested file",
+      "archiveSha256": "033e0d85040066f831528ddc07adeee5dd0517636d620f49dbe470a59bbf0af9"
+    },
+    {
+      "path": "sql/04-verify-demo-data.sql",
+      "verification": "same SQL; one final empty line removed",
+      "archiveSha256": "17c599bf45e02d651c6b856acc835ac9da4dc059bc2483aa57bb6e63c275ac57"
+    },
+    {
+      "path": "scripts/Expand-DemoData.ps1",
+      "verification": "matches tested file",
+      "archiveSha256": "582f28e9c272ac19b9d210162de528ffd440ecc09e848d57c52602f165c60f4e"
+    },
+    {
+      "path": "scripts/DemoData-Tools.ps1",
+      "verification": "matches tested file",
+      "archiveSha256": "765ed66a641f5f510afc1f5ca8ec9cd9754049da04d3143faee58d87db46e442"
+    },
+    {
+      "path": "scripts/Test-ExpandedAssignment.ps1",
+      "verification": "matches tested file",
+      "archiveSha256": "5807c42a9fbf4edbaaf0c518d9d7722179314ad756fa3dce282f01633ccea2da"
+    },
+    {
+      "path": "scripts/java/DemoPasswordTool.java",
+      "verification": "matches tested file",
+      "archiveSha256": "92f8ab7ada178be63de00467ca47fd600558d6b930e4bbf38ba2e929b299aa9f"
+    },
+    {
+      "path": "scripts/expanded-demo-browser-check.mjs",
+      "verification": "matches tested file",
+      "archiveSha256": "60c31cee00940c492099171fa0f07d123a2a2f67132f03cdcd806c4dfff661b5"
+    }
+  ],
+  "historicalEvidencePreserved": true,
+  "historicalManifestNote": "Original source-manifest describes the pre-acceptance working tree. Acceptance documentation was updated; unrelated launcher paragraphs remain uncommitted. Original test receipts and their base commit were not rewritten.",
+  "unrelatedWorkExcluded": [
+    "startup launcher and its existing README/decision paragraphs",
+    "Word reports and their assets"
+  ],
+  "remotePush": false,
+  "stagedFilesBeforeThisReceipt": 122,
+  "newTestsRunForArchive": false,
+  "archiveCheck": "Existing accepted code and evidence verified; only acceptance documentation and one SQL trailing empty line changed."
+}

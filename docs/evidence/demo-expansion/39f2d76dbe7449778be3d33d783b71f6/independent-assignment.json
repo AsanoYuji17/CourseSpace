@@ -1,0 +1,11 @@
+﻿{
+    "recordedAt":  "2026-12-29T09:56:24.0727620+08:00",
+    "passed":  true,
+    "checks":  [
+                   "235 persisted seats match all fixed rows and report round-robin assignment",
+                   "70 historical ordinary grades match fixed seed 20261229",
+                   "230 new timestamps match stable ordering, term windows and database time",
+                   "fixed NULL/0/100/86 grade slots and open-term NULLs preserved"
+               ],
+    "legacyTimestampExceptionsPreserved":  3
+}

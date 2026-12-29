@@ -1,0 +1,50 @@
+[
+  {
+    "path": "sql/03-expand-demo-data.sql",
+    "sha256": "033e0d85040066f831528ddc07adeee5dd0517636d620f49dbe470a59bbf0af9"
+  },
+  {
+    "path": "sql/04-verify-demo-data.sql",
+    "sha256": "85216d62e4cf1243dab1a64ed7afc3a2e853933604c11f561b2d9ccc9d45da69"
+  },
+  {
+    "path": "scripts/Expand-DemoData.ps1",
+    "sha256": "582f28e9c272ac19b9d210162de528ffd440ecc09e848d57c52602f165c60f4e"
+  },
+  {
+    "path": "scripts/DemoData-Tools.ps1",
+    "sha256": "765ed66a641f5f510afc1f5ca8ec9cd9754049da04d3143faee58d87db46e442"
+  },
+  {
+    "path": "scripts/Test-ExpandedAssignment.ps1",
+    "sha256": "5807c42a9fbf4edbaaf0c518d9d7722179314ad756fa3dce282f01633ccea2da"
+  },
+  {
+    "path": "scripts/java/DemoPasswordTool.java",
+    "sha256": "92f8ab7ada178be63de00467ca47fd600558d6b930e4bbf38ba2e929b299aa9f"
+  },
+  {
+    "path": "scripts/expanded-demo-browser-check.mjs",
+    "sha256": "60c31cee00940c492099171fa0f07d123a2a2f67132f03cdcd806c4dfff661b5"
+  },
+  {
+    "path": "docs/demo-data-expansion.md",
+    "sha256": "ccf10b1925a8d342202d9cd60e839f36da1a27b8ea8eed3f6d3f71573641ef1e"
+  },
+  {
+    "path": "docs/expanded-demo-runbook.md",
+    "sha256": "2a5c1ea264c92eed9019355718c4b63e00d18984b2ed7a0a1ac28313944cda59"
+  },
+  {
+    "path": "README.md",
+    "sha256": "ab9431d57044a72567d42dbb933d3256f0148e1838561ee32d4d46c42afae152"
+  },
+  {
+    "path": "docs/demo-runbook.md",
+    "sha256": "7c9d620a07bd1bc5cf78e932986f152ec5205724d2fd19e89983e77b4bae9a4a"
+  },
+  {
+    "path": "docs/decisions-course-website.md",
+    "sha256": "735670d0e2db5af137efb4179afbc61027f5613179bfd23bb32783b4836ae66b"
+  }
+]

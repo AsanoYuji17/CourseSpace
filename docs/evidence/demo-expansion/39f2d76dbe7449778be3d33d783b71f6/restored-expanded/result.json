@@ -1,0 +1,14 @@
+{
+  "database": "course_website_expand_test_9bbb9ef7ca134c6198d76d644306a34b",
+  "scenario": "read",
+  "passed": true,
+  "checks": [
+    "public catalog: 12 exact class/teacher/capacity counts, Chinese, privacy, local CSS and mobile",
+    "administrator maintenance lists show expanded teachers/students/courses/terms/classes",
+    "empty NET101-02 roster displays zero students",
+    "personal grades: original NULL/0/100, new NULL/86 and five-course student"
+  ],
+  "errors": [],
+  "expectedHttpErrors": [],
+  "externalRequests": []
+}

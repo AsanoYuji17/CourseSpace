@@ -1,0 +1,15 @@
+{
+  "database": "course_website_expand_test_2bbab3def7eb4ec1990ba16870340d23",
+  "scenario": "race",
+  "passed": true,
+  "checks": [
+    "two independent login contexts compete from 29/30: exactly one 302, one 409, final 30/30"
+  ],
+  "errors": [],
+  "expectedHttpErrors": [],
+  "externalRequests": [],
+  "raceStatuses": [
+    302,
+    409
+  ]
+}
