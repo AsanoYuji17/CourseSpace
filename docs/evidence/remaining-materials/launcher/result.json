@@ -1,0 +1,22 @@
+﻿{
+    "checkedAt":  "2026-12-29T02:30:22.0263907Z",
+    "passed":  8,
+    "failed":  0,
+    "checks":  [
+                   "Windows PowerShell 5.1 parses the launcher",
+                   "CMD entry works from another directory and reuses the existing server",
+                   "A second launch during startup exits without creating another server",
+                   "An occupied port reports a failure and leaves the owner untouched",
+                   "Cold start works from a Chinese path with spaces and opens the database-backed page",
+                   "Chrome renders the courses and login pages without console, page or HTTP errors",
+                   "The original website remains running throughout verification",
+                   "Missing Java reports the JDK requirement"
+               ],
+    "screenshots":  [
+                        "courses-ready.png",
+                        "login-ready.png"
+                    ],
+    "untested":  [
+                     "First-time dependency download and physical mouse double-click; CMD invoked directly"
+                 ]
+}

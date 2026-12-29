@@ -1,0 +1,391 @@
+{
+  "columns": [
+    {
+      "table_name": "accounts",
+      "column_name": "username",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "accounts",
+      "column_name": "password_hash",
+      "type_name": "varchar",
+      "max_length": 100,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "accounts",
+      "column_name": "role",
+      "type_name": "varchar",
+      "max_length": 10,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "accounts",
+      "column_name": "is_enabled",
+      "type_name": "bit",
+      "max_length": 1,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "chapter_id",
+      "type_name": "bigint",
+      "max_length": 8,
+      "is_nullable": false,
+      "is_identity": true
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "course_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "position",
+      "type_name": "int",
+      "max_length": 4,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "title",
+      "type_name": "nvarchar",
+      "max_length": 400,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "body",
+      "type_name": "nvarchar",
+      "max_length": -1,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "external_url",
+      "type_name": "nvarchar",
+      "max_length": 4000,
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "table_name": "courses",
+      "column_name": "course_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "courses",
+      "column_name": "title",
+      "type_name": "nvarchar",
+      "max_length": 200,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "courses",
+      "column_name": "introduction",
+      "type_name": "nvarchar",
+      "max_length": 4000,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "courses",
+      "column_name": "responsible_teacher_no",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "student_no",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "term_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "course_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "class_no",
+      "type_name": "nvarchar",
+      "max_length": 20,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "enrolled_at",
+      "type_name": "datetime2",
+      "max_length": 6,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "enrollments",
+      "column_name": "final_grade",
+      "type_name": "int",
+      "max_length": 4,
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "table_name": "students",
+      "column_name": "student_no",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "students",
+      "column_name": "display_name",
+      "type_name": "nvarchar",
+      "max_length": 100,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "students",
+      "column_name": "account_role",
+      "type_name": "varchar",
+      "max_length": 10,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teachers",
+      "column_name": "teacher_no",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teachers",
+      "column_name": "display_name",
+      "type_name": "nvarchar",
+      "max_length": 100,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teachers",
+      "column_name": "account_role",
+      "type_name": "varchar",
+      "max_length": 10,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teaching_classes",
+      "column_name": "term_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teaching_classes",
+      "column_name": "course_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teaching_classes",
+      "column_name": "class_no",
+      "type_name": "nvarchar",
+      "max_length": 20,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teaching_classes",
+      "column_name": "teacher_no",
+      "type_name": "nvarchar",
+      "max_length": 80,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "teaching_classes",
+      "column_name": "capacity",
+      "type_name": "int",
+      "max_length": 4,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "terms",
+      "column_name": "term_code",
+      "type_name": "nvarchar",
+      "max_length": 40,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "terms",
+      "column_name": "title",
+      "type_name": "nvarchar",
+      "max_length": 200,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "terms",
+      "column_name": "enrollment_starts_at",
+      "type_name": "datetime2",
+      "max_length": 6,
+      "is_nullable": false,
+      "is_identity": false
+    },
+    {
+      "table_name": "terms",
+      "column_name": "enrollment_ends_at",
+      "type_name": "datetime2",
+      "max_length": 6,
+      "is_nullable": false,
+      "is_identity": false
+    }
+  ],
+  "files": [
+    {
+      "name": "course_website_demo",
+      "type_desc": "ROWS",
+      "physical_name": "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\DATA\\course_website_demo.mdf",
+      "size_mb": 8.000000,
+      "growth": 8192,
+      "is_percent_growth": false
+    },
+    {
+      "name": "course_website_demo_log",
+      "type_desc": "LOG",
+      "physical_name": "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.SQLEXPRESS\\MSSQL\\DATA\\course_website_demo_log.ldf",
+      "size_mb": 8.000000,
+      "growth": 8192,
+      "is_percent_growth": false
+    }
+  ],
+  "database": [
+    {
+      "version": "17.0.1000.7",
+      "edition": "Express Edition (64-bit)",
+      "compatibility_level": 170,
+      "collation_name": "Chinese_PRC_CI_AS",
+      "recovery_model_desc": "SIMPLE"
+    }
+  ],
+  "indexes": [
+    {
+      "table_name": "accounts",
+      "name": "PK_accounts",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "accounts",
+      "name": "UQ_accounts_username_role",
+      "type_desc": "NONCLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "chapters",
+      "name": "PK_chapters",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "chapters",
+      "name": "UQ_chapters_course_position",
+      "type_desc": "NONCLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "courses",
+      "name": "PK_courses",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "courses",
+      "name": "IX_courses_responsible_teacher",
+      "type_desc": "NONCLUSTERED",
+      "is_unique": false
+    },
+    {
+      "table_name": "enrollments",
+      "name": "PK_enrollments",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "enrollments",
+      "name": "IX_enrollments_class",
+      "type_desc": "NONCLUSTERED",
+      "is_unique": false
+    },
+    {
+      "table_name": "students",
+      "name": "PK_students",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "teachers",
+      "name": "PK_teachers",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "teaching_classes",
+      "name": "PK_teaching_classes",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    },
+    {
+      "table_name": "teaching_classes",
+      "name": "IX_teaching_classes_teacher",
+      "type_desc": "NONCLUSTERED",
+      "is_unique": false
+    },
+    {
+      "table_name": "terms",
+      "name": "PK_terms",
+      "type_desc": "CLUSTERED",
+      "is_unique": true
+    }
+  ]
+}

@@ -8,6 +8,8 @@
 
 前提：Windows x64、JDK 21（`java` 在 PATH 中，`JAVA_HOME` 指向 JDK）、SQL Server 正在本机运行。当前电脑已用 Windows 身份验证连接 `127.0.0.1:1433`。首次准备需要联网下载 Maven、依赖和微软认证 DLL，之后启动已打包应用无需下载依赖。
 
+**日常启动：双击项目根目录的 `启动网站.cmd`。** 它会调用现有启动脚本，等待网站与课程目录就绪后，用默认浏览器打开 `http://127.0.0.1:8080/courses`。如果网站已经运行，直接打开页面；启动过程中再次双击不会重复启动。请保留新打开的网站运行窗口，停止时在该窗口按 Ctrl+C。启动失败会显示提示并保留窗口，便于查看报错。此入口使用已有演示库；数据库首次初始化仍按下方步骤执行。代码修改后仍应使用 `Start-Local.ps1 -Build` 重新构建。
+
 在项目根目录打开 PowerShell：
 
 ```powershell
@@ -146,3 +148,9 @@ Java 采用 Controller → Service → Mapper；公开目录 SQL 只返回列表
 Maven Wrapper 3.3.4（only-script）来自 Maven Central，固定下载 Maven 3.9.11。Bootstrap CSS 与 MIT 许可证随应用打包，来源为 jsDelivr 的 `bootstrap@5.3.8` 官方 npm 包；没有 CDN 运行时依赖。依赖由 Maven 下载到用户缓存，构建产物、原生 DLL、日志和 Word 锁文件均不入 Git。
 
 开发与存档遵循 [AGENTS.md](AGENTS.md) 和[决策记录](docs/decisions-course-website.md)。初始基线为 `b6ca456`，每个模块均在测试并获得用户验收后单独提交。
+
+## 报告与素材归档
+
+已核对并存档[启动入口、报告与素材](docs/remaining-materials-review.md)。根目录[需求分析](需求分析.docx)为编辑版；[工程留档版](docs/requirements-analysis.docx)与[Markdown](docs/requirements-analysis.md)保留编写依据，两版分别保存。[数据库设计](数据库设计.docx)覆盖概念、逻辑和物理设计，原始E-R图及数据流图保存在各自素材目录。
+
+[课程设计任务书](数据库课程设计任务书-2026.doc)按原模板归档，题目、题目序号及班级仍待填写；现有章节材料不等于完整最终个人报告。启动8项检查、Word渲染与字段核对结果见上述归档记录。
