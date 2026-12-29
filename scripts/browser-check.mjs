@@ -41,7 +41,7 @@ try {
   await page.screenshot({ path: path.join(output, 'catalog-desktop.png'), fullPage: true });
   checks.push('desktop: redirect, Chinese catalog, 4 classes, counts, no private data, local CSS');
 
-  await page.getByRole('link', { name: '课程教学网站', exact: true }).click();
+  await page.getByRole('link', { name: '全部课程与教学班', exact: true }).click();
   await page.waitForLoadState('networkidle');
   assert.equal(new URL(page.url()).pathname, '/courses');
   checks.push('navigation link: reloads course catalog');

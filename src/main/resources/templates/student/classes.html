@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{student/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{student/shared :: navigation}"></nav><h1 class="h3 mb-3" th:text="${mine ? '我的课程' : '选课教学班'}">课程</h1>
+  <h1 class="h3 mb-3" th:text="${mine ? '我的课程' : '选课教学班'}">课程</h1>
   <p class="text-secondary mb-4">选退课从开始时刻开放，到截止时刻关闭。改选其他教学班需先退课。</p>
   <p th:if="${message != null}" class="text-success" role="status" th:text="${message}"></p>
   <p th:if="${#lists.isEmpty(rows)}" class="text-secondary" role="status" th:text="${mine ? '你还没有选课。' : '暂无教学班。'}"></p>
@@ -9,7 +9,7 @@
       <th scope="col">课程</th><th scope="col">学期与选退课时间</th><th scope="col">班号 / 教师</th><th scope="col">容量 / 已选 / 剩余</th><th scope="col">操作</th>
     </tr></thead><tbody><tr th:each="row : ${rows}">
       <td class="course-cell"><div class="fw-semibold" th:text="${row.courseName}"></div><p class="small text-secondary mt-2 mb-2" th:text="${row.introduction}"></p>
-        <a th:href="@{/student/courses/{course}/outline(course=${row.courseCode})}">查看大纲</a></td>
+        <a th:href="@{/student/courses/{course}/outline(course=${row.courseCode},from=${mine ? 'enrollments' : 'classes'})}">查看大纲</a></td>
       <td><div th:text="${row.termName}"></div><div class="small text-secondary mt-2 text-nowrap"><span th:text="${#temporals.format(row.startsAt,'yyyy-MM-dd HH:mm:ss')}"></span><br>至 <span th:text="${#temporals.format(row.endsAt,'yyyy-MM-dd HH:mm:ss')}"></span></div></td>
       <td><div th:text="${row.classNo}"></div><div class="mt-2" th:text="${row.teacherName}"></div></td>
       <td class="text-nowrap"><span th:text="${row.capacity}"></span> / <span th:text="${row.enrolledCount}"></span> / <span th:text="${row.remainingSeats()}"></span></td>

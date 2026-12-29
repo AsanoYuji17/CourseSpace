@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{admin/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{admin/shared :: navigation}"></nav><div class="maintenance-form">
+  <div class="maintenance-form">
   <div th:replace="~{admin/shared :: form-title}"></div>
-  <form method="post" th:action="${action}">
+  <form data-unsaved-guard th:attr="data-unsaved-error=${error != null}" method="post" th:action="${action}">
     <div class="mb-3"><label for="termCode" class="form-label">学期</label>
       <input th:if="${editing}" id="termCode" name="termCode" class="form-control" th:value="${form.termCode}" readonly>
       <select th:unless="${editing}" id="termCode" name="termCode" class="form-select" required><option value="">请选择学期</option><option th:each="term : ${terms}" th:value="${term.code}" th:text="${term.name + '（' + term.code + '）'}" th:selected="${term.code == form.termCode}"></option></select>

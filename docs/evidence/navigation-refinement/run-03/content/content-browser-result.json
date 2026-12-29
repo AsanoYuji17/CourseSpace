@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-29T08:04:51.001Z",
+  "browser": "151.0.7922.174",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    "a course owner without any teaching assignment can find and maintain the shared course",
+    "before enrollment only the outline titles are returned; direct chapter requests deny body and link access",
+    "students from two classes and an assigned instructor read the same body; teaching alone gives no edit access",
+    "publish and edit persist shared Chinese text; HTML stays escaped; desktop and mobile forms and reading pages fit",
+    "duplicate positions and unsafe external URL schemes are rejected without replacing existing chapters",
+    "administrator ownership transfer preserves chapters and live sessions; all three stale owner writes fail, and the new owner edits existing content without teaching",
+    "drop immediately revokes the same session direct chapter access and removes links; another enrolled student keeps access",
+    "confirmed chapter deletion removes it from every class and invalidates its direct detail URL"
+  ],
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 403,
+      "path": "/student/courses/BC_CONTENT/chapters/4"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/BC_CONTENT/chapters/4/edit"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/courses/BC_CONTENT/chapters"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/courses/BC_CONTENT/chapters"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/BC_CONTENT/chapters/4"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/BC_CONTENT/chapters/4/delete"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/BC_CONTENT/chapters"
+    },
+    {
+      "status": 403,
+      "path": "/student/courses/BC_CONTENT/chapters/4"
+    },
+    {
+      "status": 403,
+      "path": "/student/courses/BC_CONTENT/chapters/5"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "exclusive temporary SQL Server database; no demo writes; all external requests blocked"
+}

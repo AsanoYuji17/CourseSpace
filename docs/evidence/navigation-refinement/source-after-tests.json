@@ -1,0 +1,36 @@
+{
+  "accounts": {
+    "count": 69,
+    "sha256": "144c423c55b80da8cca37922d5440e79f7cb12c026d5f63127849889a845b8b5"
+  },
+  "teachers": {
+    "count": 8,
+    "sha256": "a1b16c836d71db3a9440c58195115a9a208574adbfc274990a039c134414677e"
+  },
+  "students": {
+    "count": 60,
+    "sha256": "7155a2fe3b319147298908ba8d42a059bc219666f6ba0625cf0336ccaec22ede"
+  },
+  "courses": {
+    "count": 6,
+    "sha256": "ee0c797dfef0565d979668e6d881a8890742cb90dac9f1602284de9188b07aae"
+  },
+  "terms": {
+    "count": 2,
+    "sha256": "394120fb7d2005d22317a9a71ce5722de6e770cfe300125becad6bbb959a4297"
+  },
+  "teaching_classes": {
+    "count": 12,
+    "sha256": "50ca64c101608d2fcba35398d7710d889f6bad38b03425727a1bfe85ea9e37de"
+  },
+  "chapters": {
+    "count": 30,
+    "sha256": "7ac292d346bbf039b33d46709ac37a669ebb058049402ae60952189c7b977abb"
+  },
+  "enrollments": {
+    "count": 235,
+    "sha256": "6c3ccceab87597cb55fa186c92e1b1bc29ae8fd5aa9acf483d20fa18437d2cb2"
+  },
+  "columnsSha256": "295a9484ac5e662a66e74168ab537a5aa24f23ae50d81f43a31f46de2879098c",
+  "constraintsSha256": "a7c7d6aae7ff725e8a48f558bd2d79802c7921da909d22a742b534c5758e6dce"
+}

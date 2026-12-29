@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-29T14:47:52.7892488+08:00",
+  "url": "http://127.0.0.1:8080",
+  "teacherAndStudentDesktopAndMobile": "passed",
+  "targetSha256": "825A2B60F5B06F7D287F47F93F6D1BD5CE65DD437023F2E0BFE5ED32EE4A65AE",
+  "runtimeSha256": "825A2B60F5B06F7D287F47F93F6D1BD5CE65DD437023F2E0BFE5ED32EE4A65AE",
+  "sourceEightTableSnapshotUnchanged": true
+}

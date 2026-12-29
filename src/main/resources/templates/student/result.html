@@ -1,4 +1,7 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{student/shared :: head}"></head>
-<body><main class="container py-5"><h1 class="h3 mb-3">无法完成选退课</h1><p th:text="${message}" role="alert"></p>
-  <a th:href="@{/student/classes}">返回选课教学班</a><a class="ms-3" th:href="@{/student/enrollments}">查看我的课程</a>
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5"><h1 class="h3 mb-3">无法完成选退课</h1>
+  <div class="page-back mb-4 d-flex flex-wrap gap-3 align-items-center">
+    <a class="btn btn-outline-secondary btn-sm" th:href="@{/student/classes}">返回选课教学班</a><a th:href="@{/student/enrollments}">查看我的课程</a>
+  </div>
+  <p th:text="${message}" role="alert"></p>
 </main></body></html>

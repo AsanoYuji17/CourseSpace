@@ -1,0 +1,160 @@
+{
+  "checkedAt": "2026-12-29T14:51:41.2309822+08:00",
+  "baseline": "a523ede742f1c9291788b809d9fa077c5fff83fb",
+  "status": "development verified; pending user acceptance; not committed",
+  "maven": {
+    "command": ".\\mvnw.cmd -o -B -ntp verify",
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      {
+        "name": "cn.edu.course.AdminMaintenanceIT",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.AuthenticationIT",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.CatalogDatabaseIT",
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.DatabaseRuntimeFailureIT",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.DatabaseUnavailableIT",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.SharedContentIT",
+        "tests": 11,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.StudentEnrollmentIT",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "cn.edu.course.TeacherGradesIT",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "runtimeFailureStrengthenedAssertionRerun": {
+      "tests": 1,
+      "failures": 0
+    },
+    "finalPackage": "passed after whitespace-only cleanup"
+  },
+  "browser": {
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Browser.ps1 -Navigation -Final -EvidenceDirectory docs/evidence/navigation-ui/run-02",
+    "passed": 90,
+    "failed": 0,
+    "originalGroups": 45,
+    "newNavigationGroups": 37,
+    "integratedJourneyGroups": 8,
+    "receipts": [
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/grades-browser-result.json",
+        "passed": 8,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/admin/admin-browser-result.json",
+        "passed": 9,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/catalog/browser-result.json",
+        "passed": 6,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/content/content-browser-result.json",
+        "passed": 8,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/enrollment/enrollment-browser-result.json",
+        "passed": 6,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/identity/auth-browser-result.json",
+        "passed": 8,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/journey/final-journey-result.json",
+        "passed": 8,
+        "failed": 0
+      },
+      {
+        "receipt": "docs/evidence/navigation-ui/run-02/navigation/result.json",
+        "passed": 37,
+        "failed": 0
+      }
+    ],
+    "isolatedJourneyOutputPathRecheck": {
+      "passed": 8,
+      "failed": 0,
+      "includedIn90": false
+    },
+    "initialRun": "run-01 retained; browser navigation timing failure corrected before full successful run-02"
+  },
+  "live": {
+    "checkedAt": "2026-12-29T14:47:52.7892488+08:00",
+    "url": "http://127.0.0.1:8080",
+    "teacherAndStudentDesktopAndMobile": "passed",
+    "targetSha256": "825A2B60F5B06F7D287F47F93F6D1BD5CE65DD437023F2E0BFE5ED32EE4A65AE",
+    "runtimeSha256": "825A2B60F5B06F7D287F47F93F6D1BD5CE65DD437023F2E0BFE5ED32EE4A65AE",
+    "sourceEightTableSnapshotUnchanged": true
+  },
+  "dataProtection": {
+    "sourceEightTableOrderedDigestsUnchanged": true,
+    "baselineReceipt": "docs/evidence/navigation-ui/source-before.json",
+    "finalReceipt": "docs/evidence/navigation-ui/source-after-tests.json",
+    "temporaryTestDatabasesRemaining": 0,
+    "historicalEvidenceDiff": "none; original hardcoded journey outputs restored from clean Git baseline and retested with separate output directory"
+  },
+  "checks": {
+    "javascriptSyntax": "passed",
+    "powershellParser": "passed",
+    "gitDiffCheck": "passed",
+    "desktopViewport": "1440x1000",
+    "mobileViewport": "390x844"
+  },
+  "notTested": [
+    "Other browsers",
+    "Physical mobile devices",
+    "Screen readers",
+    "Physical network disconnection",
+    "New backup/restore cycle for this presentation-only change"
+  ]
+}

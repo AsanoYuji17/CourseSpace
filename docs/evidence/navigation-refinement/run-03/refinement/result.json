@@ -1,0 +1,104 @@
+{
+  "checkedAt": "2026-12-29T08:03:02.121Z",
+  "passed": 33,
+  "failed": 0,
+  "checks": [
+    "guest: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "teacher: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "student: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "admin: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "Catalog is the sole current item on /courses and works through a real click",
+    "teacher-outline: one return below title, real click reaches its parent",
+    "teacher-chapter: one return below title, real click reaches its parent",
+    "teacher-edit: one return below title, real click reaches its parent",
+    "teacher-publish: one return below title, real click reaches its parent",
+    "teacher-delete: one return below title, real click reaches its parent",
+    "teacher-roster: one return below title, real click reaches its parent",
+    "teacher-grade: one return below title, real click reaches its parent",
+    "Grade confirmation returns to input; preview and return leave NULL grade unchanged",
+    "Student classes: list → outline → chapter → outline → originating list",
+    "Student enrollments: list → outline → chapter → outline → originating list",
+    "Direct outlines have safe defaults; invalid sources cannot redirect or grant chapter access",
+    "Drop confirmation returns to My Courses without dropping enrollment",
+    "Admin teachers: new, edit and delete return to their list without writes",
+    "Admin students: new, edit and delete return to their list without writes",
+    "Admin courses: new, edit and delete return to their list without writes",
+    "Admin terms: new, edit and delete return to their list without writes",
+    "Admin classes: new, edit and delete return to their list without writes",
+    "Chapter return: cancel keeps input; accept abandons it without changing stored body",
+    "Unsaved input protects catalog, role navigation and POST logout; cancel leaves session intact",
+    "Native refresh warning can cancel leaving and preserve the current edited body",
+    "Normal save does not prompt and persisted chapter content is readable",
+    "Admin edits warn; reverting to the original value removes the warning",
+    "Unsaved grade return warns and leaves the stored grade unrecorded",
+    "Rejected submissions preserve unsaved state and still prompt before abandoning input",
+    "teacher-chapter-mobile: wrapped catalog, no overflow and visible return-button keyboard focus",
+    "student-chapter-mobile: wrapped catalog, no overflow and visible return-button keyboard focus",
+    "admin-edit-mobile: wrapped catalog, no overflow and visible return-button keyboard focus",
+    "Accepting dirty-form logout performs the existing protected logout normally"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "dialogs": [
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "beforeunload",
+      "message": "",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    },
+    {
+      "type": "confirm",
+      "message": "内容尚未保存，是否放弃修改并离开？",
+      "expected": true
+    }
+  ]
+}

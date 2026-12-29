@@ -1,6 +1,7 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{content/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5 content-page">
-  <div th:replace="~{content/shared :: navigation}"></div><h1 class="h3 mb-3" th:text="${course.title}"></h1>
+  <h1 class="h3 mb-3" th:text="${course.title}"></h1>
+  <div th:replace="~{fragments/navigation :: back(${teacher} ? @{/teacher/courses} : ${courseListPath}, ${teacher ? '返回教学内容' : courseListLabel})}"></div>
   <p class="text-secondary content-text" th:text="${course.introduction}"></p><h2 class="h6 fw-semibold mt-4 mb-3">课程大纲</h2>
   <p th:if="${message != null}" class="text-success" role="status" th:text="${message}"></p>
   <p th:unless="${course.canRead}" class="text-secondary">选课成功后可阅读章节正文与资料链接。</p>
@@ -9,7 +10,7 @@
   <p th:if="${#lists.isEmpty(chapters)}" class="text-secondary">暂未发布章节。</p>
   <ol class="ps-4"><li th:each="chapter : ${chapters}" class="mb-3" th:value="${chapter.position}">
     <span th:unless="${course.canRead}" th:text="${chapter.title}"></span>
-    <a th:if="${course.canRead}" th:href="@{/{role}/courses/{code}/chapters/{id}(role=${teacher ? 'teacher' : 'student'},code=${course.courseCode},id=${chapter.chapterId})}" th:text="${chapter.title}"></a>
+    <a th:if="${course.canRead}" th:href="${teacher} ? @{/teacher/courses/{code}/chapters/{id}(code=${course.courseCode},id=${chapter.chapterId})} : @{/student/courses/{code}/chapters/{id}(code=${course.courseCode},id=${chapter.chapterId},from=${courseSource})}" th:text="${chapter.title}"></a>
     <span th:if="${course.canEdit}" class="d-inline-flex gap-3 ms-3">
       <a th:href="@{/teacher/courses/{code}/chapters/{id}/edit(code=${course.courseCode},id=${chapter.chapterId})}">修改</a>
       <a th:href="@{/teacher/courses/{code}/chapters/{id}/delete(code=${course.courseCode},id=${chapter.chapterId})}">删除</a>

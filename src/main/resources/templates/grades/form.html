@@ -1,9 +1,11 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-4">录入最终成绩</h1><div th:replace="~{grades/shared :: entryDetails}"></div>
+  <h1 class="h3 mb-3">录入最终成绩</h1>
+  <div th:replace="~{fragments/navigation :: back(@{/teacher/classes/{term}/{course}/{number}(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo})}, '返回名单')}"></div>
+  <div th:replace="~{grades/shared :: entryDetails}"></div>
   <p th:if="${error != null}" class="text-danger" role="alert" th:text="${error}"></p>
-  <form class="maintenance-form" method="post" th:action="@{/teacher/classes/{term}/{course}/{number}/students/{student}/grade/confirm(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo},student=${entry.member.studentNo})}">
+  <form data-unsaved-guard th:attr="data-unsaved-error=${error != null}" class="maintenance-form" method="post" th:action="@{/teacher/classes/{term}/{course}/{number}/students/{student}/grade/confirm(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo},student=${entry.member.studentNo})}">
     <div class="mb-4"><label class="form-label" for="grade">最终成绩</label><input class="form-control" type="number" id="grade" name="grade" min="0" max="100" step="1" required th:value="${grade}"><div class="form-text">0 至 100 的整数，核对确认后一次性写入，不可修改。</div></div>
-    <button class="btn btn-primary" type="submit">核对成绩</button><a class="ms-3" th:href="@{/teacher/classes/{term}/{course}/{number}(term=${entry.teachingClass.termCode},course=${entry.teachingClass.courseCode},number=${entry.teachingClass.classNo})}">返回名单</a>
+    <button class="btn btn-primary" type="submit">核对成绩</button>
   </form>
 </main></body></html>

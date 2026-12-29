@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title th:text="${currentUser.role.label + '主页 · 课程教学网站'}">个人主页</title>
+  <title th:text="${currentUser.role.label + (currentUser.role.name() == 'ADMIN' ? '主页' : '个人主页') + ' · 课程教学网站'}">个人主页</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}">
   <link rel="stylesheet" th:href="@{/css/site.css}">
@@ -11,17 +11,16 @@
 <body>
 <header th:replace="~{fragments/navigation :: header}"></header>
 <main class="container py-5">
-  <h1 class="h3 mb-4" th:text="${currentUser.role.label + '主页'}">个人主页</h1>
-  <div th:if="${currentUser.role.name() == 'ADMIN'}"><nav th:replace="~{admin/shared :: navigation}"></nav></div>
-  <div th:if="${currentUser.role.name() == 'STUDENT'}"><nav th:replace="~{student/shared :: navigation}"></nav></div>
-  <div th:if="${currentUser.role.name() == 'TEACHER'}"><nav th:replace="~{content/shared :: teacherNavigation}"></nav></div>
-  <dl class="row identity-details mb-4">
-    <dt class="col-4 col-sm-2">姓名</dt><dd class="col-8 col-sm-10" th:text="${currentUser.displayName}">姓名</dd>
-    <dt class="col-4 col-sm-2" th:text="${currentUser.role.identifierLabel}">账号</dt>
-    <dd class="col-8 col-sm-10" th:text="${currentUser.username}">账号</dd>
-    <dt class="col-4 col-sm-2">身份</dt><dd class="col-8 col-sm-10" th:text="${currentUser.role.label}">身份</dd>
-  </dl>
-  <a th:href="@{/courses}">查看课程与教学班</a>
+  <h1 class="h3 mb-4" th:text="${currentUser.role.label + (currentUser.role.name() == 'ADMIN' ? '主页' : '个人主页')}">个人主页</h1>
+  <section th:class="${currentUser.role.name() == 'ADMIN' ? 'identity-section' : 'profile-panel'}" aria-label="个人信息">
+    <h2 th:if="${currentUser.role.name() != 'ADMIN'}" class="profile-panel-heading mb-4">个人信息</h2>
+    <dl class="row identity-details mb-0">
+      <dt class="col-12 col-sm-2">姓名</dt><dd class="col-12 col-sm-10" th:classappend="${currentUser.role.name() != 'ADMIN' ? 'profile-name' : ''}" th:text="${currentUser.displayName}">姓名</dd>
+      <dt class="col-12 col-sm-2" th:text="${currentUser.role.identifierLabel}">账号</dt>
+      <dd class="col-12 col-sm-10" th:text="${currentUser.username}">账号</dd>
+      <dt class="col-12 col-sm-2">身份</dt><dd class="col-12 col-sm-10" th:text="${currentUser.role.label}">身份</dd>
+    </dl>
+  </section>
 </main>
 </body>
 </html>

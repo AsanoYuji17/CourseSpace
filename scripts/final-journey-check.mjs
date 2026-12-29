@@ -7,7 +7,9 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('../.tools/browser/node_modules/playwright');
 const base = process.env.COURSE_AUTH_BASE_URL;
 assert.ok(base, 'Run Test-Browser.ps1 -Final against its exclusive temporary database.');
-const output = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../docs/evidence/final/journey');
+const output = process.env.COURSE_JOURNEY_EVIDENCE_ROOT
+  ? path.resolve(process.env.COURSE_JOURNEY_EVIDENCE_ROOT)
+  : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../docs/evidence/final/journey');
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 const errors = [], expectedHttpErrors = [], externalRequests = [], checks = [], allowed = new Set();
@@ -30,6 +32,10 @@ async function actor(username) {
   return { context, page };
 }
 function watch(page) {
+  page.on('dialog', async dialog => {
+    if (dialog.type() === 'beforeunload') return dialog.accept();
+    errors.push(`Unexpected dialog: ${dialog.message()}`); await dialog.dismiss();
+  });
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && ![...allowed].some(code => m.text().includes(String(code)))) errors.push(m.text()); });
   page.on('response', r => { if (r.status() >= 400) { if (allowed.has(r.status())) expectedHttpErrors.push({ status: r.status(), path: new URL(r.url()).pathname }); else errors.push(`${r.status()} ${r.url()}`); } });

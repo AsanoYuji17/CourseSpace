@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-29T16:07:22.7962155+08:00",
+  "databaseHttpTests": 65,
+  "browserGroups": 123,
+  "failed": 0,
+  "browserReceipts": [
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/grades-browser-result.json",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/admin/admin-browser-result.json",
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/catalog/browser-result.json",
+      "passed": 6,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/content/content-browser-result.json",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/enrollment/enrollment-browser-result.json",
+      "passed": 6,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/identity/auth-browser-result.json",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/journey/final-journey-result.json",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/navigation/result.json",
+      "passed": 37,
+      "failed": 0
+    },
+    {
+      "path": "docs/evidence/navigation-refinement/run-03/refinement/result.json",
+      "passed": 33,
+      "failed": 0
+    }
+  ],
+  "sourceEightTableSnapshotUnchanged": true,
+  "testDatabasesRemaining": 0,
+  "baseline": "a523ede742f1c9291788b809d9fa077c5fff83fb",
+  "status": "implementation and tests complete; pending user acceptance; no Git archive",
+  "live": {
+    "checkedAt": "2026-12-29T16:08:46.1506646+08:00",
+    "url": "http://127.0.0.1:8080",
+    "teacherStudentAdministratorDesktopAndMobile": "passed",
+    "detailReturnControls": "passed",
+    "onlyLoginReadAndLogoutPerformed": true,
+    "targetSha256": "FAFDF425DF79CEB5D5FBA87DF5CB41ACEDEDEFBAC916166A07765D8CC4846DE9",
+    "runtimeSha256": "FAFDF425DF79CEB5D5FBA87DF5CB41ACEDEDEFBAC916166A07765D8CC4846DE9",
+    "sourceEightTableSnapshotUnchanged": true
+  },
+  "navigationDialogChecks": {
+    "expected": 12,
+    "unexpected": 0
+  },
+  "finalAudit": {
+    "gitDiffCheck": "passed",
+    "javascriptSyntax": "passed",
+    "powershellParser": "passed",
+    "oldNavigationEvidenceManifest": "all entries unchanged",
+    "sourceServicesMappersAndSql": "unchanged",
+    "reportDocumentsAndHistoricalEvidence": "unchanged",
+    "onlyDailyJavaProcessRemains": true,
+    "stagedFiles": 0
+  },
+  "notTested": [
+    "Other browsers",
+    "Physical phones",
+    "Screen readers",
+    "Physical network disconnection",
+    "Actual browser process shutdown",
+    "New backup/restore cycle"
+  ]
+}

@@ -1,8 +1,8 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{content/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5 content-page">
-  <div th:replace="~{content/shared :: navigation}"></div>
-  <a th:href="@{/{role}/courses/{code}/outline(role=${teacher ? 'teacher' : 'student'},code=${course.courseCode})}" th:text="${course.title + ' · 课程大纲'}"></a>
-  <article class="reading-content mt-4"><h1 class="h3 mb-4" th:text="${chapter.position + '. ' + chapter.title}"></h1>
+
+  <article class="reading-content"><h1 class="h3 mb-3" th:text="${chapter.position + '. ' + chapter.title}"></h1>
+    <div th:replace="~{fragments/navigation :: back(${teacher} ? @{/teacher/courses/{code}/outline(code=${course.courseCode})} : @{/student/courses/{code}/outline(code=${course.courseCode},from=${courseSource})}, '返回课程大纲')}"></div>
     <div class="chapter-body content-text" th:text="${chapter.body}"></div>
     <p th:if="${chapter.safeExternalUrl() != null}" class="mt-4">外部资料：<a th:href="${chapter.safeExternalUrl()}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" th:text="${chapter.safeExternalUrl()}" class="content-text"></a></p>
   </article>

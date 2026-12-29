@@ -9,9 +9,7 @@
   <link rel="stylesheet" th:href="@{/css/site.css}">
 </head>
 <body>
-<header class="border-bottom"><nav class="container py-3" aria-label="主导航">
-  <a class="site-title text-decoration-none text-dark" th:href="@{/courses}">课程教学网站</a>
-</nav></header>
+<header th:replace="~{fragments/navigation :: header}"></header>
 <main class="container py-5">
   <div class="login-form mx-auto">
     <h1 class="h3 mb-3">登录</h1>
@@ -32,7 +30,6 @@
       </div>
       <button type="submit" class="btn btn-primary w-100">登录</button>
     </form>
-    <a class="d-inline-block mt-4" th:href="@{/courses}">查看课程与教学班</a>
   </div>
 </main>
 </body>

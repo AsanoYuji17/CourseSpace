@@ -77,7 +77,7 @@ try {
     const oldSession = (await roleContext.cookies()).find(cookie => cookie.name === 'JSESSIONID').value;
     await submit(rolePage, username);
     assert.equal(new URL(rolePage.url()).pathname, home);
-    assert.equal(await rolePage.getByRole('heading', { level: 1 }).innerText(), `${label}主页`);
+    assert.equal(await rolePage.getByRole('heading', { level: 1 }).innerText(), `${label}${username === 'admin' ? '' : '个人'}主页`);
     assert.ok((await rolePage.locator('dl').innerText()).includes(name));
     assert.ok((await rolePage.locator('dl').innerText()).includes(username));
     const session = (await roleContext.cookies()).find(cookie => cookie.name === 'JSESSIONID');
@@ -86,11 +86,11 @@ try {
     assert.equal(session.sameSite, 'Lax');
     assert.ok(!(await rolePage.content()).includes('Demo@2026'));
     await rolePage.screenshot({ path: path.join(output, `${label}-home.png`), fullPage: true });
-    await rolePage.getByRole('link', { name: '查看课程与教学班', exact: true }).click();
+    await rolePage.getByRole('link', { name: '全部课程与教学班', exact: true }).click();
     await rolePage.waitForLoadState('networkidle');
     assert.equal(await rolePage.locator('tbody tr').count(), 4);
-    assert.ok(await rolePage.getByRole('link', { name: `${label}主页`, exact: true }).isVisible());
-    await rolePage.getByRole('link', { name: `${label}主页`, exact: true }).click();
+    assert.ok(await rolePage.getByRole('link', { name: username === 'admin' ? '管理员主页' : '个人主页', exact: true }).isVisible());
+    await rolePage.getByRole('link', { name: username === 'admin' ? '管理员主页' : '个人主页', exact: true }).click();
     await rolePage.waitForLoadState('networkidle');
     if (username === 'S001') {
       await rolePage.goto(`${base}/admin`, { waitUntil: 'networkidle' });

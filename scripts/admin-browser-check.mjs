@@ -22,6 +22,10 @@ async function newContext() {
   });
   const page = await context.newPage();
   page.on('pageerror', error => errors.push(error.message));
+  page.on('dialog', async dialog => {
+    if (dialog.type() === 'beforeunload') return dialog.accept();
+    errors.push(`Unexpected dialog: ${dialog.message()}`); await dialog.dismiss();
+  });
   page.on('response', response => {
     if (response.status() >= 400) {
       if (allowedErrors.has(response.status())) expectedHttpErrors.push({ status: response.status(), path: new URL(response.url()).pathname });

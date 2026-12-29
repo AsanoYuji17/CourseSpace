@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-29T16:08:46.1506646+08:00",
+  "url": "http://127.0.0.1:8080",
+  "teacherStudentAdministratorDesktopAndMobile": "passed",
+  "detailReturnControls": "passed",
+  "onlyLoginReadAndLogoutPerformed": true,
+  "targetSha256": "FAFDF425DF79CEB5D5FBA87DF5CB41ACEDEDEFBAC916166A07765D8CC4846DE9",
+  "runtimeSha256": "FAFDF425DF79CEB5D5FBA87DF5CB41ACEDEDEFBAC916166A07765D8CC4846DE9",
+  "sourceEightTableSnapshotUnchanged": true
+}

@@ -1,17 +1,41 @@
 <!doctype html>
 <html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
 <body>
-<header class="border-bottom" th:fragment="header">
-  <nav class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3" aria-label="主导航">
-    <a class="site-title text-decoration-none text-dark" th:href="@{/courses}">课程教学网站</a>
-    <a th:if="${currentUser == null}" th:href="@{/login}">登录</a>
-    <div th:if="${currentUser != null}" class="d-flex align-items-center gap-3">
-      <a th:href="@{/home}" th:text="${currentUser.role.label + '主页'}">个人主页</a>
+<header class="site-header border-bottom" th:fragment="header"
+        th:with="navUser=${@identityViewAdvice.signedInUser}, selected=${activeNav != null ? activeNav : @identityViewAdvice.navigationKey}">
+  <nav class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3 site-topbar" aria-label="主导航">
+    <span class="site-title">课程教学网站</span>
+    <a th:if="${navUser == null and selected != 'login'}" th:href="@{/login}">登录</a>
+    <div th:if="${navUser != null}" class="site-account d-flex flex-wrap align-items-center gap-3">
+      <span class="account-name" th:text="${navUser.displayName + '（' + navUser.role.label + '）'}"></span>
       <form th:action="@{/logout}" method="post" class="m-0">
         <button class="btn btn-outline-secondary btn-sm" type="submit">退出登录</button>
       </form>
     </div>
   </nav>
+  <div class="container secondary-navigation pb-3">
+  <nav th:if="${navUser != null and navUser.role.name() == 'TEACHER'}" class="role-navigation" aria-label="教师功能导航">
+    <a class="role-nav-link" th:href="@{/teacher}" th:classappend="${selected == 'profile' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'profile' ? 'page' : null}">个人主页</a>
+    <a class="role-nav-link" th:href="@{/teacher/courses}" th:classappend="${selected == 'content' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'content' ? 'page' : null}">教学内容</a>
+    <a class="role-nav-link" th:href="@{/teacher/classes}" th:classappend="${selected == 'classes' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'classes' ? 'page' : null}">我的教学班</a>
+  </nav>
+  <nav th:if="${navUser != null and navUser.role.name() == 'STUDENT'}" class="role-navigation" aria-label="学生功能导航">
+    <a class="role-nav-link" th:href="@{/student}" th:classappend="${selected == 'profile' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'profile' ? 'page' : null}">个人主页</a>
+    <a class="role-nav-link" th:href="@{/student/classes}" th:classappend="${selected == 'classes' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'classes' ? 'page' : null}">选课教学班</a>
+    <a class="role-nav-link" th:href="@{/student/enrollments}" th:classappend="${selected == 'enrollments' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'enrollments' ? 'page' : null}">我的课程</a>
+    <a class="role-nav-link" th:href="@{/student/grades}" th:classappend="${selected == 'grades' ? 'is-current' : ''}" th:attr="aria-current=${selected == 'grades' ? 'page' : null}">我的成绩</a>
+  </nav>
+  <th:block th:if="${navUser != null and navUser.role.name() == 'ADMIN'}">
+    <nav th:replace="~{admin/shared :: navigation}"></nav>
+  </th:block>
+  <a class="role-nav-link catalog-link" th:href="@{/courses}"
+     th:classappend="${selected == 'catalog' ? 'is-current' : ''}"
+     th:attr="aria-current=${selected == 'catalog' ? 'page' : null}">全部课程与教学班</a>
+  </div>
+  <script th:src="@{/js/navigation.js}" defer></script>
 </header>
+<div th:fragment="back(url, label)" class="page-back mb-4">
+  <a class="btn btn-outline-secondary btn-sm" th:href="${url}" th:text="${label}">返回</a>
+</div>
 </body>
 </html>

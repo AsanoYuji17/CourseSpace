@@ -28,6 +28,10 @@ async function signIn(username) {
   });
   const page = await context.newPage();
   page.on('pageerror', error => errors.push(error.message));
+  page.on('dialog', async dialog => {
+    if (dialog.type() === 'beforeunload') return dialog.accept();
+    errors.push(`Unexpected dialog: ${dialog.message()}`); await dialog.dismiss();
+  });
   page.on('console', message => { if (message.type() === 'error' && ![...allowed].some(code => message.text().includes(String(code)))) errors.push(message.text()); });
   page.on('response', response => {
     if (response.status() >= 400) {

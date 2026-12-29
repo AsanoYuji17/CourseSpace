@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-29T07:54:38.435Z",
+  "passed": 12,
+  "failed": 1,
+  "checks": [
+    "guest: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "teacher: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "student: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "admin: static project name, shared second-row catalog, desktop and mobile right alignment",
+    "Catalog is the sole current item on /courses and works through a real click",
+    "teacher-outline: one return below title, real click reaches its parent",
+    "teacher-chapter: one return below title, real click reaches its parent",
+    "teacher-edit: one return below title, real click reaches its parent",
+    "teacher-publish: one return below title, real click reaches its parent",
+    "teacher-delete: one return below title, real click reaches its parent",
+    "teacher-roster: one return below title, real click reaches its parent",
+    "teacher-grade: one return below title, real click reaches its parent"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "dialogs": [],
+  "error": "locator.innerText: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: '已结束' })\u001b[22m\n"
+}

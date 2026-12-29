@@ -27,16 +27,30 @@ public class ContentController {
         model.addAttribute("course", service.teacherCourse(course)); return outline(course, true, model);
     }
     @GetMapping("/student/courses/{course}/outline")
-    public String studentOutline(@PathVariable String course, Model model) {
-        model.addAttribute("course", service.studentCourse(course)); return outline(course, false, model);
+    public String studentOutline(@PathVariable String course, @RequestParam(required = false) String from, Model model) {
+        var row = service.studentCourse(course);
+        model.addAttribute("course", row);
+        studentNavigation(from, row.canRead(), model);
+        return outline(course, false, model);
+    }
+    private void studentNavigation(String from, boolean canRead, Model model) {
+        String source = "classes".equals(from) || "enrollments".equals(from)
+                ? from : canRead ? "enrollments" : "classes";
+        model.addAttribute("courseSource", source);
+        model.addAttribute("courseListPath", "/student/" + source);
+        model.addAttribute("courseListLabel", "classes".equals(source) ? "返回选课教学班" : "返回我的课程");
+        model.addAttribute("activeNav", source);
     }
     private String outline(String course, boolean teacher, Model model) {
         model.addAttribute("teacher", teacher); model.addAttribute("chapters", service.outline(course)); return "content/outline";
     }
     @GetMapping("/student/courses/{course}/chapters/{id}")
-    public String studentChapter(@PathVariable String course, @PathVariable long id, Model model) {
+    public String studentChapter(@PathVariable String course, @PathVariable long id, @RequestParam(required = false) String from, Model model) {
         model.addAttribute("chapter", service.studentChapter(course, id));
-        model.addAttribute("course", service.studentCourse(course)); model.addAttribute("teacher", false); return "content/chapter";
+        var row = service.studentCourse(course);
+        model.addAttribute("course", row);
+        studentNavigation(from, row.canRead(), model);
+        model.addAttribute("teacher", false); return "content/chapter";
     }
     @GetMapping("/teacher/courses/{course}/chapters/{id}")
     public String teacherChapter(@PathVariable String course, @PathVariable long id, Model model) {

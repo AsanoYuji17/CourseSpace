@@ -1,0 +1,992 @@
+[
+  {
+    "path": "before/student-desktop.png",
+    "bytes": 22009,
+    "sha256": "3d82143b1bc02c68a10118252d941e14247133bbc504c50d36d332e314249623"
+  },
+  {
+    "path": "before/student-mobile.png",
+    "bytes": 17051,
+    "sha256": "ff824d757d962115b496dcfac66e7aacd54296fbe8956ba6bbaf1807cbd9e164"
+  },
+  {
+    "path": "before/teacher-desktop.png",
+    "bytes": 21983,
+    "sha256": "2784797036fd7e3852805e058bf66a196ac43562a1e6f7462cf0fca0b0ec6e1f"
+  },
+  {
+    "path": "before/teacher-mobile.png",
+    "bytes": 16840,
+    "sha256": "6dacba232092eac2ce58d98fe9fcccbfa9ddb3586d8dd5d954de764bc2a57848"
+  },
+  {
+    "path": "journey-recheck/01-admin-created-two-classes.png",
+    "bytes": 60964,
+    "sha256": "1ca6959250ee0f9a5cd170c3f041b071d5aec4563c6ab1162c59c251ff4a1777"
+  },
+  {
+    "path": "journey-recheck/02-outline-before-enrollment.png",
+    "bytes": 31763,
+    "sha256": "657ddfaf71f939d44d980dc86c5bf3be3f0cc72f999d0901ec6cbdf0025d5dfb"
+  },
+  {
+    "path": "journey-recheck/03-cross-class-duplicate-denied.png",
+    "bytes": 29639,
+    "sha256": "113a6697d7755862e0d3015c68300d2da2dfa8d2c0517cebcabbb42054519bb6"
+  },
+  {
+    "path": "journey-recheck/04-shared-material-two-classes.png",
+    "bytes": 31110,
+    "sha256": "2153e8f434105acb84ec97a5a8090a3897ec36b0849bf8e4af40281c885b3321"
+  },
+  {
+    "path": "journey-recheck/05-old-owner-denied.png",
+    "bytes": 32498,
+    "sha256": "d6acba61e6179e9931176e92c629e0591237ca9ad039ad805ccafd0b0f35172e"
+  },
+  {
+    "path": "journey-recheck/06-new-owner-existing-content.png",
+    "bytes": 30600,
+    "sha256": "98c4b61fd709283535ac56766beb35c75dfdbceb1f0e3dc4fab08e1c13430901"
+  },
+  {
+    "path": "journey-recheck/07-drop-revokes-direct-body.png",
+    "bytes": 32861,
+    "sha256": "6af5d58c4c4d414d1ac9cefc19d3238caa5a58cfe11ae90ef3d43507281bed72"
+  },
+  {
+    "path": "journey-recheck/08-drop-reselection-live-counts.png",
+    "bytes": 60115,
+    "sha256": "845852a44574e57e95b8f21d58ba900014243241341b8f5d794e6d98e97f6abb"
+  },
+  {
+    "path": "journey-recheck/09-last-seat-loser.png",
+    "bytes": 29071,
+    "sha256": "3856e4f8397e8d6f34d7612dc6b257d40e088e6eb52490fefa42dd1626fb9fdf"
+  },
+  {
+    "path": "journey-recheck/10-final-roster-zero-full.png",
+    "bytes": 42684,
+    "sha256": "9dd566047adad94ed6f417fca8de58b0f298fc021184368c772b7ecd4b7755f0"
+  },
+  {
+    "path": "journey-recheck/11-student-grade-0.png",
+    "bytes": 30494,
+    "sha256": "dd572876d25de704f342abd0b71b387836f0205e283ab92d8b5f9fe11f0887c8"
+  },
+  {
+    "path": "journey-recheck/11-student-grade-100.png",
+    "bytes": 30917,
+    "sha256": "044aa1872da92bcc4df4a5a50cef9d154902fc46a29d9e24711f28d65f8778b6"
+  },
+  {
+    "path": "journey-recheck/confirm-0.png",
+    "bytes": 37768,
+    "sha256": "f5e84cdd5dc636d81f9457b53ccce61a6c6ada0359619ae732ec099139ae9a3b"
+  },
+  {
+    "path": "journey-recheck/confirm-100.png",
+    "bytes": 37876,
+    "sha256": "b896f7d6ede848f02356359fe51efb28df4244aeed9acc8dad44e825d259fe9a"
+  },
+  {
+    "path": "journey-recheck/final-journey-result.json",
+    "bytes": 2714,
+    "sha256": "4fd6b51a36abccc18d8a6d10f4c7ece819cfb115c05ee62be5e1c367cf5f6849"
+  },
+  {
+    "path": "live-smoke.json",
+    "bytes": 364,
+    "sha256": "64bb9684e13f9ae6378ceb0f95b481d061683086998e31d097a364d248644313"
+  },
+  {
+    "path": "live/student-desktop.png",
+    "bytes": 28283,
+    "sha256": "3a4c8452890c6ffc3776a43811e9dc59ca2fef2f5bdb4b3f63e3fb402a9a282f"
+  },
+  {
+    "path": "live/student-mobile.png",
+    "bytes": 23174,
+    "sha256": "77504d9bd8f03c5a12f27def223b711c66ac21467da884af1213870cc4e5114e"
+  },
+  {
+    "path": "live/teacher-desktop.png",
+    "bytes": 27610,
+    "sha256": "71c6afa8559ea61645c265551a942a90ca1f579a9e40ba5c92edc01eb526d816"
+  },
+  {
+    "path": "live/teacher-mobile.png",
+    "bytes": 21979,
+    "sha256": "0d233e34a37726f5e1efd80dd11d2938b9a67f475962818ad9aa18988980ef58"
+  },
+  {
+    "path": "run-01/catalog/browser-result.json",
+    "bytes": 776,
+    "sha256": "4eb5b1d58f29ba62979aa4c362b1bae6720e1df13926a643023486700484602a"
+  },
+  {
+    "path": "run-01/catalog/catalog-desktop.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-01/catalog/catalog-local-assets.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-01/catalog/catalog-mobile-scrolled.png",
+    "bytes": 23179,
+    "sha256": "ad4b67e2a1fc812cd79239995a480b475ab47dd02dca96b294643db382d75e32"
+  },
+  {
+    "path": "run-01/catalog/catalog-mobile.png",
+    "bytes": 38836,
+    "sha256": "fec934c569260890717b346fa273f1d06d03c39b2e4ddf01be7a23873d3717ee"
+  },
+  {
+    "path": "run-01/catalog/empty-state.png",
+    "bytes": 19274,
+    "sha256": "8e5a221b5617a8e296860e45a05a686f6e2c38f260b2b7846d152451355f7624"
+  },
+  {
+    "path": "run-01/catalog/error-state.png",
+    "bytes": 21814,
+    "sha256": "b1592c149dbdd0704e0873545d95ebb2db00be7d42b450d3965981b09b50a22b"
+  },
+  {
+    "path": "run-01/navigation/教师-home-desktop.png",
+    "bytes": 27610,
+    "sha256": "71c6afa8559ea61645c265551a942a90ca1f579a9e40ba5c92edc01eb526d816"
+  },
+  {
+    "path": "run-01/navigation/教师-home-mobile.png",
+    "bytes": 21979,
+    "sha256": "0d233e34a37726f5e1efd80dd11d2938b9a67f475962818ad9aa18988980ef58"
+  },
+  {
+    "path": "run-01/navigation/学生-home-desktop.png",
+    "bytes": 28283,
+    "sha256": "3a4c8452890c6ffc3776a43811e9dc59ca2fef2f5bdb4b3f63e3fb402a9a282f"
+  },
+  {
+    "path": "run-01/navigation/学生-home-mobile.png",
+    "bytes": 23174,
+    "sha256": "77504d9bd8f03c5a12f27def223b711c66ac21467da884af1213870cc4e5114e"
+  },
+  {
+    "path": "run-01/navigation/guest-catalog.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-01/navigation/guest-login.png",
+    "bytes": 18907,
+    "sha256": "521c3c9e419cbc8a4b106e7ab447751da11d4a0b3a67e985f552a739ddc144a0"
+  },
+  {
+    "path": "run-01/navigation/result.json",
+    "bytes": 2684,
+    "sha256": "032d4379d093354b04ea9562eda3a2b589f60782a5de49c36fca7b7cd472e7d6"
+  },
+  {
+    "path": "run-01/navigation/student-before-rejection.png",
+    "bytes": 77764,
+    "sha256": "53a49c1641ee7616a9001daf053581f8889eebdfef69bd3dd411c64a0d7215a1"
+  },
+  {
+    "path": "run-01/navigation/student-chapter.png",
+    "bytes": 34224,
+    "sha256": "b578d8e79294f9e8c5e252f9dc60bf5bfc02951753c45c5c593ee66451bdb6ec"
+  },
+  {
+    "path": "run-01/navigation/student-classes.png",
+    "bytes": 77764,
+    "sha256": "53a49c1641ee7616a9001daf053581f8889eebdfef69bd3dd411c64a0d7215a1"
+  },
+  {
+    "path": "run-01/navigation/student-content-denied.png",
+    "bytes": 33034,
+    "sha256": "976461ae397fed4a872ffc5e27638ee1b143a315eee9c1dbff622f88896b8d9c"
+  },
+  {
+    "path": "run-01/navigation/student-cross-role-denied.png",
+    "bytes": 28492,
+    "sha256": "cf98722fe5c8586511ee61ed8a07849d017b25b2af9b5b59e0ee301f9b0f5d20"
+  },
+  {
+    "path": "run-01/navigation/student-drop.png",
+    "bytes": 32766,
+    "sha256": "e54730bc8ce3430e9509791cf9d0b87beb7588887212874aeff58d7b97a3b205"
+  },
+  {
+    "path": "run-01/navigation/student-enrolled-outline.png",
+    "bytes": 30655,
+    "sha256": "2a2e00fb36c10fc6add2003bc8f1f8c396ae6edec5a75eca8c2cec48dee11e65"
+  },
+  {
+    "path": "run-01/navigation/student-enrollments.png",
+    "bytes": 54778,
+    "sha256": "6914451bd13af37e3d9cca9efa6c2740d11465835883eb3913245250036a158d"
+  },
+  {
+    "path": "run-01/navigation/student-grades.png",
+    "bytes": 36535,
+    "sha256": "5a42cb4c07c9bd90126838c5c580fb56b14936bc41be95847af721ebadf5c3d6"
+  },
+  {
+    "path": "run-01/navigation/student-unselected-outline.png",
+    "bytes": 31209,
+    "sha256": "56b66abb81c74ec4ddd41e87ed1f53a27829c13d61ac7206f7f92ecbc14b9a7c"
+  },
+  {
+    "path": "run-01/navigation/teacher-chapter.png",
+    "bytes": 33345,
+    "sha256": "f45236a856317e66989aecd53f1ddf2fb03f134f55825469c41f8a3e31f31d46"
+  },
+  {
+    "path": "run-01/navigation/teacher-classes.png",
+    "bytes": 41193,
+    "sha256": "aaf227449a2227e73c812a335af2ce95e3a54ba83218db9eaecc3a2aee3c6581"
+  },
+  {
+    "path": "run-01/navigation/teacher-content-denied.png",
+    "bytes": 31998,
+    "sha256": "5daa344f9ebef644463feec1655c30781b80a1727f765a828d90b1aedf74597a"
+  },
+  {
+    "path": "run-01/navigation/teacher-content.png",
+    "bytes": 30777,
+    "sha256": "2982e3045406affab1e5d4a45bbeda75d6c78413ac4f3203f326fec4edd0fcb4"
+  },
+  {
+    "path": "run-01/navigation/teacher-cross-role-denied.png",
+    "bytes": 27430,
+    "sha256": "88dc1cda72c4b4d8796f14e3e063ca5855880a2afdd4077db5c8fec9d272f3fd"
+  },
+  {
+    "path": "run-01/navigation/teacher-delete.png",
+    "bytes": 28571,
+    "sha256": "d9071122d961b54eff6ed5a9e1c0745527113c989e8ab4af62f382e836d9ac6f"
+  },
+  {
+    "path": "run-01/navigation/teacher-edit.png",
+    "bytes": 44951,
+    "sha256": "9ea7cece6ceb66fa5c03282a982f399bef3ba24b07453730ca427f575f6d8689"
+  },
+  {
+    "path": "run-01/navigation/teacher-grade-confirm.png",
+    "bytes": 37984,
+    "sha256": "5b8651fe8b07957f482480052d82676f0632c5de3dcf8cd7ce5ff6a32b5cde0e"
+  },
+  {
+    "path": "run-01/navigation/teacher-grade.png",
+    "bytes": 37702,
+    "sha256": "eb97200aa2b0b8f77391ccb115cd1da2a974d6b3d4d5d6fcbfe030f0f3feda56"
+  },
+  {
+    "path": "run-01/navigation/teacher-outline.png",
+    "bytes": 32542,
+    "sha256": "3b2022c40f1fbbf3a2d7ca840dac533c92c90a99d5baa243417d0749ede00e9b"
+  },
+  {
+    "path": "run-01/navigation/teacher-publish.png",
+    "bytes": 36363,
+    "sha256": "8b86791bf795010161425ac248f2e7aea286adc1d3591b91b105492b287f1f56"
+  },
+  {
+    "path": "run-01/navigation/teacher-roster.png",
+    "bytes": 43482,
+    "sha256": "7b7fdbf1c6d1583b73e60002249c26af368b0a78c02c53cb9e48a3b6b328aa30"
+  },
+  {
+    "path": "run-02/admin/admin-browser-result.json",
+    "bytes": 1472,
+    "sha256": "4ae5b888127b991f9cbffa0ef9d31d9b4069a71fc891c138ae4eb5c2da5e5670"
+  },
+  {
+    "path": "run-02/admin/admin-home.png",
+    "bytes": 21785,
+    "sha256": "45046798ddb9de549852651174de3da62010561812df098c4dd7ac9eb55172c8"
+  },
+  {
+    "path": "run-02/admin/capacity-error.png",
+    "bytes": 36391,
+    "sha256": "bfd3fdc6ea0e72d450cdc11540f7482b83760547643d365bea6743cbcb2d94be"
+  },
+  {
+    "path": "run-02/admin/class-form.png",
+    "bytes": 37829,
+    "sha256": "a8796a4dabbdf05b14e9cd4d880b26cc1b45b6dc8f440053867c6129a035ecb5"
+  },
+  {
+    "path": "run-02/admin/classes-list.png",
+    "bytes": 55921,
+    "sha256": "c8c7549317aac72c0e1b4ec52cca59ae8445bca80fb39d080a775d6d985865be"
+  },
+  {
+    "path": "run-02/admin/courses-list.png",
+    "bytes": 42787,
+    "sha256": "2bbf06042509ac2ed5b6bfd8aa858979580dc56465e4fbedc82d9b4a3eb4fab1"
+  },
+  {
+    "path": "run-02/admin/deleted-account-session.png",
+    "bytes": 21434,
+    "sha256": "59f53ed176b53ea8ac74da0836f6be8b454a4ea4353b4294b7b08afdf35814a5"
+  },
+  {
+    "path": "run-02/admin/duplicate-account.png",
+    "bytes": 36114,
+    "sha256": "4dcf93cde323e4860505f624dde79b048f0cacc8cc716acf6470fa395bf0b939"
+  },
+  {
+    "path": "run-02/admin/non-admin-denied.png",
+    "bytes": 28066,
+    "sha256": "ea4d17457d1fe8b4dc7d6ce34634e578ea10692546a51d79544c4cdf41245234"
+  },
+  {
+    "path": "run-02/admin/person-form-mobile.png",
+    "bytes": 26960,
+    "sha256": "bfaa8223111c5ae003984026d2272de7a544eb86647a0c893eb1966a13103215"
+  },
+  {
+    "path": "run-02/admin/referenced-delete.png",
+    "bytes": 30671,
+    "sha256": "2eb6b0f736e3ebc3a951b7f255ba3bf641779c238140dd839076770fe0425d36"
+  },
+  {
+    "path": "run-02/admin/students-list.png",
+    "bytes": 32588,
+    "sha256": "f7b7475a5f5081fa19507300c3a5539fabe68c460d3918685872985e287fc2cd"
+  },
+  {
+    "path": "run-02/admin/teachers-list.png",
+    "bytes": 29953,
+    "sha256": "01e1378dfb85bd78d9c4eb0303da7bea129d401b2d9272f5750b36d5d50144a9"
+  },
+  {
+    "path": "run-02/admin/term-form.png",
+    "bytes": 38296,
+    "sha256": "5d459690a6ac14079f2c8cfcf1bb4bc56c27e6e1c7cd5372f4af8f5fedf2b76b"
+  },
+  {
+    "path": "run-02/admin/term-window-error.png",
+    "bytes": 40983,
+    "sha256": "80c553a5d6bd719418ebed8936af6b78935652ea9686466ebb4382c861b355fa"
+  },
+  {
+    "path": "run-02/catalog/browser-result.json",
+    "bytes": 776,
+    "sha256": "4f59074289ed7343bec06269a0a20d641bd183abfe6520d9b1fa273f9fd4747a"
+  },
+  {
+    "path": "run-02/catalog/catalog-desktop.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-02/catalog/catalog-local-assets.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-02/catalog/catalog-mobile-scrolled.png",
+    "bytes": 23179,
+    "sha256": "ad4b67e2a1fc812cd79239995a480b475ab47dd02dca96b294643db382d75e32"
+  },
+  {
+    "path": "run-02/catalog/catalog-mobile.png",
+    "bytes": 38836,
+    "sha256": "fec934c569260890717b346fa273f1d06d03c39b2e4ddf01be7a23873d3717ee"
+  },
+  {
+    "path": "run-02/catalog/empty-state.png",
+    "bytes": 19274,
+    "sha256": "8e5a221b5617a8e296860e45a05a686f6e2c38f260b2b7846d152451355f7624"
+  },
+  {
+    "path": "run-02/catalog/error-state.png",
+    "bytes": 21814,
+    "sha256": "b1592c149dbdd0704e0873545d95ebb2db00be7d42b450d3965981b09b50a22b"
+  },
+  {
+    "path": "run-02/content/chapter-body-mobile.png",
+    "bytes": 30910,
+    "sha256": "febd750cb70a62d14afb242e56097962d8b420d07f7087b625466664a2b32d18"
+  },
+  {
+    "path": "run-02/content/chapter-form-desktop.png",
+    "bytes": 44060,
+    "sha256": "a1ff807b4f0ae5f1bdfe1acd04af330d8a5ceabd2190e4eb24c166038bfc44e7"
+  },
+  {
+    "path": "run-02/content/chapter-form-mobile.png",
+    "bytes": 36783,
+    "sha256": "870c698bd74561dbbd5ad045fe18c20de6b5d9b4d8c81f4c8b4db4b55ac4d195"
+  },
+  {
+    "path": "run-02/content/content-browser-result.json",
+    "bytes": 2074,
+    "sha256": "c46f41a104d6045e84a97a6d1c1a42fea719dcf7c5812911ecf24b0fe02412ff"
+  },
+  {
+    "path": "run-02/content/delete-shared-confirmation.png",
+    "bytes": 31219,
+    "sha256": "febb0636d3d94dd95aac7b2f1cb7bfd461d701bdd799e1d1ed930595d0e7e34b"
+  },
+  {
+    "path": "run-02/content/dropped-student-direct-denied.png",
+    "bytes": 32725,
+    "sha256": "dfbbada836cf65357c8fa2178e127e1d21b6238575d430b3ddaba43ea93e8a53"
+  },
+  {
+    "path": "run-02/content/dropped-student-outline.png",
+    "bytes": 35811,
+    "sha256": "98aa0bd18c95bf98e345ee3ad0033905ca52df8100cd4e8111c4d6468f2165ff"
+  },
+  {
+    "path": "run-02/content/duplicate-position.png",
+    "bytes": 44210,
+    "sha256": "9cb6486a78abd6be2cd2a11d9306f902794d23c17a9fea3967a9de42bccdd3bf"
+  },
+  {
+    "path": "run-02/content/escaped-plain-text.png",
+    "bytes": 38064,
+    "sha256": "be32d82bcace170807c8b232c306e42b609e687817782c0050909351541d8749"
+  },
+  {
+    "path": "run-02/content/instructor-read-only.png",
+    "bytes": 33929,
+    "sha256": "cc3fb313f320db7663b0fe6dfee8a8f3e52f6a1b29d5da13c099ae14beef8e54"
+  },
+  {
+    "path": "run-02/content/new-owner-takes-content.png",
+    "bytes": 36958,
+    "sha256": "8918a60f5226673585e4787b7991610217efb19b28c894ed4f3dcee6f62293bc"
+  },
+  {
+    "path": "run-02/content/old-owner-stale-session-denied.png",
+    "bytes": 33193,
+    "sha256": "f95a67261eb89d1d0863ff177e51bca3b38bbbe9641f17ca729299ec303ebc2a"
+  },
+  {
+    "path": "run-02/content/owner-outline.png",
+    "bytes": 32572,
+    "sha256": "ca3d553b3129b537ae55015bc7a76154643e52d46749dc53224a8349592587b5"
+  },
+  {
+    "path": "run-02/content/pre-enrollment-outline.png",
+    "bytes": 33704,
+    "sha256": "e11f25f1c4c5767cfb501e552ffe8c08df5560c45c10368e0ba2552c661c4daf"
+  },
+  {
+    "path": "run-02/content/student-shared-body.png",
+    "bytes": 31272,
+    "sha256": "d30d03176370afe83bd372396d6e5e382299de293bac554f12d74ee685598215"
+  },
+  {
+    "path": "run-02/content/unselected-direct-denied.png",
+    "bytes": 33276,
+    "sha256": "8b49414ee928ad7af4856bc6f311b156f54e299b40c5d77d22836d2bed2be10f"
+  },
+  {
+    "path": "run-02/duplicate-grade-denied.png",
+    "bytes": 30416,
+    "sha256": "32032fe4626ef328f94b3be2ff82bc21cb1c1e3848b36e256cb1137e240f048c"
+  },
+  {
+    "path": "run-02/empty-grades.png",
+    "bytes": 24935,
+    "sha256": "916f355e93e61e9c13e8a2744031cfed37b7b802d03506dd6cdddf26e954671c"
+  },
+  {
+    "path": "run-02/empty-roster.png",
+    "bytes": 33545,
+    "sha256": "5f1922ed16ede947da204a802139cccda0c21b0df8aa3e86c503987dab8faa8d"
+  },
+  {
+    "path": "run-02/enrollment/admin-live-counts.png",
+    "bytes": 79716,
+    "sha256": "dd9748ebee42b8ea06518e8fd3cef58f882d3bd22ea93e5c53a21268a5d42396"
+  },
+  {
+    "path": "run-02/enrollment/available-classes.png",
+    "bytes": 135198,
+    "sha256": "1c46c687e334d955f6a869643391bf4f4546537e4c42ded5f65aa8dab9d8277e"
+  },
+  {
+    "path": "run-02/enrollment/classes-mobile-scrolled.png",
+    "bytes": 42592,
+    "sha256": "da0152f2dad1217a050d0e828256d819bd86a36b6e2385fc195bef1d281a1aab"
+  },
+  {
+    "path": "run-02/enrollment/course-outline.png",
+    "bytes": 34310,
+    "sha256": "ca8e5726b1f9f17971aea741f6b6039cbcc7f100fed841df2c6c50356739ae91"
+  },
+  {
+    "path": "run-02/enrollment/drop-confirmation.png",
+    "bytes": 32996,
+    "sha256": "c3cd39ad75bdfdccd926f199a4cfffab9a96704ffcf1e480e47098950b0ca3d9"
+  },
+  {
+    "path": "run-02/enrollment/duplicate-cross-class.png",
+    "bytes": 29979,
+    "sha256": "05f60f85486fa9cd7c1f41bb352e5f2199962e47d1fe434f05aa2a4f9980230f"
+  },
+  {
+    "path": "run-02/enrollment/enrollment-browser-result.json",
+    "bytes": 1433,
+    "sha256": "7425a1c43de9c37706099ba76369e3aa45da42f8e140e7e5134a9e68c703040d"
+  },
+  {
+    "path": "run-02/enrollment/last-seat-loser.png",
+    "bytes": 28918,
+    "sha256": "a4b6c8bc0ba3d8fd27e560b973f1f4a8f2e062c2bbde3bb24218c1bff54115cd"
+  },
+  {
+    "path": "run-02/enrollment/last-seat-winner.png",
+    "bytes": 42197,
+    "sha256": "d31a97c0090fb12006bfd84c53f51f60d9e246d484142b94ee55a2c248f3d431"
+  },
+  {
+    "path": "run-02/enrollment/my-courses-empty.png",
+    "bytes": 28141,
+    "sha256": "5f5fae393b934c0a211ba4c762b24a38146f938ec02c85f09d86bb30c3bcf521"
+  },
+  {
+    "path": "run-02/enrollment/reselected-course.png",
+    "bytes": 42320,
+    "sha256": "d32abc51bbd11fed685186206b5a6a05f90fce562208f7143df6d136d57ccbd1"
+  },
+  {
+    "path": "run-02/enrollment/selected-course.png",
+    "bytes": 42420,
+    "sha256": "0d70e3230c6a39f6aa76cd0e54f3c0474c76361410a29493687ac70ef00e8fbf"
+  },
+  {
+    "path": "run-02/grade-confirmation.png",
+    "bytes": 38495,
+    "sha256": "5d4e80c008c86cf1db6f3f058da4e532b3dd585623495d151f0797859a659c3a"
+  },
+  {
+    "path": "run-02/grade-form-mobile.png",
+    "bytes": 31423,
+    "sha256": "4ff55535598b6876ebdaa31b5c7e31e09a49768de08e3f5e1f677eb3957959ba"
+  },
+  {
+    "path": "run-02/grade-form.png",
+    "bytes": 38726,
+    "sha256": "5c3dbc30927d34dd05edbececd42af86636f3f773e222f8d561390b1348eabcd"
+  },
+  {
+    "path": "run-02/grade-saved.png",
+    "bytes": 46713,
+    "sha256": "95c325acbd15573f582a11b2b99327dfad8b7ad94e381db2ab55e5dd08b73d33"
+  },
+  {
+    "path": "run-02/grades-browser-result.json",
+    "bytes": 3001,
+    "sha256": "19ac8e771eb248de771f23a043a49f3b89bda61df44843c41dba512eb3818b1e"
+  },
+  {
+    "path": "run-02/identity/管理员-home.png",
+    "bytes": 20368,
+    "sha256": "6de6593560b6183e9a49614d264442320e3fb3b0c8c8f87bdfa6c94883526d79"
+  },
+  {
+    "path": "run-02/identity/管理员-logout.png",
+    "bytes": 18576,
+    "sha256": "27f4e4dce65a00d1c4f5c672f06198534d6e8689122ce53369fd575ccd49307c"
+  },
+  {
+    "path": "run-02/identity/教师-home.png",
+    "bytes": 26252,
+    "sha256": "91ccf98307cdc210c4757cd76346130f59cfe7470aaa43914c9f77584453bd61"
+  },
+  {
+    "path": "run-02/identity/教师-logout.png",
+    "bytes": 18576,
+    "sha256": "27f4e4dce65a00d1c4f5c672f06198534d6e8689122ce53369fd575ccd49307c"
+  },
+  {
+    "path": "run-02/identity/学生-home.png",
+    "bytes": 26896,
+    "sha256": "3d5e015d9dd317048fa2722e86aeb0a6e4d92fce352a5fb4c4fe4b2bafa2dd45"
+  },
+  {
+    "path": "run-02/identity/学生-logout.png",
+    "bytes": 18576,
+    "sha256": "27f4e4dce65a00d1c4f5c672f06198534d6e8689122ce53369fd575ccd49307c"
+  },
+  {
+    "path": "run-02/identity/auth-browser-result.json",
+    "bytes": 1210,
+    "sha256": "d238373dae98553bfae8fddd0b3e83f28eb1ad7e68d5d55374de4d5d05e55dad"
+  },
+  {
+    "path": "run-02/identity/forbidden.png",
+    "bytes": 27112,
+    "sha256": "8383c8dc7b68e5465dc88ddd1c144401a7302d6e2d351d1866b6eee3b2159282"
+  },
+  {
+    "path": "run-02/identity/login-database-unavailable.png",
+    "bytes": 19828,
+    "sha256": "4861fedcf0a18aeec59e4d647f6ec9a70a8759c1721da802d0920f3bb14979ae"
+  },
+  {
+    "path": "run-02/identity/login-desktop.png",
+    "bytes": 17482,
+    "sha256": "210effce28fc35c759931fe41ba5fcf61c87176bce12adbfda3f8494a55f832f"
+  },
+  {
+    "path": "run-02/identity/login-error.png",
+    "bytes": 16272,
+    "sha256": "834ae3140c3392be82b1bea4736b0efb324f71d6c55d2bcca16ea59ed928d63d"
+  },
+  {
+    "path": "run-02/identity/login-mobile.png",
+    "bytes": 14226,
+    "sha256": "5068cefb5b4c12d42b338e8c2228561a5cf3c87a7e9b65ce10a12e22c51c5257"
+  },
+  {
+    "path": "run-02/invalid-score.png",
+    "bytes": 43595,
+    "sha256": "0eaa4f15e4bda6dc804bc6264e1c905d3ebf8f80115de35cc46e8f28004678ab"
+  },
+  {
+    "path": "run-02/journey/01-admin-created-two-classes.png",
+    "bytes": 137555,
+    "sha256": "eb0dd2c986bf5f64c8be0db3aa5f1b26ea655a51d47b5c4e467b8ac31298a570"
+  },
+  {
+    "path": "run-02/journey/02-outline-before-enrollment.png",
+    "bytes": 31763,
+    "sha256": "657ddfaf71f939d44d980dc86c5bf3be3f0cc72f999d0901ec6cbdf0025d5dfb"
+  },
+  {
+    "path": "run-02/journey/03-cross-class-duplicate-denied.png",
+    "bytes": 29639,
+    "sha256": "113a6697d7755862e0d3015c68300d2da2dfa8d2c0517cebcabbb42054519bb6"
+  },
+  {
+    "path": "run-02/journey/04-shared-material-two-classes.png",
+    "bytes": 31110,
+    "sha256": "2153e8f434105acb84ec97a5a8090a3897ec36b0849bf8e4af40281c885b3321"
+  },
+  {
+    "path": "run-02/journey/05-old-owner-denied.png",
+    "bytes": 32498,
+    "sha256": "d6acba61e6179e9931176e92c629e0591237ca9ad039ad805ccafd0b0f35172e"
+  },
+  {
+    "path": "run-02/journey/06-new-owner-existing-content.png",
+    "bytes": 30600,
+    "sha256": "98c4b61fd709283535ac56766beb35c75dfdbceb1f0e3dc4fab08e1c13430901"
+  },
+  {
+    "path": "run-02/journey/07-drop-revokes-direct-body.png",
+    "bytes": 32861,
+    "sha256": "6af5d58c4c4d414d1ac9cefc19d3238caa5a58cfe11ae90ef3d43507281bed72"
+  },
+  {
+    "path": "run-02/journey/08-drop-reselection-live-counts.png",
+    "bytes": 136671,
+    "sha256": "221977936d9d5d3318d1433b5ab9f803150911ceaea8d6546814d40fe1096e3d"
+  },
+  {
+    "path": "run-02/journey/09-last-seat-loser.png",
+    "bytes": 29071,
+    "sha256": "3856e4f8397e8d6f34d7612dc6b257d40e088e6eb52490fefa42dd1626fb9fdf"
+  },
+  {
+    "path": "run-02/journey/10-final-roster-zero-full.png",
+    "bytes": 42538,
+    "sha256": "a39e92d4de15cbbb11e244deca8a831136a60a093cf87d2edfb383b0c12adc76"
+  },
+  {
+    "path": "run-02/journey/11-student-grade-0.png",
+    "bytes": 30494,
+    "sha256": "dd572876d25de704f342abd0b71b387836f0205e283ab92d8b5f9fe11f0887c8"
+  },
+  {
+    "path": "run-02/journey/11-student-grade-100.png",
+    "bytes": 30917,
+    "sha256": "044aa1872da92bcc4df4a5a50cef9d154902fc46a29d9e24711f28d65f8778b6"
+  },
+  {
+    "path": "run-02/journey/confirm-0.png",
+    "bytes": 37768,
+    "sha256": "f5e84cdd5dc636d81f9457b53ccce61a6c6ada0359619ae732ec099139ae9a3b"
+  },
+  {
+    "path": "run-02/journey/confirm-100.png",
+    "bytes": 37876,
+    "sha256": "b896f7d6ede848f02356359fe51efb28df4244aeed9acc8dad44e825d259fe9a"
+  },
+  {
+    "path": "run-02/journey/final-journey-result.json",
+    "bytes": 2714,
+    "sha256": "5e0ba321bb9e7cc57d368e53b6df99e747016572a23161e4d8451a4cca6260df"
+  },
+  {
+    "path": "run-02/navigation/教师-home-desktop.png",
+    "bytes": 27610,
+    "sha256": "71c6afa8559ea61645c265551a942a90ca1f579a9e40ba5c92edc01eb526d816"
+  },
+  {
+    "path": "run-02/navigation/教师-home-mobile.png",
+    "bytes": 21979,
+    "sha256": "0d233e34a37726f5e1efd80dd11d2938b9a67f475962818ad9aa18988980ef58"
+  },
+  {
+    "path": "run-02/navigation/学生-home-desktop.png",
+    "bytes": 28283,
+    "sha256": "3a4c8452890c6ffc3776a43811e9dc59ca2fef2f5bdb4b3f63e3fb402a9a282f"
+  },
+  {
+    "path": "run-02/navigation/学生-home-mobile.png",
+    "bytes": 23174,
+    "sha256": "77504d9bd8f03c5a12f27def223b711c66ac21467da884af1213870cc4e5114e"
+  },
+  {
+    "path": "run-02/navigation/admin-classes.png",
+    "bytes": 48863,
+    "sha256": "becef05c9ede46b13fb025dd2d3b7d98ad0dc3384dedcbe6ffcc0fe005886fab"
+  },
+  {
+    "path": "run-02/navigation/admin-home.png",
+    "bytes": 21785,
+    "sha256": "45046798ddb9de549852651174de3da62010561812df098c4dd7ac9eb55172c8"
+  },
+  {
+    "path": "run-02/navigation/database-unavailable.png",
+    "bytes": 23338,
+    "sha256": "4e3564e73df4d9f8f356a097f2b2a180a5cfa9a2c10329aa2117408569a13511"
+  },
+  {
+    "path": "run-02/navigation/guest-catalog.png",
+    "bytes": 54874,
+    "sha256": "de56301c0ac961c2360bf1f1935c9da4d15f40eb879188904dabdc3c7a6459f6"
+  },
+  {
+    "path": "run-02/navigation/guest-login.png",
+    "bytes": 18907,
+    "sha256": "521c3c9e419cbc8a4b106e7ab447751da11d4a0b3a67e985f552a739ddc144a0"
+  },
+  {
+    "path": "run-02/navigation/result.json",
+    "bytes": 3358,
+    "sha256": "3c4df77290a3bc13877c738c210b4176ec3498b1336b227fdad7e0d8cddfdeea"
+  },
+  {
+    "path": "run-02/navigation/S002-escaped-long-name.png",
+    "bytes": 34508,
+    "sha256": "1dfa79a2f01f567f7207fcb4c1ea189af305ccc9c91c22a31fc995c5ee55533b"
+  },
+  {
+    "path": "run-02/navigation/student-before-rejection.png",
+    "bytes": 77569,
+    "sha256": "a27f789eee070a21376998612e5a7fc070cfce2dae98c91f90c9bd0cf5f9a74a"
+  },
+  {
+    "path": "run-02/navigation/student-chapter.png",
+    "bytes": 34224,
+    "sha256": "b578d8e79294f9e8c5e252f9dc60bf5bfc02951753c45c5c593ee66451bdb6ec"
+  },
+  {
+    "path": "run-02/navigation/student-classes-mobile.png",
+    "bytes": 48034,
+    "sha256": "59b6e0252243f07b113a4352562a8229ad709e7ff4a206fe5f69de17c3ed6234"
+  },
+  {
+    "path": "run-02/navigation/student-classes.png",
+    "bytes": 77569,
+    "sha256": "a27f789eee070a21376998612e5a7fc070cfce2dae98c91f90c9bd0cf5f9a74a"
+  },
+  {
+    "path": "run-02/navigation/student-content-denied.png",
+    "bytes": 33034,
+    "sha256": "976461ae397fed4a872ffc5e27638ee1b143a315eee9c1dbff622f88896b8d9c"
+  },
+  {
+    "path": "run-02/navigation/student-cross-role-denied.png",
+    "bytes": 28492,
+    "sha256": "cf98722fe5c8586511ee61ed8a07849d017b25b2af9b5b59e0ee301f9b0f5d20"
+  },
+  {
+    "path": "run-02/navigation/student-drop.png",
+    "bytes": 32766,
+    "sha256": "e54730bc8ce3430e9509791cf9d0b87beb7588887212874aeff58d7b97a3b205"
+  },
+  {
+    "path": "run-02/navigation/student-enrolled-outline.png",
+    "bytes": 30655,
+    "sha256": "2a2e00fb36c10fc6add2003bc8f1f8c396ae6edec5a75eca8c2cec48dee11e65"
+  },
+  {
+    "path": "run-02/navigation/student-enrollment-rejected.png",
+    "bytes": 29693,
+    "sha256": "4c8e64f4fb4885957f7495857633d32f0c840f01b8d4a5b3e31f8b9feceac0a9"
+  },
+  {
+    "path": "run-02/navigation/student-enrollments.png",
+    "bytes": 54712,
+    "sha256": "16a676a7c9f35897e17ae0bcb971875121aa4c574172109eb68ae5cba253d1d2"
+  },
+  {
+    "path": "run-02/navigation/student-grades-mobile.png",
+    "bytes": 25474,
+    "sha256": "80392976d14f0412b491187e94564abcce9fb272e77e46ea181434f0fafd1ad0"
+  },
+  {
+    "path": "run-02/navigation/student-grades.png",
+    "bytes": 36535,
+    "sha256": "5a42cb4c07c9bd90126838c5c580fb56b14936bc41be95847af721ebadf5c3d6"
+  },
+  {
+    "path": "run-02/navigation/student-unselected-outline.png",
+    "bytes": 31209,
+    "sha256": "56b66abb81c74ec4ddd41e87ed1f53a27829c13d61ac7206f7f92ecbc14b9a7c"
+  },
+  {
+    "path": "run-02/navigation/T002-escaped-long-name.png",
+    "bytes": 28014,
+    "sha256": "094e68e0a597bab88fb47913e59da645635815901bbc60a79d6486fa2deecf38"
+  },
+  {
+    "path": "run-02/navigation/teacher-chapter.png",
+    "bytes": 33345,
+    "sha256": "f45236a856317e66989aecd53f1ddf2fb03f134f55825469c41f8a3e31f31d46"
+  },
+  {
+    "path": "run-02/navigation/teacher-classes-mobile.png",
+    "bytes": 27172,
+    "sha256": "8557b80aabea46a569c8f04c9b023caf47a2a5c7b77cd3103f1e9adb7138f98b"
+  },
+  {
+    "path": "run-02/navigation/teacher-classes.png",
+    "bytes": 41193,
+    "sha256": "aaf227449a2227e73c812a335af2ce95e3a54ba83218db9eaecc3a2aee3c6581"
+  },
+  {
+    "path": "run-02/navigation/teacher-content-denied.png",
+    "bytes": 31998,
+    "sha256": "5daa344f9ebef644463feec1655c30781b80a1727f765a828d90b1aedf74597a"
+  },
+  {
+    "path": "run-02/navigation/teacher-content.png",
+    "bytes": 30777,
+    "sha256": "2982e3045406affab1e5d4a45bbeda75d6c78413ac4f3203f326fec4edd0fcb4"
+  },
+  {
+    "path": "run-02/navigation/teacher-cross-role-denied.png",
+    "bytes": 27430,
+    "sha256": "88dc1cda72c4b4d8796f14e3e063ca5855880a2afdd4077db5c8fec9d272f3fd"
+  },
+  {
+    "path": "run-02/navigation/teacher-delete.png",
+    "bytes": 28571,
+    "sha256": "d9071122d961b54eff6ed5a9e1c0745527113c989e8ab4af62f382e836d9ac6f"
+  },
+  {
+    "path": "run-02/navigation/teacher-edit.png",
+    "bytes": 44951,
+    "sha256": "9ea7cece6ceb66fa5c03282a982f399bef3ba24b07453730ca427f575f6d8689"
+  },
+  {
+    "path": "run-02/navigation/teacher-grade-confirm.png",
+    "bytes": 37984,
+    "sha256": "5b8651fe8b07957f482480052d82676f0632c5de3dcf8cd7ce5ff6a32b5cde0e"
+  },
+  {
+    "path": "run-02/navigation/teacher-grade.png",
+    "bytes": 37702,
+    "sha256": "eb97200aa2b0b8f77391ccb115cd1da2a974d6b3d4d5d6fcbfe030f0f3feda56"
+  },
+  {
+    "path": "run-02/navigation/teacher-outline.png",
+    "bytes": 32542,
+    "sha256": "3b2022c40f1fbbf3a2d7ca840dac533c92c90a99d5baa243417d0749ede00e9b"
+  },
+  {
+    "path": "run-02/navigation/teacher-publish.png",
+    "bytes": 36363,
+    "sha256": "8b86791bf795010161425ac248f2e7aea286adc1d3591b91b105492b287f1f56"
+  },
+  {
+    "path": "run-02/navigation/teacher-roster.png",
+    "bytes": 43457,
+    "sha256": "0185c62e4569dee2b9ea3e2b519112236119a03c1bc7d1ba811c37cf705e3a4d"
+  },
+  {
+    "path": "run-02/old-instructor-confirmation-denied.png",
+    "bytes": 31157,
+    "sha256": "df201b8c7e342a689b06ec41e832c392b1ff6bb23e31d3376e7c160bb861964e"
+  },
+  {
+    "path": "run-02/open-term-no-grading.png",
+    "bytes": 40709,
+    "sha256": "565834ebb583f27bb18219a85837b45d72d0c0c6d5bf5fd42f64fa3e3d712896"
+  },
+  {
+    "path": "run-02/other-class-roster-denied.png",
+    "bytes": 31068,
+    "sha256": "906608faa5d173a97055bdd9ee610ee9edcb2b37dbcdb1277cd0e1a39ac7d453"
+  },
+  {
+    "path": "run-02/owner-cannot-grade.png",
+    "bytes": 31977,
+    "sha256": "04df96c1905c9f4e784ad3bcc544c1bd3f1110c41a4352b4a7420ae74c706226"
+  },
+  {
+    "path": "run-02/roster-grade-boundaries.png",
+    "bytes": 43448,
+    "sha256": "30b3ac579326a3555dd6be898abb1b2d935ec704f058fe018a1eb8573599fbb0"
+  },
+  {
+    "path": "run-02/roster-mobile.png",
+    "bytes": 32412,
+    "sha256": "6d13fb229b2e58e66efaf4fe9e4fffb108a841cd3a0e8b2d73b9f6e90341b9a0"
+  },
+  {
+    "path": "run-02/student-before-confirmation.png",
+    "bytes": 43514,
+    "sha256": "d6bb3787f98698f286200b97dd1f1ff357c7c8f1d5e9aa47cd35a92e9a00d6d7"
+  },
+  {
+    "path": "run-02/student-grade-mobile.png",
+    "bytes": 21385,
+    "sha256": "ad11b94e836f11bbef275c679a5b9b8222f9f7b81d475e2e0c8196fd1a2d25c4"
+  },
+  {
+    "path": "run-02/student-own-grade.png",
+    "bytes": 43233,
+    "sha256": "3a4dccd1a4391195fef79f45175454e081e9f2525f43d7cbe3d273227b8a8374"
+  },
+  {
+    "path": "run-02/teacher-classes-mobile.png",
+    "bytes": 46092,
+    "sha256": "f7c239941c8ccb8cfde6116773a301908e362361db11906e3287291efaa7e7af"
+  },
+  {
+    "path": "run-02/teacher-classes.png",
+    "bytes": 96179,
+    "sha256": "a6118e843459bd818d8765986293339c9b0016fbfd26887d3cdda5f6691dbfb9"
+  },
+  {
+    "path": "source-after-tests.json",
+    "bytes": 1174,
+    "sha256": "04e45f47f3d42185ea3f9494894ea8c2afe9dde71532af00aa08375f4d7c6f1a"
+  },
+  {
+    "path": "source-before.json",
+    "bytes": 1174,
+    "sha256": "04e45f47f3d42185ea3f9494894ea8c2afe9dde71532af00aa08375f4d7c6f1a"
+  },
+  {
+    "path": "verification-summary.json",
+    "bytes": 4826,
+    "sha256": "dac74f43f052389637a1618b9de46020d0d693ae860d7c5e7db7218b3b13d786"
+  }
+]

@@ -43,7 +43,7 @@ public class SecurityConfiguration {
         http.authenticationProvider(provider)
                 .authorizeHttpRequests(access -> access
                         .dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
-                        .requestMatchers(HttpMethod.GET, "/", "/courses", "/login", "/css/**", "/vendor/**").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/", "/courses", "/login", "/css/**", "/js/**", "/vendor/**").permitAll()
                         .requestMatchers("/admin", "/admin/**").hasRole("ADMIN")
                         .requestMatchers("/teacher", "/teacher/**").hasRole("TEACHER")
                         .requestMatchers("/student", "/student/**").hasRole("STUDENT")

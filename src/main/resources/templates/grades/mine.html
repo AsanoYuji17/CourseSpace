@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{student/shared :: navigation}"></nav><h1 class="h3 mb-4">我的成绩</h1>
+  <h1 class="h3 mb-4">我的成绩</h1>
   <p th:if="${#lists.isEmpty(rows)}" class="text-secondary">你还没有选课，暂无成绩记录。</p>
   <div th:unless="${#lists.isEmpty(rows)}" class="table-responsive" tabindex="0" aria-label="本人成绩列表"><table class="table align-middle my-grades-table">
     <thead class="table-light"><tr><th scope="col">课程</th><th scope="col">学期</th><th scope="col">班号 / 教师</th><th scope="col">最终成绩</th></tr></thead>

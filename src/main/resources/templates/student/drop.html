@@ -1,8 +1,9 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{student/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <nav th:replace="~{student/shared :: navigation}"></nav><h1 class="h3 mb-4">确认退课</h1>
+  <h1 class="h3 mb-3">确认退课</h1>
+  <div th:replace="~{fragments/navigation :: back(@{/student/enrollments}, '返回我的课程')}"></div>
   <p th:text="${row.courseName + ' · ' + row.termName + ' · ' + row.classNo + ' 班 · ' + row.teacherName}"></p>
   <p>退课将释放该班名额。后续改选仍需满足时间和容量限制。</p>
-  <form th:if="${row.canDrop()}" method="post" th:action="@{/student/enrollments/{term}/{course}/{number}/drop(term=${row.termCode},course=${row.courseCode},number=${row.classNo})}" class="d-flex align-items-center gap-3"><button type="submit" class="btn btn-danger">确认退课</button><a th:href="@{/student/enrollments}">取消</a></form>
+  <form th:if="${row.canDrop()}" method="post" th:action="@{/student/enrollments/{term}/{course}/{number}/drop(term=${row.termCode},course=${row.courseCode},number=${row.classNo})}" class="d-flex align-items-center gap-3"><button type="submit" class="btn btn-danger">确认退课</button></form>
   <p th:unless="${row.canDrop()}" class="text-secondary">当前不允许退课，请核对选退课时间及录分状态。</p>
 </main></body></html>

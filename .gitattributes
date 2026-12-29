@@ -8,3 +8,5 @@
 mvnw text eol=lf
 *.doc binary
 *.png binary
+docs/evidence/navigation-ui/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/evidence/navigation-refinement/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

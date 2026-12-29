@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([switch]$Final)
+param([switch]$Final, [switch]$Navigation, [string]$EvidenceDirectory = 'docs/evidence/final/regression')
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 & "$PSScriptRoot/Setup-LocalTools.ps1"
@@ -11,11 +11,15 @@ if (-not (Test-Path -LiteralPath "$projectRoot/.tools/browser/node_modules/playw
 }
 $server = if ($env:COURSE_DB_SERVER) { $env:COURSE_DB_SERVER } else { '127.0.0.1:1433' }
 $database = 'course_website_test_browser_' + [Guid]::NewGuid().ToString('N')
+$catalogDatabase = 'course_website_test_catalog_' + [Guid]::NewGuid().ToString('N')
+$createdDatabases = [System.Collections.Generic.List[string]]::new()
 $processes = [System.Collections.Generic.List[System.Diagnostics.Process]]::new()
-$created = $false
 $previous = @{}
-foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL','COURSE_AUTH_BASE_URL','COURSE_EVIDENCE_ROOT')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
-$env:COURSE_EVIDENCE_ROOT = 'docs/evidence/final/regression'
+foreach ($key in @('COURSE_BASE_URL','COURSE_ERROR_BASE_URL','COURSE_EMPTY_BASE_URL','COURSE_AUTH_BASE_URL','COURSE_EVIDENCE_ROOT','COURSE_DEMO_PASSWORD','COURSE_JOURNEY_EVIDENCE_ROOT')) { $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process') }
+$env:COURSE_EVIDENCE_ROOT = $EvidenceDirectory
+if ($PSBoundParameters.ContainsKey('EvidenceDirectory')) {
+    $env:COURSE_JOURNEY_EVIDENCE_ROOT = Join-Path (Join-Path $projectRoot $EvidenceDirectory) 'journey'
+}
 
 function Start-TestServer([string]$Label, [string]$JdbcUrl) {
     $listener = [System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback, 0)
@@ -56,17 +60,36 @@ try {
         $command = $master.CreateCommand()
         $command.CommandText = "CREATE DATABASE [$database]"
         $command.ExecuteNonQuery() | Out-Null
-        $created = $true
+        $createdDatabases.Add($database)
         $master.ChangeDatabase($database)
         $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/sql/01-schema.sql")
         $command.ExecuteNonQuery() | Out-Null
+        # Catalog assertions require the original four-class fixture, never the user's live demo data.
+        $master.ChangeDatabase('master')
+        $command.CommandText = "CREATE DATABASE [$catalogDatabase]"
+        $command.ExecuteNonQuery() | Out-Null
+        $createdDatabases.Add($catalogDatabase)
+        $master.ChangeDatabase($catalogDatabase)
+        foreach ($file in @('01-schema.sql','02-demo-data.sql')) {
+            $command.CommandText = [System.IO.File]::ReadAllText("$projectRoot/sql/$file")
+            $command.ExecuteNonQuery() | Out-Null
+        }
     } finally { $master.Dispose() }
     $options = ';integratedSecurity=true;authenticationScheme=NativeAuthentication;encrypt=true;trustServerCertificate=true;loginTimeout=1'
-    $env:COURSE_BASE_URL = Start-TestServer 'demo' "jdbc:sqlserver://$server;databaseName=course_website_demo$options"
+    $env:COURSE_BASE_URL = Start-TestServer 'catalog' "jdbc:sqlserver://$server;databaseName=$catalogDatabase$options"
     $env:COURSE_EMPTY_BASE_URL = Start-TestServer 'empty' "jdbc:sqlserver://$server;databaseName=$database$options"
     $env:COURSE_ERROR_BASE_URL = Start-TestServer 'error' "jdbc:sqlserver://127.0.0.1:1;databaseName=unavailable$options"
     & node scripts/browser-check.mjs
     if ($LASTEXITCODE -ne 0) { throw 'Browser checks failed.' }
+    if ($Navigation) {
+        $convention = [regex]::Match([IO.File]::ReadAllText("$projectRoot/sql/02-demo-data.sql"), 'BCrypt hash of the demonstration password ([^\r\n]+)\.\r?\n')
+        if (-not $convention.Success) { throw 'Local fictional credential convention is unavailable.' }
+        $env:COURSE_DEMO_PASSWORD = $convention.Groups[1].Value
+        & node scripts/navigation-browser-check.mjs
+        if ($LASTEXITCODE -ne 0) { throw 'Navigation and profile browser checks failed.' }
+        & node scripts/navigation-refinement-browser-check.mjs
+        if ($LASTEXITCODE -ne 0) { throw 'Catalog, return navigation or unsaved form checks failed.' }
+    }
     # The empty-state browser has finished. Seed only this disposable database for authentication tests.
     $seed = [System.Data.SqlClient.SqlConnection]::new("Server=$adoServer;Database=$database;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
     try {
@@ -121,14 +144,14 @@ try {
         $process.Dispose()
     }
     foreach ($key in $previous.Keys) { [Environment]::SetEnvironmentVariable($key, $previous[$key], 'Process') }
-    if ($created) {
-        if ($database -notmatch '^course_website_test_browser_[a-f0-9]{32}$') { throw 'Unsafe cleanup target.' }
+    foreach ($ownedDatabase in $createdDatabases) {
+        if ($ownedDatabase -notmatch '^course_website_test_(browser|catalog)_[a-f0-9]{32}$') { throw 'Unsafe cleanup target.' }
         $cleanupServer = $server -replace ':(\d+)$', ',$1'
         $cleanup = [System.Data.SqlClient.SqlConnection]::new("Server=$cleanupServer;Database=master;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;Connect Timeout=5")
         try {
             $cleanup.Open()
             $command = $cleanup.CreateCommand()
-            $command.CommandText = "ALTER DATABASE [$database] SET SINGLE_USER WITH ROLLBACK IMMEDIATE; DROP DATABASE [$database]"
+            $command.CommandText = "ALTER DATABASE [$ownedDatabase] SET SINGLE_USER WITH ROLLBACK IMMEDIATE; DROP DATABASE [$ownedDatabase]"
             $command.ExecuteNonQuery() | Out-Null
         } finally { $cleanup.Dispose() }
     }

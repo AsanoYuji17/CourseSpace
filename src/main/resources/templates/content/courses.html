@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{content/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5 content-page">
-  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-3">教学内容</h1>
+  <h1 class="h3 mb-3">教学内容</h1>
   <p class="text-secondary mb-4">查看本人负责或授课的课程。共享章节由当前课程负责人维护。</p>
   <p th:if="${#lists.isEmpty(courses)}" class="text-secondary">暂无负责或授课的课程。</p>
   <ul class="list-unstyled"><li th:each="course : ${courses}" class="border-bottom py-3">

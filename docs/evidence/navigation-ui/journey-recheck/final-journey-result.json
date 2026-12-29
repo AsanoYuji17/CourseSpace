@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-29T06:36:20.179Z",
+  "browser": "151.0.7922.174",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    "administrator creates two teachers, four students with working accounts, a course, an open term and two classes entirely through real forms",
+    "title-only outline before enrollment; same-term cross-class duplicate denied; both classes read the same material; responsibility gives no other-class grading rights",
+    "ownership transfer preserves the original chapter and instructor assignments; old live form fails and new owner updates the same material",
+    "dropping the only enrollment revokes direct body access; reselecting the other teacher updates both class counts immediately",
+    "two newly created student sessions compete for the remaining single seat; exactly one succeeds",
+    "administrator closes the real term; both direct enrollment and drop are refused, and raw decimal grade input is rejected",
+    "after cutoff the assigned teacher confirms zero and 100, students immediately read their own grades, repeat overwrite and other-class roster access fail, and NULL remains distinct",
+    "all three roles finish the integrated demonstration using POST logout in a fresh packaged-JAR process with no external browser resources"
+  ],
+  "lastSeatStatuses": [
+    302,
+    409
+  ],
+  "unexpectedConsoleErrors": [],
+  "expectedHttpErrors": [
+    {
+      "status": 409,
+      "path": "/student/classes/F_TERM/F_COURSE/02/enroll"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/F_COURSE/chapters/4/edit"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/F_TERM/F_COURSE/02/students/F_S2/grade"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/courses/F_COURSE/chapters/4"
+    },
+    {
+      "status": 403,
+      "path": "/student/courses/F_COURSE/chapters/4"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/F_TERM/F_COURSE/01/enroll"
+    },
+    {
+      "status": 409,
+      "path": "/student/enrollments/F_TERM/F_COURSE/02/drop"
+    },
+    {
+      "status": 409,
+      "path": "/student/classes/F_TERM/F_COURSE/01/enroll"
+    },
+    {
+      "status": 400,
+      "path": "/teacher/classes/F_TERM/F_COURSE/01/students/F_S3/grade"
+    },
+    {
+      "status": 409,
+      "path": "/teacher/classes/F_TERM/F_COURSE/02/students/F_S1/grade"
+    },
+    {
+      "status": 403,
+      "path": "/teacher/classes/F_TERM/F_COURSE/01"
+    }
+  ],
+  "externalRequests": [],
+  "fixture": "all new records created through administrator UI in an exclusive temporary database; production demo is unchanged",
+  "limitations": [
+    "External requests are blocked in Chrome; the computer network adapter was not disconnected."
+  ]
+}

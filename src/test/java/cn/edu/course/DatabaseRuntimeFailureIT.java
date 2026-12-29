@@ -31,6 +31,12 @@ class DatabaseRuntimeFailureIT {
                 var page=entry.getKey().get(entry.getValue());
                 assertThat(page.statusCode()).isEqualTo(503);
                 assertThat(page.body()).contains("数据库连接或查询出现问题").doesNotContain("SQLException","jdbc:sqlserver",fixture.name(),"stacktrace");
+                assertThat(page.body()).contains("全部课程与教学班", "退出登录");
+                if (entry.getValue().startsWith("/teacher/")) {
+                    assertThat(page.body()).contains("教师功能导航", "张老师").doesNotContain("学生功能导航");
+                } else if (entry.getValue().startsWith("/student/")) {
+                    assertThat(page.body()).contains("学生功能导航", "演示学生乙").doesNotContain("教师功能导航");
+                } else assertThat(page.body()).contains("管理员维护");
             }
             assertThat(teacher.post(target,Map.of("grade","90","_csrf",token)).statusCode()).isEqualTo(503);
             assertThat(student.get("/vendor/bootstrap/bootstrap.min.css").statusCode()).isEqualTo(200);

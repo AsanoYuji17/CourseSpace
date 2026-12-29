@@ -6,11 +6,14 @@
   <title>无法访问 · 课程教学网站</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" th:href="@{/vendor/bootstrap/bootstrap.min.css}">
+<link rel="stylesheet" th:href="@{/css/site.css}">
 </head>
-<body><main class="container py-5">
+<body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
   <h1 class="h3 mb-3">无法访问此页面</h1>
+  <div class="page-back mb-4 d-flex gap-3 align-items-center">
+    <a class="btn btn-outline-secondary btn-sm" th:href="@{/home}">返回主页</a>
+    <a th:href="@{/login}">登录</a>
+  </div>
   <p>当前身份没有访问权限，或表单已失效。请返回主页，必要时重新登录后再试。</p>
-  <a th:href="@{/home}">返回主页</a>
-  <a class="ms-3" th:href="@{/login}">登录</a>
 </main></body>
 </html>

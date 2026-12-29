@@ -1,4 +1,6 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{grades/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5">
-  <h1 class="h3 mb-3">暂时无法查看或录入成绩</h1><p role="alert" th:text="${message}"></p><a th:href="@{/home}">返回本人主页</a>
+  <h1 class="h3 mb-3">暂时无法查看或录入成绩</h1>
+  <div th:replace="~{fragments/navigation :: back(@{/home}, '返回本人主页')}"></div>
+  <p role="alert" th:text="${message}"></p>
 </main></body></html>

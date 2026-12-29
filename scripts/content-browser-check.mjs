@@ -23,7 +23,11 @@ async function link(page, name) { await page.getByRole('link', { name, exact: tr
 async function shot(page, name) { await page.screenshot({ path: path.join(output, `${name}.png`), fullPage: true }); }
 function watch(page) {
   page.on('pageerror', error => errors.push(error.message));
-  page.on('dialog', async dialog => { errors.push(`Unexpected dialog: ${dialog.message()}`); await dialog.dismiss(); });
+  page.on('dialog', async dialog => {
+    // These scenarios intentionally leave rejected forms; the navigation suite tests both choices.
+    if (dialog.type() === 'beforeunload') return dialog.accept();
+    errors.push(`Unexpected dialog: ${dialog.message()}`); await dialog.dismiss();
+  });
   page.on('console', message => {
     if (message.type() === 'error' && ![...expectedStatuses].some(code => message.text().includes(String(code)))) errors.push(message.text());
   });

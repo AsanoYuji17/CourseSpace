@@ -1,8 +1,9 @@
 <!doctype html><html lang="zh-CN" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{content/shared :: head}"></head>
 <body><header th:replace="~{fragments/navigation :: header}"></header><main class="container py-5 content-page">
-  <nav th:replace="~{content/shared :: teacherNavigation}"></nav><h1 class="h3 mb-3">删除章节</h1>
+  <h1 class="h3 mb-3">删除章节</h1>
+  <div th:replace="~{fragments/navigation :: back(@{/teacher/courses/{code}/outline(code=${course.courseCode})}, '返回课程大纲')}"></div>
   <p>确认删除 <span th:text="${course.title}"></span> 的章节“<span th:text="${chapter.title}"></span>”？各教学班将同步移除该章节。</p>
   <form method="post" th:action="@{/teacher/courses/{code}/chapters/{id}/delete(code=${course.courseCode},id=${chapter.chapterId})}">
-    <button class="btn btn-danger" type="submit">确认删除</button><a class="ms-3" th:href="@{/teacher/courses/{code}/outline(code=${course.courseCode})}">取消</a>
+    <button class="btn btn-danger" type="submit">确认删除</button>
   </form>
 </main></body></html>
