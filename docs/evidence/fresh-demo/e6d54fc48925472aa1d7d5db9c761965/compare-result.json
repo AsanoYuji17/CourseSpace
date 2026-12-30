@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "A second new copy restores all five DB101 chapters while the first deleted copy still runs",
+    "Two simultaneous copies keep independent logins in the same browser context"
+  ],
+  "errors": []
+}

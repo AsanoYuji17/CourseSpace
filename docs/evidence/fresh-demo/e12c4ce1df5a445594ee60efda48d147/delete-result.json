@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": [
+    "Real teacher login, confirmation and deletion reduce DB101 from five chapters to four"
+  ],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+﻿{
+    "passed":  true,
+    "checks":  [
+                   "Launcher parses in Windows PowerShell 5.1",
+                   "First CMD launch restores the exact expanded backup, despite inherited source DB overrides",
+                   "A real browser chapter deletion persists only in the first copy",
+                   "Repeated launch creates another database and port while the first copy remains running",
+                   "Second copy returns all eight tables to the complete original backup state",
+                   "Creating the second copy does not overwrite the first copy or its changes",
+                   "Browser confirms restored chapters, independent same-host logins and zero console/page/HTTP errors",
+                   "An altered backup is refused before restoring a database",
+                   "A missing backup fails without falling back to the source database",
+                   "A real application startup failure cleans the restored copy",
+                   "Pressing Enter stops and cleans only the first run",
+                   "Stopping the first run leaves the second website available",
+                   "Pressing Enter also stops and cleans the second run",
+                   "Both databases created by this test are absent after normal stop",
+                   "Source database data and schema snapshots are unchanged",
+                   "The complete baseline backup remains unchanged"
+               ],
+    "limitation":  "CMD invoked directly; physical mouse double-click, forced-window-close cleanup and first-time tool download not tested.",
+    "count":  16
+}

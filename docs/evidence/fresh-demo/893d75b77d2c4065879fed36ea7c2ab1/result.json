@@ -1,0 +1,8 @@
+﻿{
+    "passed":  false,
+    "checks":  [
+                   "Launcher parses in Windows PowerShell 5.1"
+               ],
+    "limitation":  "CMD invoked directly; physical mouse double-click, forced-window-close cleanup and first-time tool download not tested.",
+    "error":  "Launcher first exited: ����׼��ȫ�²�����ʾ����\nJDBC driver and Windows x64 authentication library are ready.\n���ڴ��������ݻָ�һ�������ݿ⡭��\n׼��ʧ�ܣ��޷�����System.Object[]��ת��Ϊ������FilePath����������͡�System.String������֧����ָ���ķ�����\n���м�¼��C:\\Users\\Administrator\\Desktop\\CourseSpace\\.tools\\fresh-demo\\2313380063e04dd3966a5bb9fdbfa80e\n\r\nDemo startup failed. Please review the message above.\r\n�밴���������. . .  "
+}
