@@ -10,3 +10,9 @@
 *.iml
 __pycache__/
 node_modules/
+
+# Keep personal coursework documents local.
+*.doc
+*.docx
+*.dot
+*.dotx
